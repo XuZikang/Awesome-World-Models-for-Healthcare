@@ -2,20 +2,18 @@
 
 机器整理的候选与收录建议；未代表人工审核或实验复现。
 
-候选库：149 篇；当日发现、更新或完成分析：101 篇。
+候选库：149 篇；当日发现、更新或完成分析：109 篇。
 
-已有有效中文分析：145 篇；待分析或缺少摘要证据：4 篇。
+已有有效中文分析：148 篇；待分析或缺少摘要证据：1 篇。
 
 ## 检索覆盖
 
-- arxiv / 查询 0b853c5d2ddf：20 条；完整
-- arxiv / 查询 974e2bc9882c：1 条；完整
-- europepmc / 查询 f74b0612eaf2：25 条；完整
-- europepmc / 查询 f11522d6c8db：3 条；完整
-- pubmed / 查询 e190f0b25756：24 条；完整
-- pubmed / 查询 1a5e763292f9：2 条；完整
-
-模型分析失败 2 次，保留候选并等待重试。
+- arxiv / 查询 0b853c5d2ddf：2 条；完整
+- arxiv / 查询 974e2bc9882c：0 条；完整
+- europepmc / 查询 f74b0612eaf2：13 条；完整
+- europepmc / 查询 f11522d6c8db：2 条；完整
+- pubmed / 查询 e190f0b25756：11 条；完整
+- pubmed / 查询 1a5e763292f9：0 条；完整
 
 ## 当日候选
 
@@ -593,6 +591,20 @@ ImmunoTwin框架：利用公共CRISPRi Perturb-seq数据构建原代人CD4阳性
 
 证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42957071/)；模型：qoder-cn/dfmodel。
 
+### [Multimodal Digital Twin Architecture for Patient Monitoring in Art Therapy](https://europepmc.org/article/PPR/PPR1360320)
+
+- 标识：`p-9a83bf68b2418712a257`；发表：2026-11-06；发现：2026-11-15
+- 主题：Treatment Planning and Clinical Decision Support
+- 状态：待核验
+
+提出一种用于艺术治疗患者监测的多模态数字孪生架构：用ConvNeXt V2、Wav2Vec2.0与TCN提取面部表情、语音、生理与交互行为表征，经Mamba状态空间模型与Q-Former跨模态注意力融合，以Neural ODE同步患者孪生状态，并用混合专家模型预测治疗反应、生成自适应治疗处方。
+
+限制：仅有摘要：未报告数据集、受试者规模、对照设计、消融与统计显著性，也无法核验候选治疗动作是否改变孪生状态传播及是否进行多步滚动推演；未提供代码或临床验证信息，故不作纳入判断。
+
+判断：摘要显示明确的医学任务（艺术治疗监测）、患者状态、可学习时序动力学（Mamba/Neural ODE）与已实施的预测评估指标，具备数字孪生式建模范畴；但所提供摘要未报告动作条件化状态传播与多步rollout细节，证据不足以支持suggest_include，按规则宜暂缓。
+
+证据层级：abstract；[来源](https://europepmc.org/article/PPR/PPR1360320)；模型：qoder-cn/dfmodel。
+
 ### [Speech Signal Processing and Deep Neural Modeling for Pronunciation Evaluation in College English Teaching.](https://pubmed.ncbi.nlm.nih.gov/42980249/)
 
 - 标识：`p-9ded0bb875048559b076`；发表：2026-11-03；发现：2026-11-08
@@ -748,6 +760,20 @@ Full-text access failed (HTTPError); abstract retained.
 判断：该文提出多中心SPECT/CT放射组学潜表征与病灶聚合，属医学影像表征研究；摘要仅展示聚类和扰动稳定性，未报告学习或混合转移与操作化预测推演，故不满足世界模型纳入标准。
 
 证据层级：abstract；[来源](https://europepmc.org/article/MED/43085076)；模型：qoder-cn/dfmodel。
+
+### [Optimizing AIS surgery with a digital twin framework integrating AI and personalized biomechanical modeling.](https://europepmc.org/article/MED/43004052)
+
+- 标识：`p-e790c8b1f468bd8d42b8`；发表：2026-11-09；发现：2026-11-15
+- 主题：Surgical Simulation and Embodied Healthcare、Treatment Planning and Clinical Decision Support
+- 状态：相关综述／资源
+
+该研究针对青少年特发性脊柱侧凸后路融合，构建患者特异性数字孪生，将AI预测的器械参数与多体动力学模拟结合，对每例972种构型进行多目标优化并与模拟外科医生构型比较。优化构型使用更少螺钉和融合节段，模型矫正与负荷相当；作者强调需前瞻性验证。
+
+限制：仅基于摘要；摘要未报告代码、完整方法细节或前瞻性临床验证。模拟转移动力学为确定性生物力学模型，AI主要用于器械参数预测与优化，无法核验学习型或混合型状态转移，因此不满足world-model核心纳入条件。
+
+判断：摘要显示明确的AIS手术规划任务、患者特异性脊柱状态、候选器械参数改变模拟状态的大规模rollout及MANOVA评估；但状态转移由确定性物理模拟驱动，AI用于参数预测/优化而非学习或混合转移动力学，故按机制型手术模拟器归为related。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/43004052)；模型：qoder-cn/dfmodel。
 
 ### [Computational model for Rumination as Self-Supervised Learning in a World Model](https://europepmc.org/article/PPR/PPR1375425)
 
@@ -1399,20 +1425,130 @@ MADJEPA将I-JEPA世界模型用于无监督医学影像异常检测，通过I-JE
 
 证据层级：abstract；[来源](https://europepmc.org/article/MED/42951803)；模型：qoder-cn/dfmodel。
 
+### [Prediction of Plasma Concentration-Time Profiles in Mice from Chemical Structure Using a Kinetically Constrained Hybrid Neural ODE.](https://europepmc.org/article/MED/42969730)
+
+- 标识：`p-079ddee0912cb0cecfb8`；发表：2026-11-01；发现：2026-11-04
+- 主题：Computational Biology and Cellular Dynamics
+- 状态：待核验
+
+提出KCH-NODE，将可学习二室典型轨迹与神经常微分方程建模的化合物特异连续时间偏差结合，从化学结构预测小鼠静脉及口服血药浓度-时间曲线，并报告交叉验证与时间外推评估。
+
+限制：所提供证据仅为摘要，无法核验全文方法、代码或完整实验细节；评估限于小鼠药代动力学，口服在时间外推集上仍有限，摘要未报告干预或反事实规划证据。
+
+判断：摘要显示其面向临床前药代动力学，具生理状态、机制约束的混合连续时间动力学、轨迹生成及RMSE评估；但纳入需全文证据，当前仅摘要无法核验，故暂缓。
+
+证据层级：abstract；[来源](https://europepmc.org/article/MED/42969730)；模型：qoder-cn/dfmodel。
+
+### [A System Dynamics Model for Zero-emission Heavy Vehicle Transition in Australia](https://arxiv.org/abs/2610.41042)
+
+- 标识：`p-235fc0824fcffae6053e`；发表：2026-10-29；发现：2026-11-04
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+该研究构建澳大利亚刚性货车与铰接货车车队的系统动力学模型，模拟零排放卡车渗透路径，比较柴油税、道路使用费、碳价、购置补贴与运营成本支持等政策工具，并用2031—2032年成本平价与2050年柴油占比等结果评估组合政策的加速效果。
+
+限制：仅有摘要，无法核验模型方程、校准数据、情景假设与实验细节；且全部内容属交通与能源政策领域，不涉及任何生物医学任务、状态或数据。所提供摘要未报告生物医学应用，也无法核验代码或完整方法。
+
+判断：供给文本描述的是澳大利亚零排放重型货车车队转型的系统动力学政策模型，主题为交通运输、能源与气候政策，缺少医学任务、生物医学状态（解剖、细胞、分子、生理、患者、医学影像等）与临床相关评估，属于生物医学范围之外，故建议排除而非列入或暂缓。
+
+证据层级：abstract；[来源](https://arxiv.org/abs/2610.41042)；模型：qoder-cn/dfmodel。
+
+Full-text access failed (HTTPError); abstract retained.
+
 ### [ChronoClone links temporal clonal behavior to lineage output and mutation responses](https://europepmc.org/article/PPR/PPR1378121)
 
 - 标识：`p-25994c881511b7b058b2`；发表：2026-11-25；发现：2026-11-29
-- 主题：Computational Biology and Cellular Dynamics（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：Computational Biology and Cellular Dynamics
+- 状态：待核验
+
+ChronoClone是一种无监督方法，按时间分辨的细胞状态组成将单细胞克隆分组为metaclone；在模拟数据和成年小鼠造血谱系追踪数据中评估，揭示克隆成熟速度差异及Dnmt3a/Npm1c突变相关响应。
+
+限制：仅依据摘要，无法核验全文方法细节或代码；摘要未报告学习/混合状态转移模型、操作式预测/rollout及临床效用。
+
+判断：该工作属细胞动力学相关的生物医学计算方法，并有模拟基准与小鼠数据评估；但所提供摘要仅显示时间分辨克隆聚类和突变响应分析，未提供学习/混合转移或操作式预测证据，暂不能建议纳入。
+
+证据层级：abstract；[来源](https://europepmc.org/article/PPR/PPR1378121)；模型：qoder-cn/dfmodel。
+
+### [From Static Records to Virtual Digital Patients: An Artificial Intelligence-Driven Framework for Medical Data Assetization and Governance.](https://pubmed.ncbi.nlm.nih.gov/43016988/)
+
+- 标识：`p-2e033da668c4dde484e3`；发表：2026-11-10；发现：2026-11-15
+- 主题：Longitudinal EHR and Clinical Trajectories
+- 状态：相关综述／资源
+
+提出虚拟数字患者的概念性社会技术框架，整合纵向患者表征、AI建模与仿真、治理控制及临床/外部使用，并以肿瘤试验设计场景说明受限输出；强调需疾病特异实现与实证评估。
+
+限制：仅有摘要；无法核验全文的方法、代码与实验；摘要自述无新算法、无部署或临床验证系统，仅有示意性场景和分阶段验证议程。
+
+判断：摘要描述的是虚拟数字患者的概念性社会技术治理框架，基于叙述性文献综合，明确不报告新算法、部署系统或临床验证；无学习/混合状态转移、运营预测或已实施评估证据，故作为相关综述/框架处理，不建议纳入。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/43016988/)；模型：qoder-cn/dfmodel。
 
 ### [A conservative latent neural ODE for stiff collisional-radiative plasma kinetics](https://arxiv.org/abs/2611.27027)
 
 - 标识：`p-6124a7d15273e4e539ba`；发表：2026-11-20；发现：2026-11-29
-- 主题：Computational Biology and Cellular Dynamics（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：待分类
+- 状态：机器建议排除，待抽查
+
+提出两阶段代理模型：灰盒自编码器将锂等离子体94能级布居压缩至10维潜空间，潜神经ODE在密度折叠对数时钟上学习连续时间演化，并用单纯形投影精确保证质量守恒；在1480条留出轨迹及部分未见条件下评估完整轨迹 rollout 精度与推理速度。
+
+限制：全文属等离子体物理与聚变边缘模拟，非生物医学任务；所提供文本未报告医学应用、生理/细胞/分子医学状态、候选治疗动作或临床收益。其潜动力学与守恒建模方法或具跨领域参考性，但超出本综述纳入范围。
+
+判断：文章研究锂碰撞辐射等离子体动力学的连续时间神经ODE代理，缺少医学任务、生物医学系统状态及医学评估，故按范围排除；方法学可作相关参考。
+
+证据层级：full_text；[来源](https://arxiv.org/html/2611.27027v1)；模型：qoder-cn/dfmodel。
+
+### [Machine Learning of Temperature-Dependent Chemical Kinetics Using Parallel Droplet Microreactors.](https://pubmed.ncbi.nlm.nih.gov/42635630/)
+
+- 标识：`p-874487e10ed1c42509af`；发表：2026-08-24；发现：2026-11-15
+- 主题：Computational Biology and Cellular Dynamics
+- 状态：待核验
+
+该文提出液滴微流控与机器学习统一框架，获取温度梯度下大规模时间分辨反应数据，并用Neural ODE学习非线性温度依赖动力学，展示酶动力学预测。
+
+限制：仅提供摘要；未明确医学或临床任务，所提供摘要未报告多步rollout、候选干预或代码与完整实验细节；无法核验全文方法与外部验证。
+
+判断：摘要显示已实现的分子/酶动力学Neural ODE预测，属于计算生物学相关动态建模；但所提供摘要未报告明确医学任务与操作级rollout，且无全文或代码核验，按规则暂缓而非排除。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42635630/)；模型：qoder-cn/dfmodel。
 
 ### [Developmental timing of gene expression predicts dosage dominance, which tracks neuronal–glial fate in the developing human brain](https://europepmc.org/article/PPR/PPR1376783)
 
 - 标识：`p-ae6f5af4057f6884146d`；发表：2026-11-24；发现：2026-11-29
-- 主题：Computational Biology and Cellular Dynamics（规则建议）
-- 状态：待模型分析／人工核验
+- 主题：Computational Biology and Cellular Dynamics
+- 状态：待核验
+
+该工作用发育中人脑的细胞状态动力学模型，比较基因敲除与过表达的命运响应，发现早期表达基因对敲除更敏感，且这种剂量优势与神经元—胶质命运走向相关；14,044个基因的命运响应归为21个谱系上的31个模块，疾病风险基因分布于不同发育时序程序。
+
+限制：仅有摘要：所提供摘要未报告模型训练数据、动力学是否学习得到、代码与量化评估方案，无法核验时间推演与实验实现；因此不能据摘要认定全流程评估已完成，也不据此推断任何临床获益。
+
+判断：主题属细胞与分子层面的生物医学动力学，摘要呈现以细胞为状态、以基因表达时序为动力学的扰动响应预测，具备潜在价值，故不排除。但纳入需全文证据支撑全部判据：所提供摘要未报告可核验的时序推演与已实现的量化评估，代码与数据亦无法核验，按缺证据从缓处理。
+
+证据层级：abstract；[来源](https://europepmc.org/article/PPR/PPR1376783)；模型：qoder-cn/dfmodel。
+
+### [PROFET predicts continuous gene expression dynamics from scRNA-seq data to elucidate heterogeneity of cancer treatment responses.](https://pubmed.ncbi.nlm.nih.gov/42664975/)
+
+- 标识：`p-c26c0ac9f18e57fa6c4a`；发表：2026-08-28；发现：2026-11-22
+- 主题：Computational Biology and Cellular Dynamics
+- 状态：待核验
+
+PROFET 结合粒子梯度流与无模拟力匹配，从稀疏 scRNA-seq 时间序列重建连续非线性细胞轨迹，预测基因表达动态，并在乳腺癌治疗响应数据中识别耐药亚群。
+
+限制：仅提供摘要，未包含全文方法与评估细节；所提供摘要未报告代码链接、干预条件实验或临床验证，无法核验因果性与临床效用。
+
+判断：摘要显示以细胞为状态、从时序 scRNA-seq 推断连续状态转移并报告预测误差，且应用于乳腺癌治疗响应；但纳入需全文证据，当前仅有摘要，故暂缓而非排除。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42664975/)；模型：qoder-cn/dfmodel。
+
+### [Entity-aware pathology workflow informatics: Structured evidence mapping and a reference architecture for governed orchestration.](https://pubmed.ncbi.nlm.nih.gov/42893223/)
+
+- 标识：`p-1d6534420636f64b3762`；发表：2026-09-14；发现：2026-11-04
+- 主题：Treatment Planning and Clinical Decision Support
+- 状态：相关综述／资源
+
+该文通过结构化证据映射（98条记录，1993–2026）梳理病理工作流中病例、标本、蜡块、切片、扫描与报告的表征与治理证据，并提出参考架构：语义感知、实体感知过程状态、有界编排、行动前指令治理、受治理执行及条件化本地执行。作者强调该架构仅为证据推导的设计目标，尚未部署或验证。
+
+限制：所提供摘要未报告任何已实现的动力学模型、代码或前瞻性实验；架构明确“非已部署或已验证系统”。全文方法、代码与补充材料无法核验，故不能据摘要断言原文缺少实现或代码发布。
+
+判断：该文属摘要级证据映射类综述，聚焦病理工作流的状态表征与编排治理，提出参考架构而非可运行的世界模型；摘要未报告学习或混合转移、操作性预测/推演及系统层面的实现评估，仅给出未来评估建议。按规则综述归为related，摘要级综述不得suggest_include，故不判定为exclude。
+
+证据层级：abstract；[来源](https://pubmed.ncbi.nlm.nih.gov/42893223/)；模型：qoder-cn/dfmodel。

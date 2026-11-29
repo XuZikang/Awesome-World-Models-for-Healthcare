@@ -88,9 +88,16 @@
   该工作训练自由活动小鼠V1的多模态数字孪生，用视网膜中心视频及运动、瞳孔、眼动、头动信号预测神经元放电；冻结模型后在硅内受控探查，跨刺激类别与新个体泛化，并复现方位、空间频率、对比度调谐及行为相关的增益与敏感性差异。
 - [Advances in microfluidic platforms for phenotypic microbial analysis and digital-twin-oriented modeling: A comprehensive and critical review.](https://europepmc.org/article/MED/43034037) · 相关综述／资源 · `p-d1a6ed51a6239e60fea1`
   综述微流控平台用于微生物生长、抑制和应激等表型测量，比较芯片架构、检测方法与三项性能指标，并展望与集成传感、AI和机制建模耦合的数字孪生，以支持预测性微生物生物技术。
-- [ChronoClone links temporal clonal behavior to lineage output and mutation responses](https://europepmc.org/article/PPR/PPR1378121) · 待分析／证据不足 · `p-25994c881511b7b058b2`
-- [A conservative latent neural ODE for stiff collisional-radiative plasma kinetics](https://arxiv.org/abs/2611.27027) · 待分析／证据不足 · `p-6124a7d15273e4e539ba`
-- [Developmental timing of gene expression predicts dosage dominance, which tracks neuronal–glial fate in the developing human brain](https://europepmc.org/article/PPR/PPR1376783) · 待分析／证据不足 · `p-ae6f5af4057f6884146d`
+- [Prediction of Plasma Concentration-Time Profiles in Mice from Chemical Structure Using a Kinetically Constrained Hybrid Neural ODE.](https://europepmc.org/article/MED/42969730) · 待核验 · `p-079ddee0912cb0cecfb8`
+  提出KCH-NODE，将可学习二室典型轨迹与神经常微分方程建模的化合物特异连续时间偏差结合，从化学结构预测小鼠静脉及口服血药浓度-时间曲线，并报告交叉验证与时间外推评估。
+- [ChronoClone links temporal clonal behavior to lineage output and mutation responses](https://europepmc.org/article/PPR/PPR1378121) · 待核验 · `p-25994c881511b7b058b2`
+  ChronoClone是一种无监督方法，按时间分辨的细胞状态组成将单细胞克隆分组为metaclone；在模拟数据和成年小鼠造血谱系追踪数据中评估，揭示克隆成熟速度差异及Dnmt3a/Npm1c突变相关响应。
+- [Machine Learning of Temperature-Dependent Chemical Kinetics Using Parallel Droplet Microreactors.](https://pubmed.ncbi.nlm.nih.gov/42635630/) · 待核验 · `p-874487e10ed1c42509af`
+  该文提出液滴微流控与机器学习统一框架，获取温度梯度下大规模时间分辨反应数据，并用Neural ODE学习非线性温度依赖动力学，展示酶动力学预测。
+- [Developmental timing of gene expression predicts dosage dominance, which tracks neuronal–glial fate in the developing human brain](https://europepmc.org/article/PPR/PPR1376783) · 待核验 · `p-ae6f5af4057f6884146d`
+  该工作用发育中人脑的细胞状态动力学模型，比较基因敲除与过表达的命运响应，发现早期表达基因对敲除更敏感，且这种剂量优势与神经元—胶质命运走向相关；14,044个基因的命运响应归为21个谱系上的31个模块，疾病风险基因分布于不同发育时序程序。
+- [PROFET predicts continuous gene expression dynamics from scRNA-seq data to elucidate heterogeneity of cancer treatment responses.](https://pubmed.ncbi.nlm.nih.gov/42664975/) · 待核验 · `p-c26c0ac9f18e57fa6c4a`
+  PROFET 结合粒子梯度流与无模拟力匹配，从稀疏 scRNA-seq 时间序列重建连续非线性细胞轨迹，预测基因表达动态，并在乳腺癌治疗响应数据中识别耐药亚群。
 
 ## Longitudinal EHR and Clinical Trajectories
 
@@ -136,6 +143,8 @@
   该研究利用加拿大新生儿网络数据库，为一项已完成安慰剂对照试验的255名对照婴儿各匹配1至2名数字孪生对照，并用标准化差、逐元素平均绝对差和Gower距离评估可行性与可比性。其工作属于在人群层面做横断面匹配与结局相似性比较，未涉及状态转移建模或时间推演。
 - [Intelligent immunotherapy: AI-driven optimization of CAR-T therapy in hematologic malignancies.](https://pubmed.ncbi.nlm.nih.gov/42904142/) · 相关综述／资源 · `p-d3566a29f4f70f84cac4`
   该综述梳理人工智能在CAR-T细胞治疗全流程中的应用，按证据成熟度分为三层：基于常规临床与实验室数据的可部署风险分层模型、深度学习PET分割与数字病理等尚缺多中心外部验证的技术，以及数字孪生、大语言模型与闭环自适应治疗等原型框架，并横向比较不同血液肿瘤的数据特征与建模范式。
+- [From Static Records to Virtual Digital Patients: An Artificial Intelligence-Driven Framework for Medical Data Assetization and Governance.](https://pubmed.ncbi.nlm.nih.gov/43016988/) · 相关综述／资源 · `p-2e033da668c4dde484e3`
+  提出虚拟数字患者的概念性社会技术框架，整合纵向患者表征、AI建模与仿真、治理控制及临床/外部使用，并以肿瘤试验设计场景说明受限输出；强调需疾病特异实现与实证评估。
 
 ## Medical Imaging and Radiology
 
@@ -198,6 +207,8 @@
   SurgGenesis 提出文本可控的生成式外科世界模型，在潜空间中根据历史内镜帧和结构化手术阶段及器械-动词-目标提示预测未来状态，并用三阶段渐进 LoRA 适配视频扩散模型；通过预测差距、时序地平线、IVT 识别以及分割、3D 重建和长尾增强进行评估。
 - [A digital twin roadmap for adult spinal deformity.](https://pubmed.ncbi.nlm.nih.gov/42975781/) · 相关综述／资源 · `p-c871f470abda8f63a3f7`
   该文为成人脊柱畸形（ASD）数字孪生的叙述性综述与路线图：把五组件医学数字孪生框架（患者、数据连接、患者代理模型、接口、同步策略）映射到ASD的数据来源、计算模型、临床流程与验证路径，梳理分类系统、衰弱与骨健康指标、生物力学建模、运动分析、移动健康数据与机器学习风险计算器等可作为孪生输入的现有工具，并提出从回顾性回放到影子模式、再到受监管临床试点的分阶段构想。
+- [Optimizing AIS surgery with a digital twin framework integrating AI and personalized biomechanical modeling.](https://europepmc.org/article/MED/43004052) · 相关综述／资源 · `p-e790c8b1f468bd8d42b8`
+  该研究针对青少年特发性脊柱侧凸后路融合，构建患者特异性数字孪生，将AI预测的器械参数与多体动力学模拟结合，对每例972种构型进行多目标优化并与模拟外科医生构型比较。优化构型使用更少螺钉和融合节段，模型矫正与负荷相当；作者强调需前瞻性验证。
 - [ColonoWorld: Camera-Controlled Full-Procedure Colonoscopy Video Generation](https://arxiv.org/abs/2611.30372) · 建议纳入，待审核 · `p-1266e5cab6cc57ea5dba`
   提出结肠镜世界模型ColonoWorld：以相机轨迹和可编辑的全结肠三维管状几何为条件，并可在指定位置加入息肉、器械与冲洗；基于体内视频微调图像到视频扩散模型，使生成视频跟随指令运动且解剖一致，并可分块生成盲肠到直肠的全流程。
 - [\[Digital operating room-From dream to workflow\].](https://pubmed.ncbi.nlm.nih.gov/42862343/) · 相关综述／资源 · `p-61cb80c63a8819dcd31c`
@@ -247,6 +258,8 @@
   该研究基于AmsterdamUMCdb构建ICU机械通气患者的数字孪生，用循环神经网络编码干预前状态，并以对照组稀疏加权混合构造合成孪生，模拟俯卧位通气对氧合、机械功、通气比、动态顺应性和心输出量的短期反事实效应，另用安慰剂检验考察仿真保真度。
 - [Validating complete-airway computational fluid dynamics (CA-CFD) predictions of regional aerosol deposition in human subjects: comparisons with in vivo data of pharmaceutical aerosol delivery during HFNC therapy.](https://pubmed.ncbi.nlm.nih.gov/42957071/) · 相关综述／资源 · `p-973dc71a0df3e21f6364`
   该研究建立并验证完整气道CFD模型，模拟HFNC支持下药物气溶胶的区域沉积，并与gamma闪烁显像及SPECT-CT的人体数据比较；预测的肺沉积分数接近在体结果，显示递送效率低且区域分布高度异质。
+- [Multimodal Digital Twin Architecture for Patient Monitoring in Art Therapy](https://europepmc.org/article/PPR/PPR1360320) · 待核验 · `p-9a83bf68b2418712a257`
+  提出一种用于艺术治疗患者监测的多模态数字孪生架构：用ConvNeXt V2、Wav2Vec2.0与TCN提取面部表情、语音、生理与交互行为表征，经Mamba状态空间模型与Q-Former跨模态注意力融合，以Neural ODE同步患者孪生状态，并用混合专家模型预测治疗反应、生成自适应治疗处方。
 - [Laboratory medicine 2050: from testing to health intelligence network, a vision from the IFCC Emerging Technologies Division.](https://pubmed.ncbi.nlm.nih.gov/42492578/) · 相关综述／资源 · `p-9e8018b38fab8526e8e2`
   该文为IFCC实验室医学2050前瞻综述，提出十项趋势与四个探索性情景，讨论AI、多组学、数字孪生及健康智能网络，但未提出具体可学习的生物医学世界模型或实现评估。
 - [InSilico-K: a drug-agnostic digital twin showing that molecular weight, not molecular target, governs biologic delivery and its telmisartan-mediated rescue in non-small cell lung cancer](https://europepmc.org/article/PPR/PPR1360194) · 相关综述／资源 · `p-9fa0b36cfd1879b82ca5`
@@ -259,6 +272,8 @@
   该文为成人脊柱畸形（ASD）数字孪生的叙述性综述与路线图：把五组件医学数字孪生框架（患者、数据连接、患者代理模型、接口、同步策略）映射到ASD的数据来源、计算模型、临床流程与验证路径，梳理分类系统、衰弱与骨健康指标、生物力学建模、运动分析、移动健康数据与机器学习风险计算器等可作为孪生输入的现有工具，并提出从回顾性回放到影子模式、再到受监管临床试点的分阶段构想。
 - [Digital Twin-Guided Personalized Nutrition for Prediabetes in Primary Care: A Simulation-Based Technical Feasibility Study and Pragmatic Trial Protocol.](https://europepmc.org/article/MED/43064522) · 待核验 · `p-d9b58008fd10fdb6bccb`
   提出面向糖尿病前期的临床医生监管数字孪生营养决策支持框架，整合CGM、HRV、活动、睡眠和饮食数据，以42天合成场景评估软件集成与约束合规性，并给出未来随机试验方案。
+- [Optimizing AIS surgery with a digital twin framework integrating AI and personalized biomechanical modeling.](https://europepmc.org/article/MED/43004052) · 相关综述／资源 · `p-e790c8b1f468bd8d42b8`
+  该研究针对青少年特发性脊柱侧凸后路融合，构建患者特异性数字孪生，将AI预测的器械参数与多体动力学模拟结合，对每例972种构型进行多目标优化并与模拟外科医生构型比较。优化构型使用更少螺钉和融合节段，模型矫正与负荷相当；作者强调需前瞻性验证。
 - [Digital-twin-guided nanophotonic ablation of superficial nonmelanoma skin cancer: A conceptual roadmap toward clinician-supervised control.](https://europepmc.org/article/MED/43103188) · 相关综述／资源 · `p-eb178fe4a74ee5bb7e5f`
   该综述提出数字孪生引导的纳米光子消融概念框架，整合组织光学、热传输与治疗反应模型，并用光学、热和光声数据更新，以支持医生监督下的闭环剂量、边缘评估与决策辅助。
 - [Reimagining antimicrobial resistance: AI-driven predictive epidemiology and the C-AMRE framework for next-generation antibiotic discovery.](https://pubmed.ncbi.nlm.nih.gov/42562952/) · 相关综述／资源 · `p-f07bebc7334c95ac54d8`
@@ -297,6 +312,8 @@
   该综述梳理人工智能在CAR-T细胞治疗全流程中的应用，按证据成熟度分为三层：基于常规临床与实验室数据的可部署风险分层模型、深度学习PET分割与数字病理等尚缺多中心外部验证的技术，以及数字孪生、大语言模型与闭环自适应治疗等原型框架，并横向比较不同血液肿瘤的数据特征与建模范式。
 - [Artificial Intelligence in Cleft and Craniofacial Care.](https://europepmc.org/article/MED/42951803) · 相关综述／资源 · `p-edc619ca8269ca7f45c1`
   该文为综述，介绍人工智能在唇腭裂与颅面护理中的应用，涉及三维影像、机器学习、自动化流程、手术器械自动设计及数字孪生概念，目标是提升评估客观性、治疗规划与结局评价。
+- [Entity-aware pathology workflow informatics: Structured evidence mapping and a reference architecture for governed orchestration.](https://pubmed.ncbi.nlm.nih.gov/42893223/) · 相关综述／资源 · `p-1d6534420636f64b3762`
+  该文通过结构化证据映射（98条记录，1993–2026）梳理病理工作流中病例、标本、蜡块、切片、扫描与报告的表征与治理证据，并提出参考架构：语义感知、实体感知过程状态、有界编排、行动前指令治理、受治理执行及条件化本地执行。作者强调该架构仅为证据推导的设计目标，尚未部署或验证。
 
 ## 待分类
 
@@ -322,3 +339,7 @@
   该文比较中国、韩国、新加坡、美国与英国医生数字健康素养及生成式AI在公共健康传播中的采用，并据新加坡MedVid项目为上海提出“可信医生数字孪生”传播模型。研究属比较案例与概念性提议，并非生物医学世界模型。
 - [A Real-Data Digital Twin Foundation for Battery-Electric Rail Vehicle Li-Ion Packs: Capacity-Fade and Equivalent-Circuit Identification on the NASA PCoE Dataset](https://europepmc.org/article/PPR/PPR1374029) · 机器建议排除，待抽查 · `p-e9da0285411599173d03`
   该研究基于NASA PCoE电池数据，识别锂离子电池数字孪生的容量衰减模型与一阶Thévenin等效电路模型，并拟合实测数据，还提出振动耦合老化律；属于轨道交通储能工程，不涉及生物医学任务或医学状态。
+- [A System Dynamics Model for Zero-emission Heavy Vehicle Transition in Australia](https://arxiv.org/abs/2610.41042) · 机器建议排除，待抽查 · `p-235fc0824fcffae6053e`
+  该研究构建澳大利亚刚性货车与铰接货车车队的系统动力学模型，模拟零排放卡车渗透路径，比较柴油税、道路使用费、碳价、购置补贴与运营成本支持等政策工具，并用2031—2032年成本平价与2050年柴油占比等结果评估组合政策的加速效果。
+- [A conservative latent neural ODE for stiff collisional-radiative plasma kinetics](https://arxiv.org/abs/2611.27027) · 机器建议排除，待抽查 · `p-6124a7d15273e4e539ba`
+  提出两阶段代理模型：灰盒自编码器将锂等离子体94能级布居压缩至10维潜空间，潜神经ODE在密度折叠对数时钟上学习连续时间演化，并用单纯形投影精确保证质量守恒；在1480条留出轨迹及部分未见条件下评估完整轨迹 rollout 精度与推理速度。
