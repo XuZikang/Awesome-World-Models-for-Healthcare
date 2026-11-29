@@ -2,6 +2,27 @@
 
 仅含全文证据支持的机器纳入建议。人工审核后，再同步年度目录与 By Topic；本程序不改写 README。
 
+## SonoAtlasWorld: Anatomy-Grounded Ultrasound World Models for Wide-Range Scanning
+
+年度：2026；主题：Medical Imaging and Radiology、Surgical Simulation and Embodied Healthcare
+
+```markdown
+- (*arXiv'26*) **SonoAtlasWorld: Anatomy-Grounded Ultrasound World Models for Wide-Range Scanning**
+  [[📝 Paper](https://arxiv.org/abs/2611.26867)]
+  **Metadata:** `State: Anatomy` · `Dynamics: Action-conditioned + Mechanistic + Spatial/view + Temporal` · `Capability: Simulate + Forecast + Control` · `Assets: Paper only`
+  > **Why it qualifies:** 论文具备医学超声扫描任务、持久解剖状态、学习生成器与确定性采样结合的混合动力学、40周期长程rollout及AFI/Dice/闭环策略等实现评估；满足纳入标准。
+```
+
+### 方法证据
+
+- dynamics：Probe actions determine anatomical and acoustic visibility conditions for a causal ultrasound generator trained on clinical videos.
+- evaluation：On 40 held-out 3D volumes, SonoAtlasWorld achieves liver and macro-organ AFI of 0.428 and 0.262
+- medical：Acquiring standard anatomical planes is a central task in ultrasound scanning.
+- rollout：We compare the short-rollout model (S) with its long-rollout-aligned variant (L) over 40 cycles
+- state：A persistent 3D anatomical asset extracted from computed tomography (CT) anchors each scan to a specific anatomy.
+
+[全文证据](https://arxiv.org/html/2611.26867v1)
+
 ## DreamFold: A World Model to efficiently generate protein folding pathways in the latent space.
 
 年度：2026；主题：Computational Biology and Cellular Dynamics
@@ -23,6 +44,27 @@
 
 [全文证据](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13625212/fullTextXML)
 
+## KineState-SWAM: A Surgical World Action Model with Explicit Kinematics and Causal Interaction Dynamics
+
+年度：2026；主题：Surgical Simulation and Embodied Healthcare
+
+```markdown
+- (*arXiv'26*) **KineState-SWAM: A Surgical World Action Model with Explicit Kinematics and Causal Interaction Dynamics**
+  [[📝 Paper](https://arxiv.org/abs/2611.28871)]
+  **Metadata:** `State: Procedure/Robot` · `Dynamics: Action-conditioned + Mechanistic + Spatial/view + Temporal` · `Capability: Forecast + Simulate + Control` · `Assets: Paper only`
+  > **Why it qualifies:** 全文给出手术任务、持久交互状态、URDF运动学与学习式状态转移、跨窗口长时程rollout，并在dVRK-Chole5.2k上以视频和动作指标实现评估，满足建议纳入标准。
+```
+
+### 方法证据
+
+- dynamics：Causal Interaction Dynamics recurrently updates the state through geometry-guided attention and motion-aligned feature transport
+- evaluation：Experiments demonstrate improved action accuracy and video fidelity over evaluated baselines within matched action-conditioning settings.
+- medical：5,255 videos spanning 17 surgical subtasks of robotic cholecystectomy
+- rollout：the entire predicted chunk drives four state updates before the policy replans
+- state：The recurrent interaction state captures history-dependent scene evolution
+
+[全文证据](https://arxiv.org/html/2611.28871v1)
+
 ## Learning a patient world model for health system simulation in intensive care
 
 年度：2026；主题：Longitudinal EHR and Clinical Trajectories、Treatment Planning and Clinical Decision Support
@@ -43,6 +85,27 @@
 - state：encodes irregular clinical records as sequences drawn from a structured vocabulary of physiological measurements
 
 [全文证据](https://arxiv.org/html/2611.08392v1)
+
+## A world model for longitudinal health-trajectory prediction in older adults across multinational cohorts
+
+年度：2026；主题：Longitudinal EHR and Clinical Trajectories、Treatment Planning and Clinical Decision Support
+
+```markdown
+- (*arXiv'26*) **A world model for longitudinal health-trajectory prediction in older adults across multinational cohorts**
+  [[📝 Paper](https://arxiv.org/abs/2611.28175)]
+  **Metadata:** `State: Patient` · `Dynamics: Action-conditioned + Temporal` · `Capability: Forecast + Simulate + Counterfactual` · `Assets: Paper only`
+  > **Why it qualifies:** 全文报告了明确的医疗预测任务、患者状态表征、动作条件潜在转移、开环多步滚动，以及内部和外部队列的AUROC、风险分层与反事实动作模拟评估，符合纳入标准。
+```
+
+### 方法证据
+
+- dynamics：the predictor propagates this latent state forward conditional on static characteristics, actions and elapsed time
+- evaluation：AUROC values for mortality, ADL worsening and IADL worsening decreasing from 0.89, 0.93 and 0.93
+- medical：evaluated for multi-horizon prediction of mortality and functional decline
+- rollout：open-loop rollout is central to the world-model formulation
+- state：capable of representing evolving health states and simulating their future trajectories
+
+[全文证据](https://arxiv.org/html/2611.28175v1)
 
 ## QCC-WM: Linking Macro-State Dynamics and Visual Generation via Quotient Causal Construction
 
@@ -86,6 +149,27 @@
 
 [全文证据](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13746011/fullTextXML)
 
+## TWICE: Toward a digital twin of ICU patients with a generative event model for forecasting trajectories and simulating treatment response
+
+年度：2026；主题：Longitudinal EHR and Clinical Trajectories、Treatment Planning and Clinical Decision Support
+
+```markdown
+- (*arXiv'26*) **TWICE: Toward a digital twin of ICU patients with a generative event model for forecasting trajectories and simulating treatment response**
+  [[📝 Paper](https://arxiv.org/abs/2611.27028)]
+  **Metadata:** `State: Patient` · `Dynamics: Action-conditioned + Event sequence + Temporal` · `Capability: Forecast + Simulate + Counterfactual` · `Assets: Paper only`
+  > **Why it qualifies:** 论文具备明确ICU医疗任务、患者状态、基于EHR事件序列的学习式转移、50条未来轨迹采样与写入治疗后的反事实rollout，并报告19项任务及生成、轨迹、对照的已实施评估；虽单中心且靶点效应受混杂限制，仍符合suggest_include。
+```
+
+### 方法证据
+
+- dynamics：The transformer is trained to predict each next token
+- evaluation：TWICE matches the strongest of 144 supervised configurations on 19 ICU tasks on held-out patients
+- medical：We evaluated it on clinical prediction tasks, generation fidelity, individual trajectories and counterfactual validation.
+- rollout：TWICE samples 50 futures from the encounter up to
+- state：digital twin of a patient in intensive care would forecast the patient’s course
+
+[全文证据](https://arxiv.org/html/2611.27028v2)
+
 ## ICare-DT: a digital twin for continuous forecasting of intensive care patients
 
 年度：2026；主题：Longitudinal EHR and Clinical Trajectories、Treatment Planning and Clinical Decision Support
@@ -106,6 +190,27 @@
 - state：keeps a patient state, a learned summary of the record so far
 
 [全文证据](https://arxiv.org/html/2611.09712v1)
+
+## SurgGenesis: A Generative Surgical World Model for Future-Aware Surgical Understanding
+
+年度：2026；主题：Surgical Simulation and Embodied Healthcare
+
+```markdown
+- (*arXiv'26*) **SurgGenesis: A Generative Surgical World Model for Future-Aware Surgical Understanding**
+  [[📝 Paper](https://arxiv.org/abs/2611.32054)]
+  **Metadata:** `State: Procedure/Robot` · `Dynamics: Action-conditioned + Temporal + Spatial/view` · `Capability: Forecast + Simulate` · `Assets: Paper only`
+  > **Why it qualifies:** 全文表明其以外科视频观测为状态，学习并滚动预测未来潜状态，且有真实未来对比、IVT 识别和下游任务等已实现评估，故建议纳入。
+```
+
+### 方法证据
+
+- dynamics：learns future surgical state transitions in a latent space from visual observations and textual procedural descriptions
+- evaluation：Across 432 clips and 24 minority IVT classes, it recovers the commanded triplet in 93.06% of cases
+- medical：Surgical scene understanding is constrained by data scarcity and long-tail class imbalance
+- rollout：rolls out future videos from observed surgical context and structured prompts
+- state：rolls out a future surgical state that is conditioned on both the current scene and a user-specified procedure state
+
+[全文证据](https://arxiv.org/html/2611.32054v1)
 
 ## Transcriptome-Informed Digital Twins Reveal a Functional Response Landscape in Prostate Cancer.
 
@@ -191,6 +296,27 @@
 
 [全文证据](https://arxiv.org/html/2611.11140v1)
 
+## A 3D PINN-Based Framework for Patient-Specific Pulmonary Hemodynamics Using Windkessel Models
+
+年度：2026；主题：Computational Biology and Cellular Dynamics
+
+```markdown
+- (*arXiv'26*) **A 3D PINN-Based Framework for Patient-Specific Pulmonary Hemodynamics Using Windkessel Models**
+  [[📝 Paper](https://arxiv.org/abs/2611.27351)]
+  **Metadata:** `State: Physiology` · `Dynamics: Mechanistic + Temporal` · `Capability: Forecast + Simulate` · `Assets: Paper only`
+  > **Why it qualifies:** 该文面向肺动脉血流动力学，以患者特异性三维几何为状态，融合PINN与RCR微分方程进行时间推进，复现两个心动周期的出口流量/压力并与FEBio对比，且完成参数反演评估，符合医学任务、状态、混合动力学、预测/rollout与实现评估要求。
+```
+
+### 方法证据
+
+- dynamics：embed the dynamic RCR differential equations directly into the network optimization graph
+- evaluation：all parameters were recovered with relative errors below 0.3 %
+- medical：applied to a patient-specific right pulmonary artery, where it reproduces the outlet flow
+- rollout：temporal evolution of the outlet flow and mean pressure
+- state：reproduces the outlet flow and mean pressure, and the velocity and dynamic pressure fields
+
+[全文证据](https://arxiv.org/html/2611.27351v1)
+
 ## PulmoWorld: An Asynchronous Multimodal Medical World Model for Longitudinal Pneumonia Dynamics
 
 年度：2026；主题：Medical Imaging and Radiology、Longitudinal EHR and Clinical Trajectories、Treatment Planning and Clinical Decision Support
@@ -253,6 +379,27 @@
 - state：mean arterial pressure (MAP) and heart rate summarized over
 
 [全文证据](https://arxiv.org/html/2611.18458v1)
+
+## ColonoWorld: Camera-Controlled Full-Procedure Colonoscopy Video Generation
+
+年度：2026；主题：Medical Imaging and Radiology、Surgical Simulation and Embodied Healthcare
+
+```markdown
+- (*arXiv'26*) **ColonoWorld: Camera-Controlled Full-Procedure Colonoscopy Video Generation**
+  [[📝 Paper](https://arxiv.org/abs/2611.30372)]
+  **Metadata:** `State: Anatomy` · `Dynamics: Action-conditioned + Spatial/view + Temporal` · `Capability: Forecast + Simulate` · `Assets: Paper only`
+  > **Why it qualifies:** 满足结肠镜医学任务、解剖状态、学习式动作条件时空转移、全流程长程推演及已实现的定量评估；但缺少策略闭环与临床验证，故建议纳入而非视为已批准。
+```
+
+### 方法证据
+
+- dynamics：A pretrained image-to-video generator then learns to follow both the camera trajectory and the rendered tube
+- evaluation：reducing camera trajectory error by 32% and FVD by 29%
+- medical：a colonoscopy world model conditioned on a camera trajectory and a coarse 3D tube of the colon
+- rollout：it generates a full cecum-to-rectum procedure, even for unseen colon shapes
+- state：keep the colon anatomy consistent, and show lesions and procedural events
+
+[全文证据](https://arxiv.org/html/2611.30372v1)
 
 ## The Delta Gap: Cellular World Models for Perturbation Response Prediction Are Far Harder Than Global Correlation Implies
 

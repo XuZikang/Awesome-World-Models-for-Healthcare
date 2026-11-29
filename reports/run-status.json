@@ -1,68 +1,68 @@
 {
   "analysis": {
-    "available_reviews": 114,
-    "failures": 1,
+    "available_reviews": 145,
+    "failures": 2,
     "mode": "model",
-    "pending": 1,
-    "reviewed": 88
+    "pending": 4,
+    "reviewed": 98
   },
-  "candidates": 115,
-  "changed_today": 88,
-  "date": "2026-11-22",
+  "candidates": 149,
+  "changed_today": 101,
+  "date": "2026-11-29",
   "sources": [
     {
       "complete": true,
       "query_id": "0b853c5d2ddf",
-      "records": 17,
-      "since": "2026-11-08",
+      "records": 20,
+      "since": "2026-11-15",
       "source": "arxiv",
-      "total": 17,
-      "until": "2026-11-22"
+      "total": 20,
+      "until": "2026-11-29"
     },
     {
       "complete": true,
       "query_id": "974e2bc9882c",
-      "records": 0,
-      "since": "2026-11-08",
+      "records": 1,
+      "since": "2026-11-15",
       "source": "arxiv",
-      "total": 0,
-      "until": "2026-11-22"
+      "total": 1,
+      "until": "2026-11-29"
     },
     {
       "complete": true,
       "query_id": "f74b0612eaf2",
-      "records": 24,
-      "since": "2026-11-08",
+      "records": 25,
+      "since": "2026-11-15",
       "source": "europepmc",
-      "total": 24,
-      "until": "2026-11-22"
+      "total": 25,
+      "until": "2026-11-29"
     },
     {
       "complete": true,
       "query_id": "f11522d6c8db",
-      "records": 1,
-      "since": "2026-11-08",
+      "records": 3,
+      "since": "2026-11-15",
       "source": "europepmc",
-      "total": 1,
-      "until": "2026-11-22"
+      "total": 3,
+      "until": "2026-11-29"
     },
     {
       "complete": true,
       "query_id": "e190f0b25756",
-      "records": 22,
-      "since": "2026-11-08",
+      "records": 24,
+      "since": "2026-11-15",
       "source": "pubmed",
-      "total": 22,
-      "until": "2026-11-22"
+      "total": 24,
+      "until": "2026-11-29"
     },
     {
       "complete": true,
       "query_id": "1a5e763292f9",
       "records": 2,
-      "since": "2026-11-08",
+      "since": "2026-11-15",
       "source": "pubmed",
       "total": 2,
-      "until": "2026-11-22"
+      "until": "2026-11-29"
     }
   ]
 }
