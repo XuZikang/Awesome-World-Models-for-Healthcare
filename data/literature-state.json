@@ -533,6 +533,62 @@
       "p-7ee72887d036f0398e29"
     ],
     [
+      "arxiv_id:2611.37650",
+      "p-3706f533f6b73c06add4"
+    ],
+    [
+      "arxiv_id:2611.39709",
+      "p-0102f9c78e3465f4b878"
+    ],
+    [
+      "arxiv_id:2611.39819",
+      "p-7f63b73713b4dd8a959a"
+    ],
+    [
+      "arxiv_id:2611.39936",
+      "p-578e0a2fbabbc1da07b6"
+    ],
+    [
+      "arxiv_id:2611.40497",
+      "p-3e584b52d86daed4f077"
+    ],
+    [
+      "arxiv_id:2611.40939",
+      "p-573b8f3127e53b29c770"
+    ],
+    [
+      "arxiv_id:2612.01070",
+      "p-e72d7fdf7255aa14c4db"
+    ],
+    [
+      "arxiv_id:2612.03714",
+      "p-30755d4800e8763b83b4"
+    ],
+    [
+      "arxiv_id:2612.04049",
+      "p-30fad7f2197d29cf861a"
+    ],
+    [
+      "arxiv_id:2612.04199",
+      "p-ad84bc2e3362eaa9d6af"
+    ],
+    [
+      "arxiv_id:2612.04833",
+      "p-f87f545268641d62c9e9"
+    ],
+    [
+      "arxiv_id:2612.04875",
+      "p-a67b09252d270e99b2ea"
+    ],
+    [
+      "arxiv_id:2612.05724",
+      "p-f799e8db5bf68aa47aaa"
+    ],
+    [
+      "arxiv_id:2612.06157",
+      "p-25a6a308b0511097743d"
+    ],
+    [
       "doi:10.1002/advs.77040",
       "p-874487e10ed1c42509af"
     ],
@@ -565,12 +621,20 @@
       "p-14e20f1cb202524e7adb"
     ],
     [
+      "doi:10.1002/qub2.70056",
+      "p-c47ebeb8153cecfd65d1"
+    ],
+    [
       "doi:10.1002/smmd.70060",
       "p-65cb7a314802a4716578"
     ],
     [
       "doi:10.1007/s00113-026-01779-8",
       "p-61cb80c63a8819dcd31c"
+    ],
+    [
+      "doi:10.1007/s00292-026-01615-1",
+      "p-6744e4b261f37e214893"
     ],
     [
       "doi:10.1007/s00467-026-07223-8",
@@ -605,12 +669,24 @@
       "p-eb5970f417f8f125cf25"
     ],
     [
+      "doi:10.1007/s11571-026-10439-x",
+      "p-c5908910045d6677f22b"
+    ],
+    [
       "doi:10.1007/s13239-026-00866-6",
       "p-1d8e9e16cd5bcf45fc55"
     ],
     [
+      "doi:10.1007/s13239-026-00868-4",
+      "p-9b7978b7b50c4c3fcec2"
+    ],
+    [
       "doi:10.1007/s13346-026-02237-z",
       "p-0cb499d5d02a03d45e43"
+    ],
+    [
+      "doi:10.1007/s13755-026-00452-z",
+      "p-c93c8ace85591f0492c3"
     ],
     [
       "doi:10.1007/s43390-026-01552-2",
@@ -637,6 +713,10 @@
       "p-6d54950836d3f8e83dc0"
     ],
     [
+      "doi:10.1016/j.biotechadv.2026.109040",
+      "p-053be54fa6b9ea023d62"
+    ],
+    [
       "doi:10.1016/j.cell.2026.04.022",
       "p-9741ce5daf3d1f364949"
     ],
@@ -655,6 +735,10 @@
     [
       "doi:10.1016/j.cmpb.2026.109727",
       "p-e56347e184441220e684"
+    ],
+    [
+      "doi:10.1016/j.cmpb.2026.109728",
+      "p-e265e3ab33ab14640228"
     ],
     [
       "doi:10.1016/j.compbiolchem.2026.109532",
@@ -677,6 +761,10 @@
       "p-a001c5dc2b739a2c7444"
     ],
     [
+      "doi:10.1016/j.ejrad.2026.113198",
+      "p-a2582bcfa55d070aae50"
+    ],
+    [
       "doi:10.1016/j.hrthm.2026.03.1962",
       "p-ed9faecd89020e8ce245"
     ],
@@ -687,6 +775,10 @@
     [
       "doi:10.1016/j.ijpharm.2026.127605",
       "p-973dc71a0df3e21f6364"
+    ],
+    [
+      "doi:10.1016/j.invent.2026.100999",
+      "p-7582437789764504eb9e"
     ],
     [
       "doi:10.1016/j.isci.2026.117255",
@@ -717,8 +809,16 @@
       "p-2ebb117cf92c1a34b32e"
     ],
     [
+      "doi:10.1016/j.lpm.2026.104359",
+      "p-4009f651a6b62b4078db"
+    ],
+    [
       "doi:10.1016/j.mad.2026.112271",
       "p-05a76bab5b63a10c0549"
+    ],
+    [
+      "doi:10.1016/j.medcli.2026.107639",
+      "p-58ebfc6ecab87a570478"
     ],
     [
       "doi:10.1016/j.media.2026.104131",
@@ -747,6 +847,10 @@
     [
       "doi:10.1016/j.pcad.2026.11.018",
       "p-289bcb2184436e168841"
+    ],
+    [
+      "doi:10.1016/j.plantsci.2026.113469",
+      "p-bc5a3a005c2755c74250"
     ],
     [
       "doi:10.1016/j.pnpbp.2026.112024",
@@ -825,6 +929,18 @@
       "p-96de8c36302b9802f90f"
     ],
     [
+      "doi:10.1080/03639045.2026.2774977",
+      "p-78c4c92cb405ffa38ea9"
+    ],
+    [
+      "doi:10.1080/07853890.2026.2658879",
+      "p-f66d3fb86ec8bd81b272"
+    ],
+    [
+      "doi:10.1080/0886022x.2026.2626621",
+      "p-dcf402c3dbac2661ad71"
+    ],
+    [
       "doi:10.1080/10408347.2026.2766379",
       "p-2fac590ee7de18ebf4b8"
     ],
@@ -839,6 +955,10 @@
     [
       "doi:10.1080/17460441.2026.2764140",
       "p-1965bc05b1484071ffb3"
+    ],
+    [
+      "doi:10.1080/22221751.2026.2731499",
+      "p-b00b87b94a4411b82a24"
     ],
     [
       "doi:10.1088/1361-6560/ae835a",
@@ -857,6 +977,10 @@
       "p-bfb2e5787d4b38653db3"
     ],
     [
+      "doi:10.1088/2516-1091/aec9b6",
+      "p-d5e07ceb9ba4d8961e47"
+    ],
+    [
       "doi:10.1093/icvts/ivag047",
       "p-64c7e6d849410b297300"
     ],
@@ -865,12 +989,24 @@
       "p-803c8e6f839da27d527c"
     ],
     [
+      "doi:10.1097/mao.0000000000005062",
+      "p-6231802e24d5f8c51f38"
+    ],
+    [
       "doi:10.1109/jbhi.2026.3696685",
       "p-deee645997aaa5cd8546"
     ],
     [
       "doi:10.1109/jbhi.2026.3757277",
       "p-8cbe18f24129961268db"
+    ],
+    [
+      "doi:10.1109/jbhi.2026.3758908",
+      "p-faac4634eb48821ca7b4"
+    ],
+    [
+      "doi:10.1109/jbhi.2026.3759044",
+      "p-90ab921903fe815d0afa"
     ],
     [
       "doi:10.1111/dme.70511",
@@ -913,6 +1049,14 @@
       "p-634db7e931b044c0fcb0"
     ],
     [
+      "doi:10.1163/15718093-bja10189",
+      "p-d1bc2c84446e99bc1d05"
+    ],
+    [
+      "doi:10.1177/09287329261509124",
+      "p-8de67c5a70d762c1e1a0"
+    ],
+    [
       "doi:10.1177/19322968251364291",
       "p-434bd02c9cf56c70b8a0"
     ],
@@ -935,6 +1079,10 @@
     [
       "doi:10.1227/ons.0000000000002116",
       "p-e5cfe60b3c3836160d8d"
+    ],
+    [
+      "doi:10.1515/cclm-2025-1518",
+      "p-9c76753611c3d7fc3165"
     ],
     [
       "doi:10.1515/cclm-2026-0903",
@@ -981,12 +1129,20 @@
       "p-596c8bcb2d36089a881e"
     ],
     [
+      "doi:10.21203/rs.3.rs-11454315/v1",
+      "p-7b92afd43ba88cab9d8a"
+    ],
+    [
       "doi:10.21203/rs.3.rs-11569452/v1",
       "p-5f1eac4c6aec205d313d"
     ],
     [
       "doi:10.21203/rs.3.rs-11570113/v1",
       "p-696f9d6a86d28c01c984"
+    ],
+    [
+      "doi:10.21203/rs.3.rs-11746568/v1",
+      "p-5abd724accab1f6304b3"
     ],
     [
       "doi:10.21203/rs.3.rs-11747124/v1",
@@ -997,8 +1153,20 @@
       "p-868fd350b4b9a364b42e"
     ],
     [
+      "doi:10.21203/rs.3.rs-11888266/v1",
+      "p-6a05f5750f23833d4009"
+    ],
+    [
+      "doi:10.21203/rs.3.rs-11944469/v1",
+      "p-a1db20ac87fe2d852500"
+    ],
+    [
       "doi:10.21203/rs.3.rs-9337258/v1",
       "p-48abd530c490e3cef5be"
+    ],
+    [
+      "doi:10.2174/0115734099527931261124083507",
+      "p-4db00e1e18173433d583"
     ],
     [
       "doi:10.2196/103362",
@@ -1023,6 +1191,10 @@
     [
       "doi:10.3390/s26217064",
       "p-e56aea0fa27158ae507f"
+    ],
+    [
+      "doi:10.3760/cma.j.cn112144-20260224-00127",
+      "p-87244d88fee7d0137400"
     ],
     [
       "doi:10.3791/71695",
@@ -1065,6 +1237,10 @@
       "p-25994c881511b7b058b2"
     ],
     [
+      "doi:10.64898/2026.11.26.769450",
+      "p-814d9f164c9e76e5cf98"
+    ],
+    [
       "doi:10.7554/elife.109861",
       "p-a16fb893717ad45296a6"
     ],
@@ -1105,8 +1281,32 @@
       "p-36aa4c085ad367a2ad27"
     ],
     [
+      "pmcid:8148362",
+      "p-9b7978b7b50c4c3fcec2"
+    ],
+    [
+      "pmcid:8612841",
+      "p-6744e4b261f37e214893"
+    ],
+    [
       "pmcid:9616629",
       "p-a4fbaeac98f7c02bd914"
+    ],
+    [
+      "pmcid:pmc12958384",
+      "p-dcf402c3dbac2661ad71"
+    ],
+    [
+      "pmcid:pmc13009331",
+      "p-c5908910045d6677f22b"
+    ],
+    [
+      "pmcid:pmc13104011",
+      "p-f66d3fb86ec8bd81b272"
+    ],
+    [
+      "pmcid:pmc13109530",
+      "p-c93c8ace85591f0492c3"
     ],
     [
       "pmcid:pmc13502267",
@@ -1127,6 +1327,18 @@
     [
       "pmcid:pmc13633504",
       "p-39dcf4a2058ac039ebf2"
+    ],
+    [
+      "pmcid:pmc13639969",
+      "p-7582437789764504eb9e"
+    ],
+    [
+      "pmcid:pmc13642054",
+      "p-c47ebeb8153cecfd65d1"
+    ],
+    [
+      "pmcid:pmc13652061",
+      "p-b00b87b94a4411b82a24"
     ],
     [
       "pmcid:pmc13676132",
@@ -1233,6 +1445,14 @@
       "p-b815724f511cddbd9871"
     ],
     [
+      "pmcid:pmc13815079",
+      "p-86b4e5f8c34ebbb9c267"
+    ],
+    [
+      "pmcid:pmc13834917",
+      "p-11c7e17ae53f2ce59f88"
+    ],
+    [
       "pmid:39557619",
       "p-2f1d31a38ca97568bd34"
     ],
@@ -1285,6 +1505,14 @@
       "p-f2b39316386a4897a911"
     ],
     [
+      "pmid:41772838",
+      "p-dcf402c3dbac2661ad71"
+    ],
+    [
+      "pmid:41883491",
+      "p-c5908910045d6677f22b"
+    ],
+    [
       "pmid:41890017",
       "p-8bd35f5ad35a31dae53f"
     ],
@@ -1301,6 +1529,14 @@
       "p-e37d74323f052f367648"
     ],
     [
+      "pmid:42015736",
+      "p-f66d3fb86ec8bd81b272"
+    ],
+    [
+      "pmid:42039930",
+      "p-c93c8ace85591f0492c3"
+    ],
+    [
       "pmid:42061167",
       "p-c93005d4cfba8d6d11b6"
     ],
@@ -1315,6 +1551,10 @@
     [
       "pmid:42184194",
       "p-deee645997aaa5cd8546"
+    ],
+    [
+      "pmid:42184901",
+      "p-4009f651a6b62b4078db"
     ],
     [
       "pmid:42209956",
@@ -1413,16 +1653,36 @@
       "p-345fc899021da38e74dd"
     ],
     [
+      "pmid:42691744",
+      "p-a2582bcfa55d070aae50"
+    ],
+    [
+      "pmid:42696309",
+      "p-6231802e24d5f8c51f38"
+    ],
+    [
       "pmid:42700676",
       "p-59e466f31d55a635b713"
+    ],
+    [
+      "pmid:42704107",
+      "p-b00b87b94a4411b82a24"
     ],
     [
       "pmid:42705483",
       "p-66a09f461840356fd044"
     ],
     [
+      "pmid:42716356",
+      "p-053be54fa6b9ea023d62"
+    ],
+    [
       "pmid:42717098",
       "p-83f8144ac36e6e685da5"
+    ],
+    [
+      "pmid:42772460",
+      "p-bc5a3a005c2755c74250"
     ],
     [
       "pmid:42813590",
@@ -1435,6 +1695,18 @@
     [
       "pmid:42827411",
       "p-39dcf4a2058ac039ebf2"
+    ],
+    [
+      "pmid:42840561",
+      "p-7582437789764504eb9e"
+    ],
+    [
+      "pmid:42845656",
+      "p-c47ebeb8153cecfd65d1"
+    ],
+    [
+      "pmid:42849140",
+      "p-58ebfc6ecab87a570478"
     ],
     [
       "pmid:42862343",
@@ -1697,12 +1969,60 @@
       "p-289bcb2184436e168841"
     ],
     [
+      "pmid:43104771",
+      "p-9c76753611c3d7fc3165"
+    ],
+    [
       "pmid:43106005",
       "p-b815724f511cddbd9871"
     ],
     [
       "pmid:43106141",
       "p-5152aff3a85fcfeed55c"
+    ],
+    [
+      "pmid:43111580",
+      "p-6744e4b261f37e214893"
+    ],
+    [
+      "pmid:43117860",
+      "p-90ab921903fe815d0afa"
+    ],
+    [
+      "pmid:43118964",
+      "p-d1bc2c84446e99bc1d05"
+    ],
+    [
+      "pmid:43122450",
+      "p-8de67c5a70d762c1e1a0"
+    ],
+    [
+      "pmid:43123732",
+      "p-faac4634eb48821ca7b4"
+    ],
+    [
+      "pmid:43125719",
+      "p-d5e07ceb9ba4d8961e47"
+    ],
+    [
+      "pmid:43127876",
+      "p-87244d88fee7d0137400"
+    ],
+    [
+      "pmid:43131639",
+      "p-e265e3ab33ab14640228"
+    ],
+    [
+      "pmid:43133012",
+      "p-9b7978b7b50c4c3fcec2"
+    ],
+    [
+      "pmid:43133121",
+      "p-4db00e1e18173433d583"
+    ],
+    [
+      "pmid:43135947",
+      "p-78c4c92cb405ffa38ea9"
     ],
     [
       "title:4dvqganaworldmodelforsynthesizingmedicalscansatanytimepointforpersonalizeddiseaseprogressionmodelingofidiopathicpulmonaryfibrosis",
@@ -1713,8 +2033,16 @@
       "p-db6926743b4b1cfe0d13"
     ],
     [
+      "title:abiatrialdigitaltwinintegratingelectrophysiologymechanicsandcirculationfromphysiologytoatrialfibrillation",
+      "p-e265e3ab33ab14640228"
+    ],
+    [
       "title:accountingforuncertaintyincomputationalmodelsofventriculartachycardiaimprovesablationguidance",
       "p-305a859fee23d856b65b"
+    ],
+    [
+      "title:acellulardigitaltwinframeworkforpredictiveandmechanisticmodelingofdrugresponsesinprecisionmedicine",
+      "p-053be54fa6b9ea023d62"
     ],
     [
       "title:aconservativelatentneuralodeforstiffcollisionalradiativeplasmakinetics",
@@ -1765,6 +2093,14 @@
       "p-468f4a9a331be11fa7f4"
     ],
     [
+      "title:ageneralistworldmodelofhumananatomyfromsparsemedicalobservations",
+      "p-f87f545268641d62c9e9"
+    ],
+    [
+      "title:agentbasedsimulationanddigitaltwinsinheartfailurecarecurrentevidencevalidationandimplementationbarriers",
+      "p-58ebfc6ecab87a570478"
+    ],
+    [
       "title:agenticartificialintelligencedrivenneutrosophicmultiobjectiveoptimizationofoxygentransfersystemsinsmartbioreactors",
       "p-153a1ea8b8272b8f8db6"
     ],
@@ -1775,6 +2111,10 @@
     [
       "title:ahighfidelitycardiacdigitaltwinforassessingratedependentresponsesacomparativemultiscalestudyoftt2andtomekmodelsinstratified3dventricles",
       "p-c7306c2dca66accbcea2"
+    ],
+    [
+      "title:aiandlongevitymedicineunlockingpredictiveandpreventivestrategiesforhealthyaging",
+      "p-4009f651a6b62b4078db"
     ],
     [
       "title:aiaugmentedadaptivedigitaltwinmodelingforbraintumorevolutionpredictionandtreatmentscheduling",
@@ -1797,6 +2137,10 @@
       "p-f3ffe9819ffbad44c0fa"
     ],
     [
+      "title:anewbciparadigmbasedonbiologicalbraindigitaltwinbraindialogue",
+      "p-c5908910045d6677f22b"
+    ],
+    [
       "title:annfluxobjectconditionedneuralstochasticdifferentialequationsforsinglecellperturbationdynamics",
       "p-8a5a437123feeac2120f"
     ],
@@ -1807,6 +2151,10 @@
     [
       "title:anoperationalperturbationproteomicsbasedvirtualcellmodel",
       "p-83f8144ac36e6e685da5"
+    ],
+    [
+      "title:anoveltooltocreatedigitaltwintemporalbonemodelsforvirtualand3dprintingproofofconceptandevaluation",
+      "p-6231802e24d5f8c51f38"
     ],
     [
       "title:anticipatorydigitaltwinsforonlineheadandneckadaptiveprotontherapyviafoundationmodelregistration",
@@ -1841,12 +2189,24 @@
       "p-261659c39444f5ed482f"
     ],
     [
+      "title:areviewonartificialintelligenceinnanomedicineoptimizingpharmaceuticalformulationsanddrugdelivery",
+      "p-78c4c92cb405ffa38ea9"
+    ],
+    [
+      "title:artificialintelligenceandwearablesensorsinsportsinjuryriskpredictioncurrentstatusandfutureperspectives",
+      "p-f66d3fb86ec8bd81b272"
+    ],
+    [
       "title:artificialintelligenceincleftandcraniofacialcare",
       "p-edc619ca8269ca7f45c1"
     ],
     [
       "title:artificialintelligenceinpediatricnephrologycurrentapplicationsandemergingframeworksforevidencegeneration",
       "p-304203b461b8ba725929"
+    ],
+    [
+      "title:ascalablemobilityawarenetworkdigitaltwinforfullstackbeyond5gexperimentation",
+      "p-30755d4800e8763b83b4"
     ],
     [
       "title:assessingtheroleofmodelcomplexityinvirtualclinicaltrialoutcomes",
@@ -1867,6 +2227,10 @@
     [
       "title:automaticpatientspecificmicrowaveablationplanningacceleratedbyaphysicsguideddeeplearningmodel",
       "p-4379060a5e0fa604bcbe"
+    ],
+    [
+      "title:autophysautonomousdiscoveryandfalsificationofclinicalworldmodeldynamics",
+      "p-6a05f5750f23833d4009"
     ],
     [
       "title:aworldmodelforlongitudinalhealthtrajectorypredictioninolderadultsacrossmultinationalcohorts",
@@ -1917,6 +2281,10 @@
       "p-38e91e1658d14807714c"
     ],
     [
+      "title:cardiorespiratoryfitnessandleftventricularrecoveryafterkidneytransplantationevidencegapsandfuturedirections",
+      "p-dcf402c3dbac2661ad71"
+    ],
+    [
       "title:causalcounterfactualsimulationfortreatmentdecisionsinmultimodallungdiseasedata",
       "p-72122dd988c965152f47"
     ],
@@ -1927,6 +2295,10 @@
     [
       "title:cellcanonanagenticcellularworldmodelforpredictionexplanationandobservationdrivenupdating",
       "p-91661df1e33e7cac1548"
+    ],
+    [
+      "title:celldynamicsonenergylandscapecomparingattractordetectioninbooleannetworkanddiffusionbasedmodelsunderinsilicogeneperturbations",
+      "p-c47ebeb8153cecfd65d1"
     ],
     [
       "title:chreodeacellworldmodelforonesteptemporaldynamicsandperturbationprediction",
@@ -1951,6 +2323,10 @@
     [
       "title:comparingeachgenerationwithindependentsiblingsgivesvideoworldmodelposttrainingaproperobjectiveforoutcomefrequencies",
       "p-09c0a78312f760cd8470"
+    ],
+    [
+      "title:competingeventworldmodelsautoregressivegenerationunderinterventionsonwhenandwhattodo",
+      "p-ad84bc2e3362eaa9d6af"
     ],
     [
       "title:computationalmodelforruminationasselfsupervisedlearninginaworldmodel",
@@ -2001,6 +2377,10 @@
       "p-38159c2fff9553d0992b"
     ],
     [
+      "title:digitalghostsinthemachinethepostmortemlegalstatusofmedicaldigitaltwinsandhereditarydatarights",
+      "p-d1bc2c84446e99bc1d05"
+    ],
+    [
       "title:digitaloperatingroomfromdreamtoworkflow",
       "p-61cb80c63a8819dcd31c"
     ],
@@ -2049,6 +2429,10 @@
       "p-39d94113417db46a8c2e"
     ],
     [
+      "title:digitaltwinsforbloodpressureduringcardiacsurgeryskybridgefunctionalautoencoders",
+      "p-a67b09252d270e99b2ea"
+    ],
+    [
       "title:digitaltwinsforclinicaldevelopmentafivelevelframeworkfromprognosticadjustmenttoinsilicotrials",
       "p-421b0522df6c36705dab"
     ],
@@ -2089,6 +2473,10 @@
       "p-70d7b54f08715976cffb"
     ],
     [
+      "title:dronediffractiveopticalneuralnetworksforultralightweightmedicalimagesegmentation",
+      "p-e72d7fdf7255aa14c4db"
+    ],
+    [
       "title:dualfeatureselectivityenablesbidirectionalcodinginvisualcorticalneurons",
       "p-a16fb893717ad45296a6"
     ],
@@ -2101,6 +2489,10 @@
       "p-bf125682967efa6220fc"
     ],
     [
+      "title:echowmlearningapplicationfeedbackforratepreservingcarriersleepcontrol",
+      "p-573b8f3127e53b29c770"
+    ],
+    [
       "title:echoworldlearningmotionawareworldmodelsforechocardiographyprobeguidance",
       "p-eef84d0313e46a371a8d"
     ],
@@ -2111,6 +2503,10 @@
     [
       "title:ehrworldapatientcentricmedicalworldmodelforlonghorizonclinicaltrajectories",
       "p-143d8384e8fa37efc9c9"
+    ],
+    [
+      "title:electromechanicalevaluationofconductionsystempacingtechniquesusingpatientderiveddigitaltwinsaninsilicotrial",
+      "p-faac4634eb48821ca7b4"
     ],
     [
       "title:electrophysiologicallyinformeddigitaltwinsforatrialfibrillation",
@@ -2135,6 +2531,10 @@
     [
       "title:entityawarepathologyworkflowinformaticsstructuredevidencemappingandareferencearchitectureforgovernedorchestration",
       "p-1d6534420636f64b3762"
+    ],
+    [
+      "title:evaluatinghybridrenewableenergyreliabilityandhealthcareresilienceincoastalbangladeshusinganrbaseddigitaltwin",
+      "p-5abd724accab1f6304b3"
     ],
     [
       "title:evolvingdiagnosticagentsinavirtualclinicalenvironment",
@@ -2169,6 +2569,18 @@
       "p-64c7b35b97b455d8ebcb"
     ],
     [
+      "title:forecastingneutrophilrecoveryinneutropenicfeverwithadigitaltwinandconformaluncertaintyaretrospectivemultidatabasecohortstudy",
+      "p-7b92afd43ba88cab9d8a"
+    ],
+    [
+      "title:fromactionstoreactionslearninginstrumentconditionedtissuegeometryforsurgicalworldmodeling",
+      "p-578e0a2fbabbc1da07b6"
+    ],
+    [
+      "title:fromehrchaostoclinicalclarityenhancingfoundationalencoderswithtaskspecificattentionfordomainorientedrepresentationlearningindownstreamclinicalapplications",
+      "p-c93c8ace85591f0492c3"
+    ],
+    [
       "title:frommultimodalityimagingtocardiacdigitaltwinsforventriculartachycardiaablation",
       "p-5152aff3a85fcfeed55c"
     ],
@@ -2197,12 +2609,20 @@
       "p-cc9489985bccf1f5cc5b"
     ],
     [
+      "title:generativeaimeetsdigitaltwinsaneweraindrugdiscoveryandclinicaltrials",
+      "p-4db00e1e18173433d583"
+    ],
+    [
       "title:generativemedicaleventmodelsimprovewithscalecomet",
       "p-71d4deded86754e4ac82"
     ],
     [
       "title:generativeworldmodelstocomputeproteinfoldingpathways",
       "p-9bbac144bad7817db61b"
+    ],
+    [
+      "title:gexcogeometryawareworldmodelconditioningforbiplanarxraytoctreconstruction",
+      "p-f799e8db5bf68aa47aaa"
     ],
     [
       "title:graphworldmodelsforconstrainedepidemicpolicyplanning",
@@ -2215,6 +2635,10 @@
     [
       "title:hierarchicalspatiotemporalworldmodelingwithcontentadaptivespatialaddressing",
       "p-fa0cedc8ff70d486ef49"
+    ],
+    [
+      "title:hierarchyofdecisionlimitmodelsfrompopulationbaseddecisionlimitstodigitaltwins",
+      "p-9c76753611c3d7fc3165"
     ],
     [
       "title:highdimensionalneuralodemodeltocharacterizeclinicalpharmacokineticsofmmaebasedantibodydrugconjugates",
@@ -2329,6 +2753,14 @@
       "p-05a76bab5b63a10c0549"
     ],
     [
+      "title:longitudinalfacialdynamicsforindividualizeddigitaltwinsofpsychopathologyinpsychosis",
+      "p-a1db20ac87fe2d852500"
+    ],
+    [
+      "title:machinelearningenabledwastewaterbasedsurveillanceforemergingpathogendetectionandmonitoringcurrentapplicationschallengesandfutureprospects",
+      "p-b00b87b94a4411b82a24"
+    ],
+    [
       "title:machinelearningoftemperaturedependentchemicalkineticsusingparalleldropletmicroreactors",
       "p-874487e10ed1c42509af"
     ],
@@ -2357,12 +2789,20 @@
       "p-dd180d16bbe472265676"
     ],
     [
+      "title:medleanamodeststeptowardrevivingformalmedicalverificationasasafetyworldmodelintheeraofmllms",
+      "p-25a6a308b0511097743d"
+    ],
+    [
       "title:medosaixrcobotworldmodelforclinicalperceptionandaction",
       "p-89f922f2ff40b7fc5c68"
     ],
     [
       "title:megaodelearningbiologicallystructuredandnavigablecontinuousperturbationdynamicsfromsparseomics",
       "p-15d9d53833b2a6c7a25a"
+    ],
+    [
+      "title:mirosanautomatedworkflowforimagebasedreducedorderhemodynamicsimulationfrommedicalimages",
+      "p-9b7978b7b50c4c3fcec2"
     ],
     [
       "title:missedinterferersinraytracedradiomapsadigitaltwinandstochasticgeometrystudyofaerialcoverage",
@@ -2387,6 +2827,10 @@
     [
       "title:mricontrastenhancementkineticsworldmodel",
       "p-da9e2a35139cbd4b1a32"
+    ],
+    [
+      "title:multidimensionalcollaborativesimulationbaseddesignandfabricationvalidationofthemorphologyandstructureofpersonalizedbiomimeticporousimplants",
+      "p-87244d88fee7d0137400"
     ],
     [
       "title:multilevelintegrationofartificialintelligenceandwearablebiosensorsforprecisionhealthandclinicaltranslation",
@@ -2425,12 +2869,20 @@
       "p-7482da5801cff650553c"
     ],
     [
+      "title:neuroengineeringmethodsfortheidentificationofeegandmegbiomarkersfordementia",
+      "p-d5e07ceb9ba4d8961e47"
+    ],
+    [
       "title:neuroworldalatentbrainworldmodelforstimulusconditionedhumanbraindynamics",
       "p-7eff290c3f96dc5f6db9"
     ],
     [
       "title:newtechnologiesandcardiovascularlongevityfromreactivecardiologytoproactivelongevityengineering",
       "p-289bcb2184436e168841"
+    ],
+    [
+      "title:nextgenerationhealthcarethroughdigitaltwinsacomprehensivereviewoftechnologiesclinicalapplicationsandfutureresearchdirections",
+      "p-8de67c5a70d762c1e1a0"
     ],
     [
       "title:nextgenerationnanobiosensingwearablesaimldriveninnovationsinbreastcancerdiagnostics",
@@ -2477,6 +2929,14 @@
       "p-436907c35e7c0381b1e3"
     ],
     [
+      "title:patientdoseinhrpqctbonescanscanbereducedbysuitablysettingthetubestartangleaproofofconcept",
+      "p-a2582bcfa55d070aae50"
+    ],
+    [
+      "title:patientexperienceandpsychologistsattitudestowardaiinpsychologicaltreatmentatopicmodelingstudy",
+      "p-7582437789764504eb9e"
+    ],
+    [
       "title:patientinformedbiomechanicalmodelingrevealsmechanicalmechanismofbraindamageinidiopathicnormalpressurehydrocephalus",
       "p-65cb7a314802a4716578"
     ],
@@ -2491,6 +2951,10 @@
     [
       "title:patientspecificphysicalandcomputationalmodelsforreplicatingcoronarystentdeployment",
       "p-45b40c994af820ae69e5"
+    ],
+    [
+      "title:persistencefloorswhatcopyingthelastframealreadyscoresinworldmodelevaluation",
+      "p-0102f9c78e3465f4b878"
     ],
     [
       "title:personalized4dwholeheartmeshreconstructionfromcinemriviamultiscaletemporalmodelinganddifferentiablecontourrendering",
@@ -2509,12 +2973,20 @@
       "p-2009803dd3ec81e901b1"
     ],
     [
+      "title:physcardphysicsgroundedreactiondiffusionlearningforlonghorizonelectrophysiologysimulationincardiacdigitaltwins",
+      "p-7f63b73713b4dd8a959a"
+    ],
+    [
       "title:physiciandigitalhealthliteracyandgenerativeaiforpublichealthcommunicationafivecountrycomparativecasestudywithamedvidinformeddigitaltwinmodelforshanghai",
       "p-b8bf089de352430e5422"
     ],
     [
       "title:physicsinformedkoopmanconstrainedimplicitqlearningforsafeofflinereinforcementlearninginmechanicalventilation",
       "p-bfb2e5787d4b38653db3"
+    ],
+    [
+      "title:physversedeformablesimulationready4dworldmodelingfrommonocularvideos",
+      "p-30fad7f2197d29cf861a"
     ],
     [
       "title:pioneerbayesianjointmodellingofmechanistictumourgrowthandtimetoeventendpointsfordynamicpredictionofongoingoncologytrials",
@@ -2589,6 +3061,10 @@
       "p-dd3a9770c2f07399eebb"
     ],
     [
+      "title:rhizosphereengineering20predictivemicrobiomedesignforclimateresilientagriculturesustainablefoodproductionandglobalfoodsecurity",
+      "p-bc5a3a005c2755c74250"
+    ],
+    [
       "title:roboticultrasoundscanningplatformwithautonomouscontrolmultimodalhumanmachineinterfaceandrealtimeimageanalysis",
       "p-eb5970f417f8f125cf25"
     ],
@@ -2611,6 +3087,10 @@
     [
       "title:skilljepalearningplanneralignedactionspacesforworldmodels",
       "p-1c79a788949d87524694"
+    ],
+    [
+      "title:slowfeaturegoalscoringforplanningandsteeringmanipulationpolicieswithworldmodels",
+      "p-3e584b52d86daed4f077"
     ],
     [
       "title:sonataahybridworldmodelforinertialkinematicsunderclinicaldatascarcity",
@@ -2681,6 +3161,10 @@
       "p-014ccbc83eb020317dd3"
     ],
     [
+      "title:tamemgtimelinessawareedgeschedulingforfederatedwearabledigitaltwins",
+      "p-90ab921903fe815d0afa"
+    ],
+    [
       "title:testingworldmodelsonactionstheyhaveneverseenheldoutplansforecastaccuracyandpricerulesinretail",
       "p-77f1450f3377751f9dfb"
     ],
@@ -2709,8 +3193,16 @@
       "p-063c77efc91d1b98d502"
     ],
     [
+      "title:therapydrivenclonalselectionlinksgenomicheterogeneitytotranscriptionalcellstateadaptationinsmallcelllungcancer",
+      "p-814d9f164c9e76e5cf98"
+    ],
+    [
       "title:theroadaheadforstemcelltherapiesintype1diabetes",
       "p-11c7e17ae53f2ce59f88"
+    ],
+    [
+      "title:tissueawaredigitaltwinsforfluenceandskintonemodelinginphotoacousticimaging",
+      "p-3706f533f6b73c06add4"
     ],
     [
       "title:tissuetobytesadigitaltwinforsinglecellomicsdataintegrationacrossbraininitiativecellatlasnetwork",
@@ -2747,6 +3239,10 @@
     [
       "title:towardspatientspecificoptimizationformandibularreconstructionplanningbasedonpredictedboneunionpropensity",
       "p-59e466f31d55a635b713"
+    ],
+    [
+      "title:towardsremoteminimallyinvasivetissuesamplinginthepostmortemsetting",
+      "p-6744e4b261f37e214893"
     ],
     [
       "title:towardssurgicalworldactionmodelingapreliminaryjointvisualtrajectoryforecastingforsurgicalmotionplanning",
@@ -10874,12 +11370,12 @@
     ]
   ],
   "checkpoints": {
-    "arxiv:0b853c5d2ddf": "2026-11-29",
-    "arxiv:974e2bc9882c": "2026-11-29",
-    "europepmc:f11522d6c8db": "2026-11-29",
-    "europepmc:f74b0612eaf2": "2026-11-29",
-    "pubmed:1a5e763292f9": "2026-11-29",
-    "pubmed:e190f0b25756": "2026-11-29"
+    "arxiv:0b853c5d2ddf": "2026-12-06",
+    "arxiv:974e2bc9882c": "2026-12-06",
+    "europepmc:f11522d6c8db": "2026-12-06",
+    "europepmc:f74b0612eaf2": "2026-12-06",
+    "pubmed:1a5e763292f9": "2026-12-06",
+    "pubmed:e190f0b25756": "2026-12-06"
   },
   "format_version": 1,
   "papers": [
@@ -10919,6 +11415,36 @@
       "updated": "",
       "url": "https://arxiv.org/abs/2602.15592",
       "version": "",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "11d118e10f54e42281ca0559dd9fc1af40514394923f62e9a3ff6a1737f07fe1",
+      "abstract_source": "arxiv",
+      "abstract_updated": "2026-11-29T14:35:44Z",
+      "arxiv_id": "2611.39709",
+      "authors": [
+        "Michael Surazhsky",
+        "Yuval Elovici",
+        "Ronen Brafman"
+      ],
+      "doi": "",
+      "first_seen": "2026-12-06",
+      "id": "p-0102f9c78e3465f4b878",
+      "is_open_access": true,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "",
+      "published": "2026-11-29",
+      "seeded": false,
+      "source": "arxiv",
+      "source_id": "2611.39709",
+      "sources": [
+        "arxiv"
+      ],
+      "title": "Persistence Floors: What Copying the Last Frame Already Scores in World-Model Evaluation",
+      "updated": "2026-11-29T14:35:44Z",
+      "url": "https://arxiv.org/abs/2611.39709",
+      "version": "1",
       "year": "2026"
     },
     {
@@ -10995,6 +11521,39 @@
       "year": "2026"
     },
     {
+      "abstract_hash": "510b0c7fab4ef6c942c3681f869820292141b4b3b56ee2e26af7b85ae2eca8fe",
+      "abstract_source": "pubmed",
+      "abstract_updated": "2026-09-29",
+      "arxiv_id": "",
+      "authors": [
+        "Danishuddin",
+        "Md Azizul Haque",
+        "Geet Madhukar",
+        "Shawez Khan",
+        "Shahper Nazeer Khan",
+        "Jong-Joo Kim"
+      ],
+      "doi": "10.1016/j.biotechadv.2026.109040",
+      "first_seen": "2026-12-06",
+      "id": "p-053be54fa6b9ea023d62",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "42716356",
+      "published": "2026-09-09",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "42716356",
+      "sources": [
+        "pubmed"
+      ],
+      "title": "A cellular Digital Twin framework for predictive and mechanistic modeling of drug responses in precision medicine.",
+      "updated": "2026-09-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42716356/",
+      "version": "",
+      "year": "2026"
+    },
+    {
       "abstract_hash": "567d43e84298a85837afc1b306a94b629ef4abf8ce07afbb3d121a8e04ee6a86",
       "abstract_source": "europepmc",
       "abstract_updated": "2026-11-12",
@@ -11010,7 +11569,7 @@
       "first_seen": "2026-11-15",
       "id": "p-05a76bab5b63a10c0549",
       "is_open_access": false,
-      "last_changed": "2026-11-22",
+      "last_changed": "2026-12-06",
       "pmcid": "",
       "pmid": "43014623",
       "published": "2026-11-11",
@@ -11022,7 +11581,7 @@
         "pubmed"
       ],
       "title": "Longevitomics as the Science of the Longevitome: Towards a Unified Systems Science of Healthy Longevity.",
-      "updated": "2026-11-17",
+      "updated": "2026-12-01",
       "url": "https://europepmc.org/article/MED/43014623",
       "version": "",
       "year": "2026"
@@ -11349,8 +11908,8 @@
       "first_seen": "2026-11-15",
       "id": "p-11c7e17ae53f2ce59f88",
       "is_open_access": false,
-      "last_changed": "2026-11-15",
-      "pmcid": "",
+      "last_changed": "2026-12-06",
+      "pmcid": "PMC13834917",
       "pmid": "43010164",
       "published": "2026-11-10",
       "seeded": false,
@@ -11361,7 +11920,7 @@
         "pubmed"
       ],
       "title": "The road ahead for stem cell therapies in type 1 diabetes.",
-      "updated": "2026-11-11",
+      "updated": "2026-12-05",
       "url": "https://europepmc.org/article/MED/43010164",
       "version": "",
       "year": "2026"
@@ -12090,7 +12649,7 @@
       "year": "2026"
     },
     {
-      "abstract_hash": "ed18b05e7ce3961370a143c26b08b58424d421e09a31e60a2d297f077b6fa78a",
+      "abstract_hash": "dfc7e084e28bb23ab59d43fd09c37b0e2de236827b4a8fe6ea698b502cb5f578",
       "abstract_source": "europepmc",
       "abstract_updated": "2026-11-26",
       "arxiv_id": "",
@@ -12105,7 +12664,7 @@
       "first_seen": "2026-11-29",
       "id": "p-25994c881511b7b058b2",
       "is_open_access": true,
-      "last_changed": "2026-11-29",
+      "last_changed": "2026-12-06",
       "pmcid": "",
       "pmid": "",
       "published": "2026-11-25",
@@ -12119,6 +12678,36 @@
       "updated": "2026-11-26",
       "url": "https://europepmc.org/article/PPR/PPR1378121",
       "version": "",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "3c1f8cbf4c070cc0df27def5501fec13553ba59e9fbfd903db4092d31f2a1764",
+      "abstract_source": "arxiv",
+      "abstract_updated": "2026-12-03T17:44:48Z",
+      "arxiv_id": "2612.06157",
+      "authors": [
+        "Zhihao Tang",
+        "Chao Li",
+        "Jun Zhao"
+      ],
+      "doi": "",
+      "first_seen": "2026-12-06",
+      "id": "p-25a6a308b0511097743d",
+      "is_open_access": true,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "",
+      "published": "2026-12-03",
+      "seeded": false,
+      "source": "arxiv",
+      "source_id": "2612.06157",
+      "sources": [
+        "arxiv"
+      ],
+      "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+      "updated": "2026-12-03T17:44:48Z",
+      "url": "https://arxiv.org/abs/2612.06157",
+      "version": "1",
       "year": "2026"
     },
     {
@@ -12167,7 +12756,7 @@
       "first_seen": "2026-11-29",
       "id": "p-289bcb2184436e168841",
       "is_open_access": false,
-      "last_changed": "2026-11-29",
+      "last_changed": "2026-12-06",
       "pmcid": "",
       "pmid": "43103554",
       "published": "2026-11-27",
@@ -12179,7 +12768,7 @@
         "pubmed"
       ],
       "title": "New technologies and cardiovascular longevity: From reactive cardiology to proactive longevity engineering.",
-      "updated": "2026-11-28",
+      "updated": "2026-12-01",
       "url": "https://europepmc.org/article/MED/43103554",
       "version": "",
       "year": "2026"
@@ -12511,6 +13100,71 @@
       "year": "2026"
     },
     {
+      "abstract_hash": "2c6eca337bce71e60108c19e89ccc4c96f338270a3d976baef76656bdf8e0294",
+      "abstract_source": "arxiv",
+      "abstract_updated": "2026-12-02T12:14:08Z",
+      "arxiv_id": "2612.03714",
+      "authors": [
+        "João Su",
+        "Pedro Valente",
+        "Pedro Rito",
+        "Duarte Raposo",
+        "Susana Sargento"
+      ],
+      "doi": "",
+      "first_seen": "2026-12-06",
+      "id": "p-30755d4800e8763b83b4",
+      "is_open_access": true,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "",
+      "published": "2026-12-02",
+      "seeded": false,
+      "source": "arxiv",
+      "source_id": "2612.03714",
+      "sources": [
+        "arxiv"
+      ],
+      "title": "A Scalable Mobility-Aware Network Digital Twin for Full-Stack Beyond 5G Experimentation",
+      "updated": "2026-12-02T12:14:08Z",
+      "url": "https://arxiv.org/abs/2612.03714",
+      "version": "1",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "cf271b196546e5f41a0aa1dbe45407d87805aad8a23c717f0719b5fd221e7974",
+      "abstract_source": "arxiv",
+      "abstract_updated": "2026-12-02T15:52:48Z",
+      "arxiv_id": "2612.04049",
+      "authors": [
+        "Changjing Liu",
+        "Yiming Huang",
+        "Beilei Cui",
+        "Liangjing Shao",
+        "Animesh Garg",
+        "Hongliang Ren"
+      ],
+      "doi": "",
+      "first_seen": "2026-12-06",
+      "id": "p-30fad7f2197d29cf861a",
+      "is_open_access": true,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "",
+      "published": "2026-12-02",
+      "seeded": false,
+      "source": "arxiv",
+      "source_id": "2612.04049",
+      "sources": [
+        "arxiv"
+      ],
+      "title": "PhysVerse: Deformable Simulation-Ready 4D World Modeling from Monocular Videos",
+      "updated": "2026-12-02T15:52:48Z",
+      "url": "https://arxiv.org/abs/2612.04049",
+      "version": "1",
+      "year": "2026"
+    },
+    {
       "abstract_hash": "e0d460ea7989133a8a53734f94b45913dc770977394cb65821b3784fc35a45aa",
       "abstract_source": "europepmc",
       "abstract_updated": "2026-11-20",
@@ -12800,6 +13454,43 @@
       "year": "2026"
     },
     {
+      "abstract_hash": "1f28138a9a578178c7824d303cd20841c80177ce042e9c5870cb0d4e854f2ea7",
+      "abstract_source": "arxiv",
+      "abstract_updated": "2026-11-27T15:53:32Z",
+      "arxiv_id": "2611.37650",
+      "authors": [
+        "Moritz Schillinger",
+        "Maja Schlereth",
+        "Felix Wachter",
+        "Jérémie Gillet",
+        "Guillaume Zahnd",
+        "Adrian Buehler",
+        "Niklas Holzwarth",
+        "Ferdinand Knieling",
+        "Ulrich Rother",
+        "Katharina Breininger"
+      ],
+      "doi": "",
+      "first_seen": "2026-12-06",
+      "id": "p-3706f533f6b73c06add4",
+      "is_open_access": true,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "",
+      "published": "2026-11-27",
+      "seeded": false,
+      "source": "arxiv",
+      "source_id": "2611.37650",
+      "sources": [
+        "arxiv"
+      ],
+      "title": "Tissue-Aware Digital Twins for Fluence and Skin Tone Modeling in Photoacoustic Imaging",
+      "updated": "2026-11-27T15:53:32Z",
+      "url": "https://arxiv.org/abs/2611.37650",
+      "version": "1",
+      "year": "2026"
+    },
+    {
       "abstract_hash": "",
       "arxiv_id": "",
       "doi": "",
@@ -12993,6 +13684,36 @@
       "year": "2026"
     },
     {
+      "abstract_hash": "79a023e632a410ae86ac97a142b914b80e0087135d1f64bf2d5505dc833c8e59",
+      "abstract_source": "arxiv",
+      "abstract_updated": "2026-11-30T05:42:05Z",
+      "arxiv_id": "2611.40497",
+      "authors": [
+        "Linh-Co Bui",
+        "George Pippos",
+        "Feras Dayoub"
+      ],
+      "doi": "",
+      "first_seen": "2026-12-06",
+      "id": "p-3e584b52d86daed4f077",
+      "is_open_access": true,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "",
+      "published": "2026-11-30",
+      "seeded": false,
+      "source": "arxiv",
+      "source_id": "2611.40497",
+      "sources": [
+        "arxiv"
+      ],
+      "title": "Slow-Feature Goal Scoring for Planning and Steering Manipulation Policies with World Models",
+      "updated": "2026-11-30T05:42:05Z",
+      "url": "https://arxiv.org/abs/2611.40497",
+      "version": "1",
+      "year": "2026"
+    },
+    {
       "abstract_hash": "",
       "arxiv_id": "2607.08799",
       "doi": "",
@@ -13008,6 +13729,35 @@
       "title": "HemoPIC: A Physics-Informed Cerebral Hemodynamics Digital Twin for Brain Perfusion",
       "updated": "",
       "url": "https://arxiv.org/abs/2607.08799",
+      "version": "",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "aed0249c8f45cf8ef253c2f5f9f1c721aacf25c4e925a059e710f650e0730400",
+      "abstract_source": "pubmed",
+      "abstract_updated": "2026-12-03",
+      "arxiv_id": "",
+      "authors": [
+        "Jeremy B Green",
+        "Diala Haykal"
+      ],
+      "doi": "10.1016/j.lpm.2026.104359",
+      "first_seen": "2026-12-06",
+      "id": "p-4009f651a6b62b4078db",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "42184901",
+      "published": "2026-05-25",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "42184901",
+      "sources": [
+        "pubmed"
+      ],
+      "title": "AI and longevity medicine: Unlocking predictive and preventive strategies for healthy aging.",
+      "updated": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42184901/",
       "version": "",
       "year": "2026"
     },
@@ -13410,6 +14160,42 @@
       "year": "2026"
     },
     {
+      "abstract_hash": "b7b2e1b070ec9b93149030dd4100dcd0b58c5ee387d274fdde09f56ac4e2d334",
+      "abstract_source": "europepmc",
+      "abstract_updated": "2026-12-05",
+      "arxiv_id": "",
+      "authors": [
+        "Kumar A",
+        "Islam MM",
+        "Judder MI",
+        "Pathak BJ",
+        "Khan MDN",
+        "Jain H",
+        "Kapil M",
+        "Mujtaba MA"
+      ],
+      "doi": "10.2174/0115734099527931261124083507",
+      "first_seen": "2026-12-06",
+      "id": "p-4db00e1e18173433d583",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "43133121",
+      "published": "2026-12-02",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "43133121",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "title": "Generative AI Meets Digital Twins: A New Era in Drug Discovery and Clinical Trials.",
+      "updated": "2026-12-05",
+      "url": "https://europepmc.org/article/MED/43133121",
+      "version": "",
+      "year": "2026"
+    },
+    {
       "abstract_hash": "",
       "arxiv_id": "2503.12531",
       "doi": "",
@@ -13516,6 +14302,75 @@
       "year": "2026"
     },
     {
+      "abstract_hash": "4b764620648ee60b99c0041129e2502464bc737af6d99a30ef67df1e3e0be6ba",
+      "abstract_source": "arxiv",
+      "abstract_updated": "2026-11-30T11:22:12Z",
+      "arxiv_id": "2611.40939",
+      "authors": [
+        "Loc X. Nguyen",
+        "Ji Su Yoon",
+        "Phuong-Nam Tran",
+        "Huy Q. Le",
+        "Eui-Nam Huh",
+        "Zhu Han",
+        "Choong Seon Hong"
+      ],
+      "doi": "",
+      "first_seen": "2026-12-06",
+      "id": "p-573b8f3127e53b29c770",
+      "is_open_access": true,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "",
+      "published": "2026-11-30",
+      "seeded": false,
+      "source": "arxiv",
+      "source_id": "2611.40939",
+      "sources": [
+        "arxiv"
+      ],
+      "title": "EchoWM: Learning Application Feedback for Rate-Preserving Carrier Sleep Control",
+      "updated": "2026-11-30T11:22:12Z",
+      "url": "https://arxiv.org/abs/2611.40939",
+      "version": "1",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "b11941cf8907e7a477acaefa88fb9e8d6b10e5249195ce1e81dcc876d17322d0",
+      "abstract_source": "arxiv",
+      "abstract_updated": "2026-11-29T18:09:25Z",
+      "arxiv_id": "2611.39936",
+      "authors": [
+        "Haoran Shi",
+        "Zhixin Wu",
+        "Chenxi Zheng",
+        "Cheng Xu",
+        "Qiang Huang",
+        "Shengfeng He",
+        "Yangyang Xu",
+        "Jun Yu"
+      ],
+      "doi": "",
+      "first_seen": "2026-12-06",
+      "id": "p-578e0a2fbabbc1da07b6",
+      "is_open_access": true,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "",
+      "published": "2026-11-29",
+      "seeded": false,
+      "source": "arxiv",
+      "source_id": "2611.39936",
+      "sources": [
+        "arxiv"
+      ],
+      "title": "From Actions to Reactions: Learning Instrument-Conditioned Tissue Geometry for Surgical World Modeling",
+      "updated": "2026-11-29T18:09:25Z",
+      "url": "https://arxiv.org/abs/2611.39936",
+      "version": "1",
+      "year": "2026"
+    },
+    {
       "abstract_hash": "",
       "arxiv_id": "",
       "doi": "",
@@ -13533,6 +14388,37 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13155510/",
       "version": "",
       "year": "2025"
+    },
+    {
+      "abstract_hash": "2c730632e62a12994c1ad1f967d0d72217b850b5479d801c0a974a04a92470ec",
+      "abstract_source": "pubmed",
+      "abstract_updated": "2026-12-04",
+      "arxiv_id": "",
+      "authors": [
+        "Francisco Epelde",
+        "Dolores Rexachs",
+        "Álvaro Wong",
+        "Emilio Luque"
+      ],
+      "doi": "10.1016/j.medcli.2026.107639",
+      "first_seen": "2026-12-06",
+      "id": "p-58ebfc6ecab87a570478",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "42849140",
+      "published": "2026-10-08",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "42849140",
+      "sources": [
+        "pubmed"
+      ],
+      "title": "Agent-based simulation and digital twins in heart failure care: Current evidence, validation and implementation barriers.",
+      "updated": "2026-12-04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42849140/",
+      "version": "",
+      "year": "2026"
     },
     {
       "abstract_hash": "17ce3cd46e1ea420b16073116f886e7a6d2f38d4e965789e6e1465a2d1d7aec2",
@@ -13598,6 +14484,36 @@
       "title": "Towards a Clinically Practical Computational Platform for Systematically Adapting Radiation Therapy for Glioma Patients",
       "updated": "",
       "url": "https://doi.org/10.1088/1361-6560/ae9687",
+      "version": "",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "efb2ba31674f8fdbc4839fd9cd812964586a9be3735d2e88c94f557892ca1d83",
+      "abstract_source": "europepmc",
+      "abstract_updated": "2026-12-01",
+      "arxiv_id": "",
+      "authors": [
+        "Mosaddek N",
+        "Mosa ASM",
+        "Maisha L"
+      ],
+      "doi": "10.21203/rs.3.rs-11746568/v1",
+      "first_seen": "2026-12-06",
+      "id": "p-5abd724accab1f6304b3",
+      "is_open_access": true,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "",
+      "published": "2026-11-30",
+      "seeded": false,
+      "source": "europepmc",
+      "source_id": "PPR1381236",
+      "sources": [
+        "europepmc"
+      ],
+      "title": "Evaluating hybrid renewable energy reliability and healthcare resilience in coastal Bangladesh using an R based digital twin",
+      "updated": "2026-12-01",
+      "url": "https://europepmc.org/article/PPR/PPR1381236",
       "version": "",
       "year": "2026"
     },
@@ -13779,6 +14695,40 @@
       "title": "Failure Detection for Surgical Robot Imitation Policies via Flow-Matching World Modeling",
       "updated": "",
       "url": "https://arxiv.org/abs/2607.27511",
+      "version": "",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "394c1ad98b0af15048bdbe66bfa3908d8a0ef3f4f896722af94cf1ea6f63a23f",
+      "abstract_source": "pubmed",
+      "abstract_updated": "2026-11-11",
+      "arxiv_id": "",
+      "authors": [
+        "Peter Trier Mikkelsen",
+        "Adam Omari",
+        "Andreas Frithioff",
+        "Thomas Winther Frederiksen",
+        "Martin Reznitsky",
+        "Mads Sølvsten Sørensen",
+        "Steven Arild Wuyts Andersen"
+      ],
+      "doi": "10.1097/MAO.0000000000005062",
+      "first_seen": "2026-12-06",
+      "id": "p-6231802e24d5f8c51f38",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "42696309",
+      "published": "2026-09-04",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "42696309",
+      "sources": [
+        "pubmed"
+      ],
+      "title": "A Novel Tool to Create Digital Twin Temporal Bone Models for Virtual and 3D-Printing: Proof-of-Concept and Evaluation.",
+      "updated": "2026-11-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42696309/",
       "version": "",
       "year": "2026"
     },
@@ -14087,6 +15037,40 @@
       "year": "2026"
     },
     {
+      "abstract_hash": "8cfce10c80391e25ece91adde1aeefb2bc6b26bb0ca0a8564d138bfbbdb551f2",
+      "abstract_source": "europepmc",
+      "abstract_updated": "2026-12-01",
+      "arxiv_id": "",
+      "authors": [
+        "Neidhardt M",
+        "Bosse L",
+        "Ondruschka B",
+        "Allgoewer K",
+        "Heinemann A",
+        "Schlaefer A"
+      ],
+      "doi": "10.1007/s00292-026-01615-1",
+      "first_seen": "2026-12-06",
+      "id": "p-6744e4b261f37e214893",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "8612841",
+      "pmid": "43111580",
+      "published": "2026-11-30",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "43111580",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "title": "Towards remote minimally invasive tissue sampling in the postmortem setting.",
+      "updated": "2026-12-01",
+      "url": "https://europepmc.org/article/MED/43111580",
+      "version": "",
+      "year": "2026"
+    },
+    {
       "abstract_hash": "c286df086392de7613846b68444269bfec78e9ece52447c8729efbdc52ac6629",
       "abstract_source": "arxiv",
       "abstract_updated": "2026-11-19T12:45:33Z",
@@ -14166,6 +15150,35 @@
       "title": "Electrophysiologically-Informed Digital Twins for Atrial Fibrillation",
       "updated": "",
       "url": "https://doi.org/10.1016/j.media.2026.104131",
+      "version": "",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "e877cf14b5ccf7e1698bafa45520974d59636f8fd3d7a1b0eeeb0412dd2234a0",
+      "abstract_source": "europepmc",
+      "abstract_updated": "2026-12-01",
+      "arxiv_id": "",
+      "authors": [
+        "Sharma R",
+        "Patel A"
+      ],
+      "doi": "10.21203/rs.3.rs-11888266/v1",
+      "first_seen": "2026-12-06",
+      "id": "p-6a05f5750f23833d4009",
+      "is_open_access": true,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "",
+      "published": "2026-11-30",
+      "seeded": false,
+      "source": "europepmc",
+      "source_id": "PPR1380941",
+      "sources": [
+        "europepmc"
+      ],
+      "title": "AutoPhys:Autonomous Discovery and FalsificationofClinical World-Model Dynamics",
+      "updated": "2026-12-01",
+      "url": "https://europepmc.org/article/PPR/PPR1380941",
       "version": "",
       "year": "2026"
     },
@@ -14484,6 +15497,38 @@
       "year": "2026"
     },
     {
+      "abstract_hash": "4c20e8b80fc0863187e81862fc9d69c453fbc8ea15680799454273d4fa618b6c",
+      "abstract_source": "pubmed",
+      "abstract_updated": "2026-10-08",
+      "arxiv_id": "",
+      "authors": [
+        "Jón Ingi Hlynsson",
+        "Kristofer Vernmark",
+        "Catharina Lutovsky",
+        "Gerhard Andersson",
+        "Per Carlbring"
+      ],
+      "doi": "10.1016/j.invent.2026.100999",
+      "first_seen": "2026-12-06",
+      "id": "p-7582437789764504eb9e",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "PMC13639969",
+      "pmid": "42840561",
+      "published": "2026-09-18",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "42840561",
+      "sources": [
+        "pubmed"
+      ],
+      "title": "Patient experience and psychologists' attitudes toward AI in psychological treatment: A topic-modeling study.",
+      "updated": "2026-10-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42840561/",
+      "version": "",
+      "year": "2026"
+    },
+    {
       "abstract_hash": "d85efaa66252e2e77c6ba99f8d28af54e7d833e4b835e1271f2ba7fa7e995249",
       "abstract_source": "arxiv",
       "abstract_updated": "2026-11-24T22:10:25Z",
@@ -14605,6 +15650,37 @@
       "year": "2026"
     },
     {
+      "abstract_hash": "b5e296150f7f4c47e41de8f526851f251243cabd357cb8db114587fd5d4c83cf",
+      "abstract_source": "europepmc",
+      "abstract_updated": "2026-12-05",
+      "arxiv_id": "",
+      "authors": [
+        "M C",
+        "F R S",
+        "B S M"
+      ],
+      "doi": "10.1080/03639045.2026.2774977",
+      "first_seen": "2026-12-06",
+      "id": "p-78c4c92cb405ffa38ea9",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "43135947",
+      "published": "2026-12-04",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "43135947",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "title": "A Review on Artificial Intelligence in Nanomedicine: Optimizing Pharmaceutical Formulations and Drug Delivery.",
+      "updated": "2026-12-05",
+      "url": "https://europepmc.org/article/MED/43135947",
+      "version": "",
+      "year": "2026"
+    },
+    {
       "abstract_hash": "",
       "arxiv_id": "2605.28111",
       "doi": "",
@@ -14668,6 +15744,35 @@
       "title": "It's about time: modeling circadian regulation of cardiac electrophysiology and arrhythmogenesis.",
       "updated": "2026-10-23",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42911378/",
+      "version": "",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "917f379e2271fed62e7df088f2edc9ddfd9855115536ed5a85744a05fc2a5c51",
+      "abstract_source": "europepmc",
+      "abstract_updated": "2026-12-03",
+      "arxiv_id": "",
+      "authors": [
+        "Ucdal M",
+        "Boga I"
+      ],
+      "doi": "10.21203/rs.3.rs-11454315/v1",
+      "first_seen": "2026-12-06",
+      "id": "p-7b92afd43ba88cab9d8a",
+      "is_open_access": true,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "",
+      "published": "2026-12-02",
+      "seeded": false,
+      "source": "europepmc",
+      "source_id": "PPR1383529",
+      "sources": [
+        "europepmc"
+      ],
+      "title": "Forecasting neutrophil recovery in neutropenic fever with a digital twin and conformal uncertainty: a retrospective multi-database cohort study",
+      "updated": "2026-12-03",
+      "url": "https://europepmc.org/article/PPR/PPR1383529",
       "version": "",
       "year": "2026"
     },
@@ -14827,6 +15932,41 @@
       "year": "2026"
     },
     {
+      "abstract_hash": "7b552a522101bac28bae021ad98c28b8291fade18ad6e2968deb09cb5fa1382a",
+      "abstract_source": "arxiv",
+      "abstract_updated": "2026-11-29T16:11:46Z",
+      "arxiv_id": "2611.39819",
+      "authors": [
+        "Anh Vu Tran",
+        "Ziheng Deng",
+        "Yilin Lyu",
+        "Mengxiao Wang",
+        "Vivek Muthurangu",
+        "Mark YY Chan",
+        "Ching-Hui Sia",
+        "Lei Li"
+      ],
+      "doi": "",
+      "first_seen": "2026-12-06",
+      "id": "p-7f63b73713b4dd8a959a",
+      "is_open_access": true,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "",
+      "published": "2026-11-29",
+      "seeded": false,
+      "source": "arxiv",
+      "source_id": "2611.39819",
+      "sources": [
+        "arxiv"
+      ],
+      "title": "PhysCARD: Physics-Grounded Reaction-Diffusion Learning for Long-Horizon Electrophysiology Simulation in Cardiac Digital Twins",
+      "updated": "2026-11-29T16:11:46Z",
+      "url": "https://arxiv.org/abs/2611.39819",
+      "version": "1",
+      "year": "2026"
+    },
+    {
       "abstract_hash": "80093ba64dbd34c67c2ba33119862288f479a8d0772977b2be0eb6a59c77f3a3",
       "abstract_source": "europepmc",
       "abstract_updated": "2026-11-07",
@@ -14853,6 +15993,70 @@
       "title": "Multimodality imaging to enhance substrate characterization for ventricular tachycardia ablation: what's new?",
       "updated": "2026-11-07",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42989946/",
+      "version": "",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "bef618cfe85a76a969f6e409e3d48fad6ca6ed096b78bd062450f96841c5f6c5",
+      "abstract_source": "europepmc",
+      "abstract_updated": "2026-12-01",
+      "arxiv_id": "",
+      "authors": [
+        "Kaiser LC",
+        "Jaoui W",
+        "Müller C",
+        "Schmiel M",
+        "Alavinejad N",
+        "Rumińska A",
+        "Zhang L",
+        "Ludwig C",
+        "Maas L",
+        "Nikolić M",
+        "Torres Fernández LA",
+        "Bosco G",
+        "Puhleva D",
+        "Mokhlesi A",
+        "Siefer O",
+        "John F",
+        "Höpker K",
+        "Weber J",
+        "Hegedüs B",
+        "Doerr F",
+        "Bölükbas S",
+        "Panse JP",
+        "Hagmeyer L",
+        "Alves CP",
+        "Werr L",
+        "Germer M",
+        "Schumacher A",
+        "Bogus M",
+        "Courts C",
+        "Quaas A",
+        "Büttner R",
+        "Genovese G",
+        "Cartolano M",
+        "Lehmann K",
+        "Peifer M",
+        "Thomas RK",
+        "George J"
+      ],
+      "doi": "10.64898/2026.11.26.769450",
+      "first_seen": "2026-12-06",
+      "id": "p-814d9f164c9e76e5cf98",
+      "is_open_access": true,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "",
+      "published": "2026-11-30",
+      "seeded": false,
+      "source": "europepmc",
+      "source_id": "PPR1381621",
+      "sources": [
+        "europepmc"
+      ],
+      "title": "Therapy-driven clonal selection links genomic heterogeneity to transcriptional cell-state adaptation in small cell lung cancer",
+      "updated": "2026-12-01",
+      "url": "https://europepmc.org/article/PPR/PPR1381621",
       "version": "",
       "year": "2026"
     },
@@ -15061,7 +16265,7 @@
       "year": "2026"
     },
     {
-      "abstract_hash": "ad5263776ff96e9d8b6fb517329c147fbf0b7be8a10b317860f523da1338b213",
+      "abstract_hash": "ca83025a6f1a71170a606484018a1af8e7ab563dd0209d15e19bfdfbafa2ce89",
       "abstract_source": "europepmc",
       "abstract_updated": "2026-11-28",
       "arxiv_id": "",
@@ -15080,9 +16284,9 @@
       "doi": "10.1186/s40635-026-01004-1",
       "first_seen": "2026-11-29",
       "id": "p-86b4e5f8c34ebbb9c267",
-      "is_open_access": false,
-      "last_changed": "2026-11-29",
-      "pmcid": "11790099",
+      "is_open_access": true,
+      "last_changed": "2026-12-06",
+      "pmcid": "PMC13815079",
       "pmid": "43102777",
       "published": "2026-11-27",
       "seeded": false,
@@ -15093,8 +16297,44 @@
         "pubmed"
       ],
       "title": "Digital twin-based simulation of physiological responses to prone positioning in mechanically ventilated ICU patients.",
-      "updated": "2026-11-28",
+      "updated": "2026-11-29",
       "url": "https://europepmc.org/article/MED/43102777",
+      "version": "",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "de21e387803758323008ef7e8f5d87f417c184d3b71a400acc951cc36f969938",
+      "abstract_source": "europepmc",
+      "abstract_updated": "2026-12-03",
+      "arxiv_id": "",
+      "authors": [
+        "Yan RZ",
+        "Wu RF",
+        "Liu JJ",
+        "Xiao CY",
+        "Huang M",
+        "Pan CA",
+        "Hu JF",
+        "Hu M"
+      ],
+      "doi": "10.3760/cma.j.cn112144-20260224-00127",
+      "first_seen": "2026-12-06",
+      "id": "p-87244d88fee7d0137400",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "43127876",
+      "published": "2026-12-03",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "43127876",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "title": "[Multidimensional collaborative simulation-based design and fabrication validation of the morphology and structure of personalized biomimetic porous implants].",
+      "updated": "2026-12-03",
+      "url": "https://europepmc.org/article/MED/43127876",
       "version": "",
       "year": "2026"
     },
@@ -15379,6 +16619,35 @@
       "year": "2026"
     },
     {
+      "abstract_hash": "37a3a48f8f594ada68a0ceb92949406f9440a58d2ea180ecb6379208c95b2a01",
+      "abstract_source": "pubmed",
+      "abstract_updated": "2026-12-02",
+      "arxiv_id": "",
+      "authors": [
+        "Iram Rafiq",
+        "Mohammad Ahsan Chishti"
+      ],
+      "doi": "10.1177/09287329261509124",
+      "first_seen": "2026-12-06",
+      "id": "p-8de67c5a70d762c1e1a0",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "43122450",
+      "published": "2026-12-02",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "43122450",
+      "sources": [
+        "pubmed"
+      ],
+      "title": "Next-generation healthcare through digital twins: A comprehensive review of technologies, clinical applications, and future research directions.",
+      "updated": "2026-12-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122450/",
+      "version": "",
+      "year": "2026"
+    },
+    {
       "abstract_hash": "",
       "arxiv_id": "2608.20284",
       "doi": "",
@@ -15434,6 +16703,36 @@
       "updated": "2026-11-19T03:57:48Z",
       "url": "https://arxiv.org/abs/2611.28136",
       "version": "1",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "6e6fc4f1d32a83ca536a5bed401ffe474fdc88a60aefbee521e4a6d4494dc39c",
+      "abstract_source": "europepmc",
+      "abstract_updated": "2026-12-02",
+      "arxiv_id": "",
+      "authors": [
+        "Kang L",
+        "Ding R",
+        "Shao D"
+      ],
+      "doi": "10.1109/jbhi.2026.3759044",
+      "first_seen": "2026-12-06",
+      "id": "p-90ab921903fe815d0afa",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "43117860",
+      "published": "2026-12-01",
+      "seeded": false,
+      "source": "europepmc",
+      "source_id": "43117860",
+      "sources": [
+        "europepmc"
+      ],
+      "title": "TAME-MG: Timeliness-Aware Edge Scheduling for Federated Wearable Digital Twins.",
+      "updated": "2026-12-02",
+      "url": "https://europepmc.org/article/MED/43117860",
+      "version": "",
       "year": "2026"
     },
     {
@@ -15714,6 +17013,36 @@
       "year": "2026"
     },
     {
+      "abstract_hash": "4c06b7fd9123a405a36171afd04e593de83fdc2bff63f8a8448a2ab9021e9285",
+      "abstract_source": "pubmed",
+      "abstract_updated": "2026-12-03",
+      "arxiv_id": "",
+      "authors": [
+        "Numi Sveinsson Cepero",
+        "Boyang Gan",
+        "Shawn C Shadden"
+      ],
+      "doi": "10.1007/s13239-026-00868-4",
+      "first_seen": "2026-12-06",
+      "id": "p-9b7978b7b50c4c3fcec2",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "8148362",
+      "pmid": "43133012",
+      "published": "2026-12-03",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "43133012",
+      "sources": [
+        "pubmed"
+      ],
+      "title": "MIROS: An Automated Workflow for Image-based Reduced-Order Hemodynamic Simulation from Medical Images.",
+      "updated": "2026-12-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133012/",
+      "version": "",
+      "year": "2026"
+    },
+    {
       "abstract_hash": "",
       "arxiv_id": "",
       "doi": "",
@@ -15750,6 +17079,39 @@
       "url": "https://arxiv.org/abs/2505.19785",
       "version": "",
       "year": "2025"
+    },
+    {
+      "abstract_hash": "0a7c4128e10ad5aa5101e29b5fe7bf59cf830923d202fb44c6c80347103793fd",
+      "abstract_source": "europepmc",
+      "abstract_updated": "2026-11-28",
+      "arxiv_id": "",
+      "authors": [
+        "Coskun A",
+        "Streichert T",
+        "Weninger J",
+        "Canbay A",
+        "Özçürümez M"
+      ],
+      "doi": "10.1515/cclm-2025-1518",
+      "first_seen": "2026-12-06",
+      "id": "p-9c76753611c3d7fc3165",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "43104771",
+      "published": "2026-11-30",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "43104771",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "title": "Hierarchy of decision limit models: from population-based decision limits to digital twins.",
+      "updated": "2026-11-28",
+      "url": "https://europepmc.org/article/MED/43104771",
+      "version": "",
+      "year": "2026"
     },
     {
       "abstract_hash": "c43d11148c552fb203d9d51e526314941fbf009c9b74197fed3a9e0bf3601668",
@@ -16043,6 +17405,80 @@
       "year": "2026"
     },
     {
+      "abstract_hash": "efe44bf38fe8f433811345e47fc594adeb11ca6848bea313db686a5f2970b0e5",
+      "abstract_source": "europepmc",
+      "abstract_updated": "2026-12-03",
+      "arxiv_id": "",
+      "authors": [
+        "Pour HH",
+        "Zhorzholianni M",
+        "Zlatintsi A",
+        "Efthymiou N",
+        "Karachalios D",
+        "Mineur L",
+        "Handels H",
+        "Kalisperakis E",
+        "Karantinos T",
+        "Andreou C",
+        "Borgwardt S",
+        "Maragos P",
+        "Smyrnis N",
+        "Korda A"
+      ],
+      "doi": "10.21203/rs.3.rs-11944469/v1",
+      "first_seen": "2026-12-06",
+      "id": "p-a1db20ac87fe2d852500",
+      "is_open_access": true,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "",
+      "published": "2026-12-02",
+      "seeded": false,
+      "source": "europepmc",
+      "source_id": "PPR1383657",
+      "sources": [
+        "europepmc"
+      ],
+      "title": "Longitudinal Facial Dynamics for Individualized Digital Twins of Psychopathology in Psychosis",
+      "updated": "2026-12-03",
+      "url": "https://europepmc.org/article/PPR/PPR1383657",
+      "version": "",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "f8ae0a6c5a7ab8688f9fc0ee75dfd58424be740cc4e2ef8b6806b759d4fc63cc",
+      "abstract_source": "pubmed",
+      "abstract_updated": "2026-10-23",
+      "arxiv_id": "",
+      "authors": [
+        "Laura Antonia Cerbone",
+        "Youfang Lai",
+        "Xun Jia",
+        "Steven K Boyd",
+        "Giovanni Mettivier",
+        "Paolo Russo"
+      ],
+      "doi": "10.1016/j.ejrad.2026.113198",
+      "first_seen": "2026-12-06",
+      "id": "p-a2582bcfa55d070aae50",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "42691744",
+      "published": "2026-08-31",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "42691744",
+      "sources": [
+        "pubmed"
+      ],
+      "title": "Patient dose in HR-pQCT bone scans can be reduced by suitably setting the tube start angle: A proof of concept.",
+      "updated": "2026-10-23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42691744/",
+      "version": "",
+      "year": "2026"
+    },
+    {
       "abstract_hash": "",
       "arxiv_id": "",
       "doi": "",
@@ -16109,6 +17545,38 @@
       "updated": "",
       "url": "https://arxiv.org/abs/2512.08029",
       "version": "",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "da79c079f0e2902330911e5db5010ff0ec012a90d814baf720e00b948c00cc17",
+      "abstract_source": "arxiv",
+      "abstract_updated": "2026-12-03T02:58:33Z",
+      "arxiv_id": "2612.04875",
+      "authors": [
+        "Angela Zhao",
+        "Lee A. Goeddel",
+        "Charles H. Brown",
+        "Nauder Faraday",
+        "Ciprian M. Crainiceanu"
+      ],
+      "doi": "",
+      "first_seen": "2026-12-06",
+      "id": "p-a67b09252d270e99b2ea",
+      "is_open_access": true,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "",
+      "published": "2026-12-03",
+      "seeded": false,
+      "source": "arxiv",
+      "source_id": "2612.04875",
+      "sources": [
+        "arxiv"
+      ],
+      "title": "Digital twins for blood pressure during cardiac surgery: Sky bridge functional autoencoders",
+      "updated": "2026-12-03T02:58:33Z",
+      "url": "https://arxiv.org/abs/2612.04875",
+      "version": "1",
       "year": "2026"
     },
     {
@@ -16181,6 +17649,38 @@
       "updated": "",
       "url": "https://arxiv.org/abs/2609.35545",
       "version": "",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "6c6aeda2ebfe057829ebb30e2f0b3451ff57226759425a8520f887901227cb8c",
+      "abstract_source": "arxiv",
+      "abstract_updated": "2026-12-02T17:26:18Z",
+      "arxiv_id": "2612.04199",
+      "authors": [
+        "Yoav Wald",
+        "Xiang Gao",
+        "Sumit Chopra",
+        "Juho Lee",
+        "Rajesh Ranganath"
+      ],
+      "doi": "",
+      "first_seen": "2026-12-06",
+      "id": "p-ad84bc2e3362eaa9d6af",
+      "is_open_access": true,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "",
+      "published": "2026-12-02",
+      "seeded": false,
+      "source": "arxiv",
+      "source_id": "2612.04199",
+      "sources": [
+        "arxiv"
+      ],
+      "title": "Competing Event World Models: Autoregressive Generation Under Interventions on When and What to Do",
+      "updated": "2026-12-02T17:26:18Z",
+      "url": "https://arxiv.org/abs/2612.04199",
+      "version": "1",
       "year": "2026"
     },
     {
@@ -16276,6 +17776,39 @@
       "title": "A Digital-Twin Framework for Forecasting Treatment-Day Imaging with Contour Uncertainty in Adaptive Proton Radiotherapy",
       "updated": "",
       "url": "https://arxiv.org/abs/2609.24725",
+      "version": "",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "e80525c621456a38e2a281c65aaba2097cfefa91cad8eb1c4a28ec8666e2df40",
+      "abstract_source": "pubmed",
+      "abstract_updated": "2026-10-11",
+      "arxiv_id": "",
+      "authors": [
+        "Anchao Song",
+        "Panpan Jia",
+        "Jing Luo",
+        "Xiaoli Pang",
+        "Yongqun He",
+        "Yi-Wei Tang"
+      ],
+      "doi": "10.1080/22221751.2026.2731499",
+      "first_seen": "2026-12-06",
+      "id": "p-b00b87b94a4411b82a24",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "PMC13652061",
+      "pmid": "42704107",
+      "published": "2026-10-01",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "42704107",
+      "sources": [
+        "pubmed"
+      ],
+      "title": "Machine learning-enabled wastewater-based surveillance for emerging pathogen detection and monitoring: current applications, challenges, and future prospects.",
+      "updated": "2026-10-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42704107/",
       "version": "",
       "year": "2026"
     },
@@ -16641,6 +18174,34 @@
       "year": "2026"
     },
     {
+      "abstract_hash": "71aba1c4f51e9d610dc431aaa66d69d26d7d06ec9f11ba9d780ff698529ddce0",
+      "abstract_source": "pubmed",
+      "abstract_updated": "2026-10-09",
+      "arxiv_id": "",
+      "authors": [
+        "Sudhir Kumar Upadhyay"
+      ],
+      "doi": "10.1016/j.plantsci.2026.113469",
+      "first_seen": "2026-12-06",
+      "id": "p-bc5a3a005c2755c74250",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "42772460",
+      "published": "2026-09-22",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "42772460",
+      "sources": [
+        "pubmed"
+      ],
+      "title": "Rhizosphere engineering 2.0: Predictive microbiome design for climate-resilient agriculture, sustainable food production, and global food security.",
+      "updated": "2026-10-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42772460/",
+      "version": "",
+      "year": "2026"
+    },
+    {
       "abstract_hash": "",
       "arxiv_id": "2607.13877",
       "doi": "",
@@ -16830,6 +18391,38 @@
       "year": "2026"
     },
     {
+      "abstract_hash": "34a7587c4642dfe60979c347e4431001e1a63e2a36ed60581ae49690b551470c",
+      "abstract_source": "pubmed",
+      "abstract_updated": "2026-10-09",
+      "arxiv_id": "",
+      "authors": [
+        "Lingyu Li",
+        "Liangjie Sun",
+        "Shumin Li",
+        "Wai-Ki Ching",
+        "Zhi-Ping Liu"
+      ],
+      "doi": "10.1002/qub2.70056",
+      "first_seen": "2026-12-06",
+      "id": "p-c47ebeb8153cecfd65d1",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "PMC13642054",
+      "pmid": "42845656",
+      "published": "2026-09-23",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "42845656",
+      "sources": [
+        "pubmed"
+      ],
+      "title": "Cell dynamics on energy landscape: Comparing attractor detection in Boolean network and diffusion-based models under in silico gene perturbations.",
+      "updated": "2026-10-09",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42845656/",
+      "version": "",
+      "year": "2026"
+    },
+    {
       "abstract_hash": "",
       "arxiv_id": "",
       "doi": "",
@@ -16845,6 +18438,42 @@
       "title": "Towards building a World Model to simulate perturbation-induced cellular dynamics by AlphaCell",
       "updated": "",
       "url": "https://www.biorxiv.org/content/10.64898/2026.03.02.709176v1",
+      "version": "",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "41d482536dfc7865b2648cb755a860ddb229c7cbbbbb98309ebcef2122082e27",
+      "abstract_source": "pubmed",
+      "abstract_updated": "2026-11-12",
+      "arxiv_id": "",
+      "authors": [
+        "Ting Zhang",
+        "Rongxin Zhang",
+        "Xin Zeng",
+        "Min Zeng",
+        "Yuanhang Xu",
+        "Yue Xiong",
+        "Ge Zhang",
+        "Daqing Guo",
+        "Dezhong Yao"
+      ],
+      "doi": "10.1007/s11571-026-10439-x",
+      "first_seen": "2026-12-06",
+      "id": "p-c5908910045d6677f22b",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "PMC13009331",
+      "pmid": "41883491",
+      "published": "2026-03-24",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "41883491",
+      "sources": [
+        "pubmed"
+      ],
+      "title": "A new BCI paradigm based on biological brain - digital twin brain dialogue.",
+      "updated": "2026-11-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41883491/",
       "version": "",
       "year": "2026"
     },
@@ -17015,6 +18644,40 @@
       "title": "Integrating EMT Dynamics in Model-Based Metastasis Prediction",
       "updated": "",
       "url": "https://doi.org/10.1016/j.cmpb.2026.109390",
+      "version": "",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "228018870e9932987b1f5e01cec4a627672c8cbf3ab59c715f038a345c9c0197",
+      "abstract_source": "pubmed",
+      "abstract_updated": "2026-11-12",
+      "arxiv_id": "",
+      "authors": [
+        "Ibtihaj Ahmad",
+        "Jing Qu",
+        "Qi Zhang",
+        "Xiaoyan Zhou",
+        "Chu Qingyin",
+        "Ran WenHao",
+        "Fuzhong Xue"
+      ],
+      "doi": "10.1007/s13755-026-00452-z",
+      "first_seen": "2026-12-06",
+      "id": "p-c93c8ace85591f0492c3",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "PMC13109530",
+      "pmid": "42039930",
+      "published": "2026-04-24",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "42039930",
+      "sources": [
+        "pubmed"
+      ],
+      "title": "From EHR chaos to clinical clarity: enhancing foundational encoders with task-specific attention for domain-oriented representation learning in downstream clinical applications.",
+      "updated": "2026-11-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42039930/",
       "version": "",
       "year": "2026"
     },
@@ -17223,6 +18886,36 @@
       "year": "2026"
     },
     {
+      "abstract_hash": "b78bf0fe7c8db3f71699c8a733106bb13e5b7cf9584b7cac405c01b0b2e4e3f3",
+      "abstract_source": "europepmc",
+      "abstract_updated": "2026-12-02",
+      "arxiv_id": "",
+      "authors": [
+        "Ghasemiyanghotbabadi S",
+        "Ghasemian F"
+      ],
+      "doi": "10.1163/15718093-bja10189",
+      "first_seen": "2026-12-06",
+      "id": "p-d1bc2c84446e99bc1d05",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "43118964",
+      "published": "2026-11-26",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "43118964",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "title": "Digital Ghosts in the Machine: The Post-Mortem Legal Status of Medical Digital Twins and Hereditary Data Rights.",
+      "updated": "2026-12-02",
+      "url": "https://europepmc.org/article/MED/43118964",
+      "version": "",
+      "year": "2026"
+    },
+    {
       "abstract_hash": "",
       "arxiv_id": "2607.21403",
       "doi": "",
@@ -17361,6 +19054,36 @@
       "year": "2026"
     },
     {
+      "abstract_hash": "f8f40268f72bb8e332cd018e11d7aeab1ead923ced95724d366d27e3ad8e53b8",
+      "abstract_source": "europepmc",
+      "abstract_updated": "2026-12-03",
+      "arxiv_id": "",
+      "authors": [
+        "Amato LG",
+        "Mazzoni A"
+      ],
+      "doi": "10.1088/2516-1091/aec9b6",
+      "first_seen": "2026-12-06",
+      "id": "p-d5e07ceb9ba4d8961e47",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "43125719",
+      "published": "2026-12-02",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "43125719",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "title": "Neuroengineering Methods for the Identification of EEG and MEG Biomarkers for Dementia.",
+      "updated": "2026-12-03",
+      "url": "https://europepmc.org/article/MED/43125719",
+      "version": "",
+      "year": "2026"
+    },
+    {
       "abstract_hash": "",
       "arxiv_id": "2606.19889",
       "doi": "",
@@ -17482,6 +19205,36 @@
       "year": "2026"
     },
     {
+      "abstract_hash": "608abb64330fc611a4f745921aa7a0ba38d6b034cf19f306b2ca8a561fd33727",
+      "abstract_source": "pubmed",
+      "abstract_updated": "2026-08-13",
+      "arxiv_id": "",
+      "authors": [
+        "Francesca E Ridler",
+        "Matthew P M Graham-Brown",
+        "Roseanne E Billany"
+      ],
+      "doi": "10.1080/0886022X.2026.2626621",
+      "first_seen": "2026-12-06",
+      "id": "p-dcf402c3dbac2661ad71",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "PMC12958384",
+      "pmid": "41772838",
+      "published": "2026-03-02",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "41772838",
+      "sources": [
+        "pubmed"
+      ],
+      "title": "Cardiorespiratory fitness and left ventricular recovery after kidney transplantation: evidence, gaps, and future directions.",
+      "updated": "2026-08-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41772838/",
+      "version": "",
+      "year": "2026"
+    },
+    {
       "abstract_hash": "",
       "arxiv_id": "2506.02327",
       "doi": "",
@@ -17567,6 +19320,44 @@
       "title": "Toward Safe Autonomous Robotic Endovascular Interventions using World Models",
       "updated": "",
       "url": "https://arxiv.org/abs/2604.20151",
+      "version": "",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "3f3d00d02cde39120691c72840619074aa776a4b4ba1874077765de1241033df",
+      "abstract_source": "europepmc",
+      "abstract_updated": "2026-12-05",
+      "arxiv_id": "",
+      "authors": [
+        "Picó-Cabiró S",
+        "Zingaro A",
+        "Puche-García V",
+        "Lialios D",
+        "Vázquez M",
+        "Echebarria B",
+        "Izquierdo M",
+        "Carreras F",
+        "Saiz J",
+        "Casoni E"
+      ],
+      "doi": "10.1016/j.cmpb.2026.109728",
+      "first_seen": "2026-12-06",
+      "id": "p-e265e3ab33ab14640228",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "43131639",
+      "published": "2026-11-27",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "43131639",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "title": "A biatrial digital twin integrating electrophysiology, mechanics and circulation: From physiology to atrial fibrillation.",
+      "updated": "2026-12-05",
+      "url": "https://europepmc.org/article/MED/43131639",
       "version": "",
       "year": "2026"
     },
@@ -17855,6 +19646,39 @@
       "updated": "",
       "url": "https://arxiv.org/abs/2607.15492",
       "version": "",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "a1e5c65846784973ecd9b64c6c6a3a9d0fd875b6257bc997e910454686fcb1ca",
+      "abstract_source": "arxiv",
+      "abstract_updated": "2026-12-01T06:14:59Z",
+      "arxiv_id": "2612.01070",
+      "authors": [
+        "Soumitri Chattopadhyay",
+        "Yujie Wang",
+        "Debabrata Mandal",
+        "Basar Demir",
+        "Marc Niethammer",
+        "Praneeth Chakravarthula"
+      ],
+      "doi": "",
+      "first_seen": "2026-12-06",
+      "id": "p-e72d7fdf7255aa14c4db",
+      "is_open_access": true,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "",
+      "published": "2026-12-01",
+      "seeded": false,
+      "source": "arxiv",
+      "source_id": "2612.01070",
+      "sources": [
+        "arxiv"
+      ],
+      "title": "DRONE: Diffractive Optical Neural Networks for Ultra-Light-Weight Medical Image Segmentation",
+      "updated": "2026-12-01T06:14:59Z",
+      "url": "https://arxiv.org/abs/2612.01070",
+      "version": "1",
       "year": "2026"
     },
     {
@@ -18323,6 +20147,37 @@
       "year": "2026"
     },
     {
+      "abstract_hash": "ecf05583d6b297b8cf77a1657b11cdeed8796f850ad9342e238d197dde341a60",
+      "abstract_source": "pubmed",
+      "abstract_updated": "2026-09-02",
+      "arxiv_id": "",
+      "authors": [
+        "Guozhong Dong",
+        "Xiaoxiao Tan",
+        "Peijiang Yuan",
+        "Yanyan Li"
+      ],
+      "doi": "10.1080/07853890.2026.2658879",
+      "first_seen": "2026-12-06",
+      "id": "p-f66d3fb86ec8bd81b272",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "PMC13104011",
+      "pmid": "42015736",
+      "published": "2026-04-22",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "42015736",
+      "sources": [
+        "pubmed"
+      ],
+      "title": "Artificial intelligence and wearable sensors in sports injury risk prediction: current status and future perspectives.",
+      "updated": "2026-09-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42015736/",
+      "version": "",
+      "year": "2026"
+    },
+    {
       "abstract_hash": "3748fd9ca0d6ff5834dbcaa9c57e0336e5ba4e2a4002f3eecc0fd216b5e9793b",
       "abstract_source": "europepmc",
       "abstract_updated": "2026-11-12",
@@ -18357,6 +20212,38 @@
       "updated": "2026-11-20",
       "url": "https://europepmc.org/article/PPR/PPR1364816",
       "version": "",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "a506ad72a41730b42b970367f0988614441a8ef88632146216db75419b6520e2",
+      "abstract_source": "arxiv",
+      "abstract_updated": "2026-12-03T14:00:05Z",
+      "arxiv_id": "2612.05724",
+      "authors": [
+        "Daniele Molino",
+        "Camillo Maria Caruso",
+        "Filippo Ruffini",
+        "Valerio Guarrasi",
+        "Paolo Soda"
+      ],
+      "doi": "",
+      "first_seen": "2026-12-06",
+      "id": "p-f799e8db5bf68aa47aaa",
+      "is_open_access": true,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "",
+      "published": "2026-12-03",
+      "seeded": false,
+      "source": "arxiv",
+      "source_id": "2612.05724",
+      "sources": [
+        "arxiv"
+      ],
+      "title": "GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction",
+      "updated": "2026-12-03T14:00:05Z",
+      "url": "https://arxiv.org/abs/2612.05724",
+      "version": "1",
       "year": "2026"
     },
     {
@@ -18434,6 +20321,83 @@
       "updated": "2026-11-27",
       "url": "https://europepmc.org/article/MED/42933397",
       "version": "",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "5d93e85bcfd640ddbe3cc0dc814e7edce302efb546a1f5fb122b64724939eab2",
+      "abstract_source": "arxiv",
+      "abstract_updated": "2026-12-03T02:13:15Z",
+      "arxiv_id": "2612.04833",
+      "authors": [
+        "Ziqi Wen",
+        "Ting Xu",
+        "Aidi Lin",
+        "Kai Yu",
+        "Jiawei Liang",
+        "Jiayu Feng",
+        "Yuliang Wei",
+        "Zhi Da Soh",
+        "Lianyu Wang",
+        "Xian Lin",
+        "Min Dang",
+        "Yangqin Feng",
+        "Liangli Zhen",
+        "Bo Liu",
+        "Qingsheng Peng",
+        "Xiayin Zhang",
+        "Can Can Xue",
+        "Lei Li",
+        "Hongwei Bran Li",
+        "Cheng Chen",
+        "Zhe Xu",
+        "Weide Liu",
+        "Yuqian Chen",
+        "Yan Wang",
+        "Tian Lin",
+        "Yawen Guo",
+        "Shujun Wang",
+        "Yitian Zhao",
+        "Runqiu Huang",
+        "Yang Bai",
+        "Jun Cheng",
+        "Xinjian Chen",
+        "Victor Koh",
+        "Christopher Kai Shun Leung",
+        "Hong Wu",
+        "Qiang Wei",
+        "Fei Tang",
+        "Dahai Zhao",
+        "Yanyan Chen",
+        "Imran Razzak",
+        "Juan Helen Zhou",
+        "Calvin Woon Loong Chin",
+        "Yanda Meng",
+        "Christopher Chen",
+        "Yang Wang",
+        "Roger S-Y Foo",
+        "Huazhu Fu",
+        "Haoyu Chen",
+        "Ching-Yu Cheng",
+        "Meng Wang"
+      ],
+      "doi": "",
+      "first_seen": "2026-12-06",
+      "id": "p-f87f545268641d62c9e9",
+      "is_open_access": true,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "",
+      "published": "2026-12-03",
+      "seeded": false,
+      "source": "arxiv",
+      "source_id": "2612.04833",
+      "sources": [
+        "arxiv"
+      ],
+      "title": "A Generalist World Model of Human Anatomy from Sparse Medical Observations",
+      "updated": "2026-12-03T02:13:15Z",
+      "url": "https://arxiv.org/abs/2612.04833",
+      "version": "1",
       "year": "2026"
     },
     {
@@ -18518,6 +20482,50 @@
       "updated": "2026-11-19T06:55:57Z",
       "url": "https://arxiv.org/abs/2611.25610",
       "version": "1",
+      "year": "2026"
+    },
+    {
+      "abstract_hash": "e49fd3e7e57b79c24902e37626a943b88c5e4fe567fbe38af7ebdc3d95969213",
+      "abstract_source": "europepmc",
+      "abstract_updated": "2026-12-03",
+      "arxiv_id": "",
+      "authors": [
+        "Gonzalez-Martin P",
+        "Jimenez A",
+        "Zingaro A",
+        "Butakoff C",
+        "Pozo J",
+        "Santiago A",
+        "Monaci S",
+        "Stadler RW",
+        "Vergara C",
+        "Carreras F",
+        "Vilades D",
+        "Descalzo M",
+        "Camara O",
+        "Guerra J",
+        "Aguado-Sierra J",
+        "Vazquez M"
+      ],
+      "doi": "10.1109/JBHI.2026.3758908",
+      "first_seen": "2026-12-06",
+      "id": "p-faac4634eb48821ca7b4",
+      "is_open_access": false,
+      "last_changed": "2026-12-06",
+      "pmcid": "",
+      "pmid": "43123732",
+      "published": "2026-12-02",
+      "seeded": false,
+      "source": "pubmed",
+      "source_id": "43123732",
+      "sources": [
+        "europepmc",
+        "pubmed"
+      ],
+      "title": "Electromechanical Evaluation of Conduction System Pacing Techniques using Patient-derived Digital Twins: an in Silico Trial.",
+      "updated": "2026-12-03",
+      "url": "https://europepmc.org/article/MED/43123732",
+      "version": "",
       "year": "2026"
     },
     {

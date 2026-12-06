@@ -1,23 +1,23 @@
 {
   "analysis": {
-    "available_reviews": 148,
-    "failures": 0,
+    "available_reviews": 143,
+    "failures": 100,
     "mode": "model",
-    "pending": 1,
-    "reviewed": 11
+    "pending": 50,
+    "reviewed": 0
   },
-  "candidates": 149,
-  "changed_today": 109,
-  "date": "2026-11-29",
+  "candidates": 193,
+  "changed_today": 49,
+  "date": "2026-12-06",
   "sources": [
     {
       "complete": true,
       "query_id": "0b853c5d2ddf",
-      "records": 2,
+      "records": 16,
       "since": "2026-11-22",
       "source": "arxiv",
-      "total": 2,
-      "until": "2026-11-29"
+      "total": 16,
+      "until": "2026-12-06"
     },
     {
       "complete": true,
@@ -26,43 +26,43 @@
       "since": "2026-11-22",
       "source": "arxiv",
       "total": 0,
-      "until": "2026-11-29"
+      "until": "2026-12-06"
     },
     {
       "complete": true,
       "query_id": "f74b0612eaf2",
-      "records": 13,
+      "records": 27,
       "since": "2026-11-22",
       "source": "europepmc",
-      "total": 13,
-      "until": "2026-11-29"
+      "total": 27,
+      "until": "2026-12-06"
     },
     {
       "complete": true,
       "query_id": "f11522d6c8db",
-      "records": 2,
+      "records": 3,
       "since": "2026-11-22",
       "source": "europepmc",
-      "total": 2,
-      "until": "2026-11-29"
+      "total": 3,
+      "until": "2026-12-06"
     },
     {
       "complete": true,
       "query_id": "e190f0b25756",
-      "records": 11,
+      "records": 36,
       "since": "2026-11-22",
       "source": "pubmed",
-      "total": 11,
-      "until": "2026-11-29"
+      "total": 36,
+      "until": "2026-12-06"
     },
     {
       "complete": true,
       "query_id": "1a5e763292f9",
-      "records": 0,
+      "records": 1,
       "since": "2026-11-22",
       "source": "pubmed",
-      "total": 0,
-      "until": "2026-11-29"
+      "total": 1,
+      "until": "2026-12-06"
     }
   ]
 }
