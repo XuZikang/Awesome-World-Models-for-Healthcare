@@ -86,6 +86,27 @@
 
 [全文证据](https://arxiv.org/html/2611.08392v1)
 
+## PhysVerse: Deformable Simulation-Ready 4D World Modeling from Monocular Videos
+
+年度：2026；主题：Surgical Simulation and Embodied Healthcare、Medical Imaging and Radiology
+
+```markdown
+- (*arXiv'26*) **PhysVerse: Deformable Simulation-Ready 4D World Modeling from Monocular Videos**
+  [[📝 Paper](https://arxiv.org/abs/2612.04049)]
+  **Metadata:** `State: Anatomy` · `Dynamics: Mechanistic + Temporal + Spatial/view` · `Capability: Forecast + Simulate` · `Assets: Paper only`
+  > **Why it qualifies:** 具备医学手术场景、显式解剖场景状态、学习式未来预测与MPM机理仿真，并报告材料预测、视频生成及仿真误差指标，满足纳入标准。
+```
+
+### 方法证据
+
+- dynamics：depth and material maps condition a frozen video diffusion backbone for future prediction
+- evaluation：reporting nRMSE and EPE against a reference MPM rollout
+- medical：We evaluate PhysVerse on both surgical and general robotic video benchmarks.
+- rollout：the reconstructed state supports deformable rollout under MPM
+- state：The state consists of depth, dynamic Gaussian primitives, and dense material maps
+
+[全文证据](https://arxiv.org/html/2612.04049v1)
+
 ## A world model for longitudinal health-trajectory prediction in older adults across multinational cohorts
 
 年度：2026；主题：Longitudinal EHR and Clinical Trajectories、Treatment Planning and Clinical Decision Support
@@ -127,6 +148,27 @@
 - state：construct macro-states that support action-conditioned prediction while preserving their connection to observation space
 
 [全文证据](https://arxiv.org/html/2611.12353v1)
+
+## From Actions to Reactions: Learning Instrument-Conditioned Tissue Geometry for Surgical World Modeling
+
+年度：2026；主题：Surgical Simulation and Embodied Healthcare
+
+```markdown
+- (*arXiv'26*) **From Actions to Reactions: Learning Instrument-Conditioned Tissue Geometry for Surgical World Modeling**
+  [[📝 Paper](https://arxiv.org/abs/2611.39936)]
+  **Metadata:** `State: Anatomy` · `Dynamics: Action-conditioned + Temporal + Spatial/view` · `Capability: Forecast + Simulate` · `Assets: Paper only`
+  > **Why it qualifies:** 全文表明该工作面向手术视频，以器械动作为条件预测未来器械与组织点图并生成视频，包含28/80帧预测及21.33秒自回归rollout，并在体模和离体数据上定量评估，满足医学任务、状态建模、学习式动作条件动力学、运行式预测与实现评估等条件。
+```
+
+### 方法证据
+
+- dynamics：learns coordinate refinements to capture how tissue reacts to instrument motion
+- evaluation：Experiments demonstrate state-of-the-art video quality and instrument–tissue interaction fidelity on the evaluated benchmarks
+- medical：Surgical world models predict future surgical observations from visual history and instrument actions
+- rollout：continuous autoregressive multi-chunk rollout over 320 future frames, corresponding to 21.33 s
+- state：combines future instrument geometry with historical tissue observations
+
+[全文证据](https://arxiv.org/html/2611.39936v1)
 
 ## Building an Extracorporeal Membrane Oxygenation Digital Twin Using High-Resolution Patient Data: An Artificial Intelligence Model for Virtual Reality Simulation.
 
@@ -212,6 +254,27 @@
 
 [全文证据](https://arxiv.org/html/2611.32054v1)
 
+## PhysCARD: Physics-Grounded Reaction-Diffusion Learning for Long-Horizon Electrophysiology Simulation in Cardiac Digital Twins
+
+年度：2026；主题：Computational Biology and Cellular Dynamics、Medical Imaging and Radiology
+
+```markdown
+- (*arXiv'26*) **PhysCARD: Physics-Grounded Reaction-Diffusion Learning for Long-Horizon Electrophysiology Simulation in Cardiac Digital Twins**
+  [[📝 Paper](https://arxiv.org/abs/2611.39819)]
+  **Metadata:** `State: Physiology` · `Dynamics: Mechanistic + Temporal + Spatial/view` · `Capability: Forecast + Simulate` · `Assets: Paper only`
+  > **Why it qualifies:** 论文提出面向心脏数字孪生的学习型反应-扩散替代模型，具备生理状态、学习/混合状态转移、自回归长时程仿真，并实施了与openCARP的定量评估，符合纳入标准。
+```
+
+### 方法证据
+
+- dynamics：PhysCARD learns both operators and integrates them through physics-grounded operator splitting
+- evaluation：evaluating state accuracy, EP fidelity, physical consistency, and generalization to an unseen mesh resolution.
+- medical：Cardiac digital twins require efficient, patient-specific electrophysiology (EP) simulations
+- rollout：Applied autoregressively, it predicts the action potential at every node from activation through repolarization.
+- state：the whole-mesh state as 𝐱 t = \[ 𝐮 t , 𝐯 t \] ∈ ℝ N × 2
+
+[全文证据](https://arxiv.org/html/2611.39819v1)
+
 ## Transcriptome-Informed Digital Twins Reveal a Functional Response Landscape in Prostate Cancer.
 
 年度：2026；主题：Computational Biology and Cellular Dynamics
@@ -232,6 +295,27 @@
 - state：The resulting node scores provided the molecular state representation for each tumour sample.
 
 [全文证据](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13763592/fullTextXML)
+
+## Digital twin-based simulation of physiological responses to prone positioning in mechanically ventilated ICU patients.
+
+年度：2026；主题：Longitudinal EHR and Clinical Trajectories、Treatment Planning and Clinical Decision Support
+
+```markdown
+- (*Paper'26*) **Digital twin-based simulation of physiological responses to prone positioning in mechanically ventilated ICU patients.**
+  [[📝 Paper](https://europepmc.org/article/MED/43102777)]
+  **Metadata:** `State: Patient` · `Dynamics: Action-conditioned + Temporal` · `Capability: Simulate + Counterfactual + Forecast` · `Assets: Paper only`
+  > **Why it qualifies:** 全文报告了 ICU 机械通气患者的俯卧位任务、患者生理状态表征、LSTM 学习式轨迹模拟与 6 小时滚动预测，并用安慰剂 MAE 及 ATT 评估，符合纳入标准。
+```
+
+### 方法证据
+
+- dynamics：simulate counterfactual trajectories, we apply the same mixture weights to the control patients’ observed outcomes
+- evaluation：quantify fidelity as the mean absolute error (MAE) between simulated and observed values
+- medical：estimate the physiological effects of prone positioning across five outcomes
+- rollout：reconstruct the observed PF ratio trajectories of control patients from a held-out test set
+- state：latent representations generated by this encoder represent a contextualised summary of an individual patient
+
+[全文证据](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13815079/fullTextXML)
 
 ## Personalized health coaching via coachable health age and counterfactual wearable trajectories
 
@@ -295,6 +379,27 @@
 - state：out-of-sight surgical dynamics, namely the evolution of hidden anatomical structures and instrument-tissue interactions
 
 [全文证据](https://arxiv.org/html/2611.11140v1)
+
+## Competing Event World Models: Autoregressive Generation Under Interventions on When and What to Do
+
+年度：2026；主题：Longitudinal EHR and Clinical Trajectories、Treatment Planning and Clinical Decision Support
+
+```markdown
+- (*arXiv'26*) **Competing Event World Models: Autoregressive Generation Under Interventions on When and What to Do**
+  [[📝 Paper](https://arxiv.org/abs/2612.04199)]
+  **Metadata:** `State: Patient` · `Dynamics: Action-conditioned + Event sequence + Temporal` · `Capability: Forecast + Simulate + Counterfactual` · `Assets: Paper only`
+  > **Why it qualifies:** 论文以患者事件轨迹为状态，学习事件时间分布，并支持在对治疗时机或内容施加干预后生成整条轨迹以估计效应，且在肿瘤模拟器与MIMIC-IV任务上完成实现与评估，满足纳入要求。
+```
+
+### 方法证据
+
+- dynamics：autoregressive models based on a competing-events representation that assigns a latent time variable to each event type
+- evaluation：CEMs achieve the highest AUROC on 3 of 4 MIMIC-IV tasks
+- medical：We evaluate CEMs on a cancer tumor volume simulator and on prediction tasks using the MIMIC-IV dataset.
+- rollout：a CEM can simulate trajectories under any intervention that can be carried out in practice
+- state：modeling medical records and observing the data of a patient suffering from heart failure
+
+[全文证据](https://arxiv.org/html/2612.04199v1)
 
 ## A 3D PINN-Based Framework for Patient-Specific Pulmonary Hemodynamics Using Windkessel Models
 
@@ -442,6 +547,27 @@
 - state：target surgical context, which is represented by a single frame
 
 [全文证据](https://arxiv.org/html/2611.05443v1)
+
+## A digital twin of freely moving mouse V1 learns a general visual code bridging classical physiology and active vision
+
+年度：2026；主题：Computational Biology and Cellular Dynamics
+
+```markdown
+- (*Paper'26*) **A digital twin of freely moving mouse V1 learns a general visual code bridging classical physiology and active vision**
+  [[📝 Paper](https://europepmc.org/article/PPR/PPR1368645)]
+  **Metadata:** `State: Physiology` · `Dynamics: Temporal + Action-conditioned` · `Capability: Simulate + Forecast + Counterfactual` · `Assets: Paper only`
+  > **Why it qualifies:** 该工作构建以视觉与行为为输入的V1神经群体预测模型，具备明确生理状态、学习式时序转移、多步滑窗推理与定量对照真实记录的评估；冻结后钳制行为变量并传播预测，属反事实/仿真能力，符合临床前生理学范围的生物医学世界模型。
+```
+
+### 方法证据
+
+- dynamics：jointly predicts V1 spike counts from the visual stimulus and concurrent behavioral state
+- evaluation：the model predicted single-neuron responses at a mean cross-correlation (cc) of 0.31 between predicted and recorded spike counts
+- medical：predicting V1 spiking from retinocentric video together with the animal’s eye and head movements, locomotion, and pupil diameter
+- rollout：the full trial video (75 frames) was processed using a sliding window of T = 5 frames
+- state：predict the spiking of each V1 neuron from a freely moving mouse’s own world-view video
+
+[全文证据](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13802665/fullTextXML)
 
 ## High-dimensional neural ODE model to characterize clinical pharmacokinetics of MMAE-based antibody-drug conjugates.
 

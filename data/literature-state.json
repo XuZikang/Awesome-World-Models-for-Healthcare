@@ -3422,6 +3422,61 @@
       }
     ],
     [
+      "p-053be54fa6b9ea023d62",
+      "0313e4e93bd70b8bb1794e395747f296da41eed8b14fa2c5a5a0e62e079158a0",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": true,
+            "quote": "combining these data with mechanistic models and artificial intelligence"
+          },
+          "evaluation": {
+            "met": false,
+            "quote": ""
+          },
+          "medical": {
+            "met": true,
+            "quote": "AI-driven approaches underpinning CDT development for drug response prediction in precision medicine"
+          },
+          "rollout": {
+            "met": false,
+            "quote": ""
+          },
+          "state": {
+            "met": true,
+            "quote": "CDTs provide a dynamic representation of cellular states"
+          }
+        },
+        "decision": "related",
+        "evidence_level": "abstract",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42716356/",
+        "limitations_zh": "所提供仅为综述摘要，未报告具体方法、代码或已实施的预测与验证实验；无法核验全文；不作临床获益声明。",
+        "metadata": {
+          "Capability": [
+            "Forecast",
+            "Simulate"
+          ],
+          "Dynamics": [
+            "Mechanistic",
+            "Temporal"
+          ],
+          "State": [
+            "Cell"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "该文为细胞层面数字孪生的综述，讨论机制模型与AI结合预测药物反应，属于相关综述；摘要未提供已实现的滚动预测与评估，故不建议纳入。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "综述提出细胞数字孪生（CDT）框架，整合多组学、影像和功能数据，结合机制模型与AI动态表征细胞状态并预测药物反应，面向精准医学与药物研发，并讨论数据整合、可扩展性、可解释性和验证挑战。",
+        "text_truncated": false,
+        "topics": [
+          "Computational Biology and Cellular Dynamics"
+        ],
+        "warning": ""
+      }
+    ],
+    [
       "p-05a76bab5b63a10c0549",
       "0a99797148f61233a97100cac84d34958a4550e0cb675b3b7af0c628bb11f230",
       {
@@ -3703,8 +3758,8 @@
             "quote": ""
           },
           "evaluation": {
-            "met": false,
-            "quote": ""
+            "met": true,
+            "quote": "Most studies evaluated algorithmic performance, feasibility, usability, or system development"
           },
           "medical": {
             "met": true,
@@ -3716,13 +3771,13 @@
           },
           "state": {
             "met": true,
-            "quote": "patient profiles, patient or user personas, digital phenotypes, patient segments"
+            "quote": "patient profiles, patient or user personas, digital phenotypes, patient segments, clinical subtypes"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://europepmc.org/article/MED/42955065",
-        "limitations_zh": "仅提供摘要，所提供摘要未报告作者自行实施的状态转移建模、随访推演或对照实验，也未给出代码或数据链接；纳入研究的方法细节与代码可用性无法核验，需查阅全文后判断。",
+        "limitations_zh": "仅摘要；所提供摘要未报告具体状态转移模型、rollout或代码；无法核验全文实验与实现细节。",
         "metadata": {
           "Capability": [
             "Simulate"
@@ -3736,9 +3791,9 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "该文为范围综述，摘要显示其归纳的是患者画像、分群与数字表型等表征与分类工作，缺乏可核验的学习或混合状态转移动力学、操作性预测/推演以及作者自身实施的评估；按规则综述只能判为相关，且摘要级综述不能建议纳入。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "这是一篇范围综述（摘要级证据），系统梳理了AI赋能患者画像在个性化护理与健康支持中的应用，涵盖患者画像、数字表型、临床亚型、数字孪生和大语言模型个性化等形态，并指出多数研究仅评估算法性能、可行性与可用性。",
+        "reason_zh": "这是范围综述，摘要总结61项研究而非提出或实现可传播的患者状态模型，也未报告动作条件下的前瞻rollout；按综述归为related，不能suggest_include。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该范围综述梳理AI患者画像在个性化护理与健康支持中的概念、数据、方法与应用，涵盖数字表型、数字孪生和LLM个性化；多数研究评估算法性能、可行性或可用性，较少评估画像有效性、可操作性与长期结局。",
         "text_truncated": false,
         "topics": [
           "Longitudinal EHR and Clinical Trajectories",
@@ -4198,8 +4253,8 @@
       {
         "criteria": {
           "dynamics": {
-            "met": false,
-            "quote": ""
+            "met": true,
+            "quote": "machine learning, metabolic modelling and emerging digital-twin concepts"
           },
           "evaluation": {
             "met": false,
@@ -4221,7 +4276,7 @@
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://europepmc.org/article/PPR/PPR1378387",
-        "limitations_zh": "仅基于摘要；无法核验全文方法、代码或实验；数字孪生等属展望，所提供摘要未报告可操作的预测或推演评估。",
+        "limitations_zh": "仅提供摘要，所提供摘要未报告具体模型实现、状态转移实验或代码；数字孪生属前瞻性讨论，无法核验。",
         "metadata": {
           "Capability": [
             "Simulate"
@@ -4235,9 +4290,9 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "摘要为综述，虽涉及微生物治疗及计算建模与数字孪生概念，但未报告可实现的医学世界模型、状态转移、操作式预测或评估；按规则综述归为相关。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该文综述工程化活体微生物疗法，涵盖底盘选择、代谢工程、基因回路、纳米递送与磁引导，并讨论机器学习、代谢建模及数字孪生等计算方向，强调转化挑战。",
+        "reason_zh": "该文为工程化活体微生物治疗综述，提及代谢建模与数字孪生等计算概念，但未呈现可操作的世界模型、滚动预测或干预评估；按综述规则归为 related。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "综述工程化活体微生物治疗，涵盖底盘选择、代谢工程、基因回路与纳米递送，并讨论机器学习、代谢建模和数字孪生等计算概念及临床转化挑战。",
         "text_truncated": false,
         "topics": [
           "Computational Biology and Cellular Dynamics"
@@ -4571,8 +4626,8 @@
       {
         "criteria": {
           "dynamics": {
-            "met": false,
-            "quote": ""
+            "met": true,
+            "quote": "four-dimensional motion mathematics from radiation oncology, scope-tracking and cone-beam CT confirmation"
           },
           "evaluation": {
             "met": false,
@@ -4588,21 +4643,20 @@
           },
           "state": {
             "met": true,
-            "quote": "close the loop between a patient-specific replica and the bronchoscope"
+            "quote": "validated components in clinical use: airway-tree segmentation and pathway planning"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://europepmc.org/article/PPR/PPR1375711",
-        "limitations_zh": "仅有摘要，无法核验方法实现细节、代码或前瞻性结果；摘要所述两项随机试验针对培训与术前风险沟通，而非术中引导，动态运动建模与预测靶向在摘要中被明确列为尚未解决的问题，无法判断全文实验情况。",
+        "limitations_zh": "仅提供摘要，无法核验全文方法、代码与实验细节；该文为综述，所提供摘要未报告已实现的患者特异性动态孪生系统及其术中评估。",
         "metadata": {
           "Capability": [
-            "Simulate",
-            "Plan"
+            "Simulate"
           ],
           "Dynamics": [
-            "Mechanistic",
-            "Temporal"
+            "Temporal",
+            "Spatial/view"
           ],
           "State": [
             "Anatomy"
@@ -4610,13 +4664,13 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "摘要表明这是支气管镜数字孪生的综述，具备明确医学任务与患者/解剖层面的孪生概念，但摘要明确把动态运动建模和预测靶向列为开放机会，未报告可操作的患者特异性预测仿真与针对该模型的实现评估；按规则综述归为related而非suggest_include。以上仅为提案，非人工审批。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该综述界定支气管镜介入中数字孪生的现状：术中引导仍依赖术前静态CT图，而气道树分割与路径规划、源自放疗的四维运动数学、镜体追踪与锥束CT确认等组件已在临床使用；作者提出双层配准误差链、按校正节律的分级框架与五级验证阶梯，并指出运动建模与预测靶向仍是空白。",
+        "reason_zh": "摘要为支气管镜数字孪生综述，讨论静态地图、运动建模与验证议程；未报告可运行的动态预测或闭环引导系统及术中评估，且摘要级综述不能建议纳入。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该综述梳理支气管镜介入中数字孪生概念的应用现状，提出四层技术栈、双配准链误差结构、按校正节奏分类及五级验证路线，指出动态术中引导仍属组件集成问题。",
         "text_truncated": false,
         "topics": [
-          "Surgical Simulation and Embodied Healthcare",
-          "Medical Imaging and Radiology"
+          "Medical Imaging and Radiology",
+          "Surgical Simulation and Embodied Healthcare"
         ],
         "warning": ""
       }
@@ -4842,11 +4896,11 @@
           },
           "evaluation": {
             "met": true,
-            "quote": "validation including clinical correlation, transcriptomic decoding, neurotransmitter and mitochondrial co-localization"
+            "quote": "multi-dimensional analyzes and validation including clinical correlation, transcriptomic decoding"
           },
           "medical": {
             "met": true,
-            "quote": "associated with Autism Diagnostic Observation Schedule (ADOS) communication scores"
+            "quote": "The identified dominant aberrant FC pattern was significantly associated with Autism Diagnostic Observation Schedule (ADOS) communication scores"
           },
           "rollout": {
             "met": false,
@@ -4854,25 +4908,27 @@
           },
           "state": {
             "met": true,
-            "quote": "comparing each ASD participant with their matched digital twin control"
+            "quote": "By comparing each ASD participant with their matched digital twin control, we quantified individual-specific FC deviations"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42918437/",
-        "limitations_zh": "所提供仅为摘要；未报告时序状态转移、动作条件或前瞻性rollout评估；全文方法与代码无法核验。",
+        "limitations_zh": "仅摘要证据；所提供摘要未报告代码链接、时序动力学或干预实验，无法核验完整论文的方法与实验；跨尺度关联为探索性，不能推断临床获益。",
         "metadata": {
           "Capability": [],
-          "Dynamics": [],
+          "Dynamics": [
+            "Spatial/view"
+          ],
           "State": [
             "Patient"
           ]
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "该研究用深度对比学习构建数字孪生对照以量化个体FC偏差并做临床与分子关联，属静态表征分析；摘要未报告学习到的状态转移或运营性预测/rollout，故不作为世界模型纳入。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "提出基于深度对比学习的数字孪生对照框架，量化自闭症个体功能连接偏差，并关联ADOS沟通评分、转录组、神经递质与线粒体图谱，强调跨尺度机制。",
+        "reason_zh": "摘要提出深度对比学习的数字孪生对照框架，量化ASD个体功能连接偏差并与ADOS沟通评分及分子图谱关联；但所提供摘要未报告状态转移、动作条件预测或滚动评估，属于静态表征与相关性分析，非世界模型。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该研究构建基于深度对比学习的数字孪生对照框架，量化自闭症个体功能连接偏差，提取主导异常模式并与ADOS沟通评分、转录组、神经递质及线粒体空间分布关联，提出跨尺度机制假说。",
         "text_truncated": false,
         "topics": [
           "Medical Imaging and Radiology",
@@ -5013,19 +5069,18 @@
           },
           "state": {
             "met": true,
-            "quote": "spatial arrangement and coordinated interactions of constituent cells"
+            "quote": "construction of computable digital cell atlases"
           }
         },
-        "decision": "related",
+        "decision": "exclude",
         "evidence_level": "abstract",
         "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43068614/",
-        "limitations_zh": "仅基于摘要；所提供摘要未报告具体模型、实现代码或定量评估，且研究对象为植物组织，无法核验生物医学适用性。",
+        "limitations_zh": "仅提供摘要，无法核验全文方法、代码或实验。主题为植物器官数字孪生，非生物医学应用。",
         "metadata": {
           "Capability": [
             "Simulate"
           ],
           "Dynamics": [
-            "Spatial/view",
             "Temporal"
           ],
           "State": [
@@ -5034,13 +5089,11 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "属植物数字细胞图谱与数字孪生综述，涉及细胞空间状态与4D成像，但非医学任务，摘要未显示学习型状态转移、操作式预测推演或已实现评估；按综述归为related。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该综述讨论利用多模态跨尺度成像与深度学习分割构建植物3D数字细胞图谱，涵盖4D动态追踪、形态表型、力学推断与空间多组学，并展望从静态重建走向预测性植物数字孪生。",
+        "reason_zh": "该文为植物三维数字细胞图谱与植物数字孪生综述，未涉及医疗任务；摘要也未报告可学习的状态转移、操作预测或已实现评估。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "综述植物多模态三维成像与深度学习分割构建数字细胞图谱，讨论其在形态表型、力学推断、拓扑网络和空间多组学中的应用，并展望向预测性植物数字孪生发展。",
         "text_truncated": false,
-        "topics": [
-          "Computational Biology and Cellular Dynamics"
-        ],
+        "topics": [],
         "warning": ""
       }
     ],
@@ -5160,21 +5213,21 @@
           },
           "medical": {
             "met": true,
-            "quote": "diagnostic support, prognostic modeling, imaging analysis, treatment personalization, and innovative frameworks for evidence generation"
+            "quote": "diagnostic support, prognostic modeling, imaging analysis, treatment personalization"
           },
           "rollout": {
             "met": false,
             "quote": ""
           },
           "state": {
-            "met": false,
-            "quote": ""
+            "met": true,
+            "quote": "applications in chronic kidney disease, dialysis, transplantation, imaging, pathology, and genomics in children"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/41739204/",
-        "limitations_zh": "仅提供摘要，属叙述性综述；所提供摘要未报告具体模型、状态转移、滚动式预测评估或代码实现，无法核验系统性能与临床获益。",
+        "limitations_zh": "所提供仅为摘要；摘要未报告具体模型架构、学习到的状态转移、前瞻性rollout或实现评估，无法核验代码与临床效益。",
         "metadata": {
           "Capability": [
             "Forecast",
@@ -5190,9 +5243,9 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "摘要显示这是关于儿童肾脏病学人工智能应用的叙述性综述，涉及预后建模与数字孪生等医学预测主题；但缺少具体系统状态、学习或混合转移及已实施评估的证据，综述按规则归为related，不能suggest_include。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该叙述性综述概述人工智能在儿童肾脏病学中的诊断支持、预后建模、影像分析、治疗个体化以及数字孪生和虚拟试验等应用，并讨论伦理、监管与公平问题。",
+        "reason_zh": "摘要为叙述性综述，讨论儿科肾病AI应用与数字孪生前景，未报告具体动力学建模、状态转移或实现评估；按规则综述归为related，且摘要级综述不能suggest_include。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该叙述性综述概述AI在儿科肾病中的诊断、预后、影像、治疗个性化及数字孪生/虚拟试验等证据生成框架，并强调伦理、监管与公平。",
         "text_truncated": false,
         "topics": [
           "Longitudinal EHR and Clinical Trajectories",
@@ -5259,6 +5312,114 @@
       }
     ],
     [
+      "p-30755d4800e8763b83b4",
+      "ce72941918127ff723624d1366d28d4759f0ceacddf0e165b7507d38292472e6",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": false,
+            "quote": ""
+          },
+          "evaluation": {
+            "met": true,
+            "quote": "The platform is evaluated using a multi-cell Beyond 5G Standalone testbed"
+          },
+          "medical": {
+            "met": false,
+            "quote": ""
+          },
+          "rollout": {
+            "met": false,
+            "quote": ""
+          },
+          "state": {
+            "met": false,
+            "quote": ""
+          }
+        },
+        "decision": "exclude",
+        "evidence_level": "full_text",
+        "evidence_url": "https://arxiv.org/html/2612.03714v1",
+        "limitations_zh": "全文证据；但研究对象是通信网络而非生物医学，未提供医学任务、患者/生理状态建模或临床评估。",
+        "metadata": {
+          "Capability": [
+            "Simulate"
+          ],
+          "Dynamics": [
+            "Temporal"
+          ],
+          "State": [
+            "Population"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "该文聚焦5G/6G网络数字孪生与移动性仿真，缺乏生物医学任务、生理/临床状态、学习或混合动力学以及医学预测/评估，故不属于生物医学世界模型文献。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "提出一种面向Beyond 5G的网络数字孪生，将SUMO城市移动性与全栈UE仿真结合，编排逻辑/物理UE复用并关联多源测量；在四小区测试床上验证移动偏差、切换与扩展性。",
+        "text_truncated": false,
+        "topics": [],
+        "warning": ""
+      }
+    ],
+    [
+      "p-30fad7f2197d29cf861a",
+      "399a784419f36286b90ab35cd5edcf6138e2f20bbd135a19ad50b957bed5f3f3",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": true,
+            "quote": "depth and material maps condition a frozen video diffusion backbone for future prediction"
+          },
+          "evaluation": {
+            "met": true,
+            "quote": "reporting nRMSE and EPE against a reference MPM rollout"
+          },
+          "medical": {
+            "met": true,
+            "quote": "We evaluate PhysVerse on both surgical and general robotic video benchmarks."
+          },
+          "rollout": {
+            "met": true,
+            "quote": "the reconstructed state supports deformable rollout under MPM"
+          },
+          "state": {
+            "met": true,
+            "quote": "The state consists of depth, dynamic Gaussian primitives, and dense material maps"
+          }
+        },
+        "decision": "suggest_include",
+        "evidence_level": "full_text",
+        "evidence_url": "https://arxiv.org/html/2612.04049v1",
+        "limitations_zh": "材料监督来自类别级数据库三元组，难以表达材料内部变化及未见材料；多轮生成与重建误差仅作单次反馈的定性展示；所提供全文未报告人体临床有效性验证。",
+        "metadata": {
+          "Capability": [
+            "Forecast",
+            "Simulate"
+          ],
+          "Dynamics": [
+            "Mechanistic",
+            "Temporal",
+            "Spatial/view"
+          ],
+          "State": [
+            "Anatomy"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "具备医学手术场景、显式解剖场景状态、学习式未来预测与MPM机理仿真，并报告材料预测、视频生成及仿真误差指标，满足纳入标准。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "PhysVerse从单目视频前馈重建深度、动态高斯与杨氏模量、泊松比、密度图，形成共享场景状态；该状态既条件化冻结视频扩散模型预测未来帧，也初始化MPM软组织形变仿真，并在手术与机器人数据上评估材料、生成及仿真指标。",
+        "text_truncated": false,
+        "topics": [
+          "Surgical Simulation and Embodied Healthcare",
+          "Medical Imaging and Radiology"
+        ],
+        "warning": ""
+      }
+    ],
+    [
       "p-31190555d3df63efee2e",
       "58f7212d43d4be54c6a2a90a874b2d266822deea5cd7e8a959180f3461379b72",
       {
@@ -5287,7 +5448,7 @@
         "decision": "exclude",
         "evidence_level": "abstract",
         "evidence_url": "https://europepmc.org/article/MED/43053558",
-        "limitations_zh": "所提供仅为摘要，无法核验任何模型实现、代码或实验评估；研究对象为农作物分子育种，而非生物医学系统，所提供的摘要文本中未报告患者、生理或细胞状态建模与预测实验。",
+        "limitations_zh": "仅有摘要，所提供摘要未报告具体建模方法、实验验证细节或代码；主题属作物农学与植物育种，不涉及生物医学任务，无法据摘要核验任何动态模型或预测性评估。",
         "metadata": {
           "Capability": [],
           "Dynamics": [],
@@ -5295,9 +5456,9 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "主题为小麦族作物耐旱—产量权衡的分子网络与育种策略，属农业植物科学，不属题目界定的生物医学范围（临床、生理、细胞、分子药理等）；且为仅摘要的综述，无医学任务、系统状态、学习型或混合转移、前瞻推演与已实现评估。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该综述梳理小麦族作物（小麦、大麦）耐旱与产量权衡的分子机制，包括转录级联、ABA 信号与激酶/磷酸酶/泛素化等翻译后修饰，并评述 GWAS、多组学、单细胞转录组、AI 表型与多重 CRISPR 等加速育种手段，提出整合合成生物学与数字孪生建模的研究框架。",
+        "reason_zh": "该文为植物（小麦/大麦）耐旱育种综述，研究对象为作物分子网络与育种策略，不属生物医学范围；所提供摘要未报告状态转移模型、预测性 rollout 或动作条件仿真，亦无医学任务与实现评估，故不满足纳入标准。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该综述总结小麦与大麦在干旱胁迫下耐旱—产量权衡的分子机制（转录级联、ABA 激素信号、激酶/磷酸酶/泛素化等翻译后修饰），并评述 GWAS、多组学与单细胞转录组等基因组学进展，以及快速育种、野生等位基因导入、多重 CRISPR/Cas9 与 AI 表型组学等气候智慧型育种策略。",
         "text_truncated": false,
         "topics": [],
         "warning": ""
@@ -5309,8 +5470,8 @@
       {
         "criteria": {
           "dynamics": {
-            "met": false,
-            "quote": ""
+            "met": true,
+            "quote": "high sensitivity for early small hepatocellular carcinoma (sHCC) detection via specific OATP1B3 uptake"
           },
           "evaluation": {
             "met": false,
@@ -5318,7 +5479,7 @@
           },
           "medical": {
             "met": true,
-            "quote": "high sensitivity for early small hepatocellular carcinoma (sHCC) detection"
+            "quote": "shifting the diagnostic paradigm from morphological assessment toward functional hepatocyte-level evaluation"
           },
           "rollout": {
             "met": false,
@@ -5332,11 +5493,9 @@
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42999357/",
-        "limitations_zh": "仅有摘要，无法核验全文方法、实验与代码。所提供摘要未报告状态转移建模、时序推演或本综述自身实现的评估实验；数据驱动框架与数字孪生属未来设想，摘要亦未给出具体实现。",
+        "limitations_zh": "仅有摘要，无法核验具体模型、代码与前瞻性实验；所提供摘要未报告可执行的状态转移模型或滚动预测评估，只提到回顾性预测性能与临床可用性之间存在差距。",
         "metadata": {
-          "Capability": [
-            "Forecast"
-          ],
+          "Capability": [],
           "Dynamics": [
             "Mechanistic"
           ],
@@ -5346,13 +5505,12 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "该文属综述，摘要内容是对比剂的临床应用回顾与未来数据驱动框架展望，未提供学习或混合的动力学转移模型、可操作的预测推演及已实现的评估，因此按规则判为相关而非纳入；也不因摘要缺失而断言全文无方法或代码。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该文为叙述性综述，回顾钆塞酸二钠在中国十五年来的肝胆影像临床应用：其特异性摄取有助于早期小肝癌检出，定量成像可用于评估肝功能储备及肝切除后肝衰竭风险，并展望与影像组学、深度学习及“数字孪生”的整合。",
+        "reason_zh": "属于医学影像（肝胆MRI对比剂）领域的叙述性综述，涉及功能成像与AI框架，与生物医学世界模型主题相关；但摘要只描述诊断和风险分层以及概念性“数字孪生”，未见学习型或混合型状态转移、候选动作改变传播状态的证据、已实现的滚动预测评估；并且摘要级综述不能建议纳入。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该文为中文叙述性综述，回顾钆塞酸二钠增强肝胆MRI在中国15年间的临床应用：它借助OATP1B3摄取提高小肝癌检出率，并通过定量成像评估肝功能储备与肝切除后肝衰竭风险；同时讨论影像组学、深度学习及“数字孪生”等数据驱动框架的整合前景与临床转化差距。",
         "text_truncated": false,
         "topics": [
-          "Medical Imaging and Radiology",
-          "Treatment Planning and Clinical Decision Support"
+          "Medical Imaging and Radiology"
         ],
         "warning": ""
       }
@@ -5428,39 +5586,41 @@
           },
           "medical": {
             "met": true,
-            "quote": "enabling more accurate prediction and management of stress, metabolic disorders, neurological diseases, and ophthalmic conditions"
+            "quote": "playing an increasingly important role in personalized and decentralized healthcare"
           },
           "rollout": {
             "met": false,
             "quote": ""
           },
           "state": {
-            "met": false,
-            "quote": ""
+            "met": true,
+            "quote": "tertiary-level integration by producing system-level health judgments"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43008140/",
-        "limitations_zh": "仅提供摘要，无法核验具体模型、状态转移、多步推演或代码；所提供摘要未报告实现级评估，也未给出候选动作改变传播状态的证据；不能据此认定全文无方法或无代码。",
+        "limitations_zh": "仅提供摘要；未报告具体模型、代码、实现细节或定量实验评估，无法核验综述中的预测与闭环管理能力。",
         "metadata": {
           "Capability": [
-            "Forecast"
+            "Forecast",
+            "Simulate"
           ],
           "Dynamics": [
             "Temporal"
           ],
           "State": [
-            "Physiology"
+            "Patient"
           ]
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "摘要显示其为AI与可穿戴生物传感器综述，涉及健康监测与疾病预测管理；但属综述且仅摘要，未呈现可用于世界模型建模的明确状态变量、学习/混合状态转移、操作级预测推演及已实现评估，故建议related。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该综述提出AI与可穿戴生物传感器三级集成框架，从信号解读、传感协同优化到系统级健康判断，并讨论闭环决策、多模态融合及对压力、代谢、神经和眼科疾病的预测管理。",
+        "reason_zh": "属可穿戴健康监测与AI决策支持的综述，与生物医学世界模型相关；但摘要未给出已实现的学习/混合状态转移动态、操作级滚动预测或实验评估，且摘要级综述不能建议纳入。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该文综述AI与可穿戴生物传感器的三级整合框架，涵盖信号解释、传感协同优化与系统级健康判断，并讨论闭环决策、数字孪生及临床转化挑战。",
         "text_truncated": false,
         "topics": [
+          "Longitudinal EHR and Clinical Trajectories",
           "Treatment Planning and Clinical Decision Support"
         ],
         "warning": ""
@@ -5630,17 +5790,71 @@
       }
     ],
     [
+      "p-3706f533f6b73c06add4",
+      "6319b241f3bd63fb96a85a4c2ae9b2186a3f8dc9c374abd68ff7c0d154352678",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": true,
+            "quote": "Monte Carlo simulations generate in silico fluence estimates"
+          },
+          "evaluation": {
+            "met": true,
+            "quote": "Evaluated on simulations and clinical datasets, our method reduces depth-related bias"
+          },
+          "medical": {
+            "met": true,
+            "quote": "diagnostic potential of pai across a range of diseases, particularly in oncology and vascular imaging"
+          },
+          "rollout": {
+            "met": false,
+            "quote": ""
+          },
+          "state": {
+            "met": true,
+            "quote": "individualized digital twins with spatially varying optical parameter maps"
+          }
+        },
+        "decision": "related",
+        "evidence_level": "full_text",
+        "evidence_url": "https://arxiv.org/html/2611.37650v1",
+        "limitations_zh": "核心为机制性蒙特卡洛光传播模拟，所提供全文未展示时间演化或动作条件的状态推演；组织光学参数多取自文献，分割模型受解剖区域限制。",
+        "metadata": {
+          "Capability": [
+            "Simulate"
+          ],
+          "Dynamics": [
+            "Mechanistic",
+            "Spatial/view"
+          ],
+          "State": [
+            "Anatomy"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "该文面向光声定量成像的注量校正，构建解剖状态与机制性光传播模型并完成仿真和临床评估；但无时间演化或动作条件的状态 rollout，属机制性数字孪生模拟器，故列为 related。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "提出基于超声分割与蒙特卡洛光传播模拟的个体化光声成像数字孪生，用于校正深度与肤色相关的注量偏差，并在仿真与临床数据上评估。",
+        "text_truncated": false,
+        "topics": [
+          "Medical Imaging and Radiology"
+        ],
+        "warning": ""
+      }
+    ],
+    [
       "p-399b5ad67356713928bf",
       "48aca2c10cb217adb523d2b26e3b15210c1ec8ba5f65528f1a87c7d6e0083f57",
       {
         "criteria": {
           "dynamics": {
-            "met": true,
-            "quote": "statistical shape modeling and reduced-order fluid-structure interaction analysis were performed"
+            "met": false,
+            "quote": ""
           },
           "evaluation": {
             "met": true,
-            "quote": "using leave-one-out cross-validation. A cross-validated risk score was generated for each patient"
+            "quote": "predicting freedom from aortic events, defined as intervention or aortic-related death, using leave-one-out cross-validation"
           },
           "medical": {
             "met": true,
@@ -5652,34 +5866,33 @@
           },
           "state": {
             "met": true,
-            "quote": "patient-specific digital twins integrating 3D aortic anatomy and structural wall stress"
+            "quote": "Digital twin models were constructed, and statistical shape modeling and reduced-order fluid-structure interaction analysis were performed"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://europepmc.org/article/PPR/PPR1361020",
-        "limitations_zh": "仅提供摘要；所提供摘要未报告学习或混合状态转移、时间 rollout、候选干预改变传播状态及外部验证细节。无法核验代码、完整方法或临床获益；该风险评分属静态分层，并非操作式预测。",
+        "limitations_zh": "仅有摘要，无法核验方法细节、代码可用性或外部验证情况。模型输出为基于静态形态与力学特征的风险评分，所提供摘要未报告时间状态转移或候选干预下轨迹推演，评估限于无事件生存分层，而非动力学rollout。",
         "metadata": {
           "Capability": [
-            "Forecast",
             "Simulate"
           ],
           "Dynamics": [
             "Mechanistic"
           ],
           "State": [
-            "Patient"
+            "Anatomy"
           ]
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "摘要报告50例CTA数字孪生、三维形态与壁应力及留一交叉验证事件预测（C-index 0.792），但核心是静态风险分层；未见学习或混合状态转移，也未见候选干预下的时间 rollout，按静态分类器不足判为 related。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该研究从400例急性非复杂性B型主动脉夹层患者数据库中取50例CTA，构建患者特异数字孪生，融合三维主动脉形态与壁应力，并以留一交叉验证预测主动脉事件（干预或主动脉相关死亡）。多维模型1年无事件生存60.0%对96.0%，6年12.5%对68.9%，C-index为0.792。",
+        "reason_zh": "该工作属生物医学管壁力学机理型数字孪生用于风险分层，具备解剖状态与机理动力学，但缺乏学习或混合的状态转移、无操作性预测rollout与动作条件推演，评估仅为静态特征分类器的交叉验证C指数，故不满足suggest_include条件，归为相关。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该研究基于50例急性非复杂性B型主动脉夹层患者的CTA影像，构建整合三维主动脉形态与管壁结构应力的患者特异性数字孪生模型，采用统计形状建模与降阶流固耦合分析提取特征，并以留一交叉验证建立事件风险评分，其风险区分度（C指数0.792）优于单一径线指标。",
         "text_truncated": false,
         "topics": [
-          "Medical Imaging and Radiology",
-          "Treatment Planning and Clinical Decision Support"
+          "Treatment Planning and Clinical Decision Support",
+          "Medical Imaging and Radiology"
         ],
         "warning": ""
       }
@@ -5842,6 +6055,60 @@
         "text_truncated": false,
         "topics": [
           "Computational Biology and Cellular Dynamics"
+        ],
+        "warning": ""
+      }
+    ],
+    [
+      "p-4009f651a6b62b4078db",
+      "36fdb30c538f969c56ede90625e3aee03d5fddadf50c2c24a1c8f4e62b2c297a",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": true,
+            "quote": "identify early deviations from healthy aging trajectories before clinical disease manifests"
+          },
+          "evaluation": {
+            "met": false,
+            "quote": ""
+          },
+          "medical": {
+            "met": true,
+            "quote": "shifting the focus from disease treatment toward the preservation of function, resilience, and healthspan"
+          },
+          "rollout": {
+            "met": false,
+            "quote": ""
+          },
+          "state": {
+            "met": true,
+            "quote": "an individual's biological aging profile rather than chronological age alone"
+          }
+        },
+        "decision": "related",
+        "evidence_level": "abstract",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42184901/",
+        "limitations_zh": "所提供摘要未报告具体模型、学习或混合状态转移、滚动预测实现及定量评估，无法核验代码与临床效用；不能据此断言全文无方法或实验。",
+        "metadata": {
+          "Capability": [
+            "Forecast"
+          ],
+          "Dynamics": [
+            "Temporal"
+          ],
+          "State": [
+            "Patient"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "摘要属概念性综述与展望，涉及衰老轨迹预测和预防干预，但所提供摘要未报告可操作的动态模型、状态转移、滚动评估或实现细节，故不建议纳入，按综述列为相关。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "文章讨论AI整合多组学、数字生物标志物与生活方式数据，识别健康衰老轨迹的早期偏离，并支持个性化预防干预；同时提出数据互操作、联邦学习、数字孪生等方向及伦理治理挑战。",
+        "text_truncated": false,
+        "topics": [
+          "Computational Biology and Cellular Dynamics",
+          "Treatment Planning and Clinical Decision Support"
         ],
         "warning": ""
       }
@@ -6080,7 +6347,7 @@
           },
           "evaluation": {
             "met": true,
-            "quote": "Distress scores decreased significantly following the clinic visit (median 4 [IQR 2–6] vs 1 [IQR 0–3], p < 0.001)"
+            "quote": "We conducted a retrospective, practice-based evaluation at a tertiary academic cancer center"
           },
           "medical": {
             "met": true,
@@ -6098,9 +6365,64 @@
         "decision": "exclude",
         "evidence_level": "abstract",
         "evidence_url": "https://europepmc.org/article/PPR/PPR1361790",
-        "limitations_zh": "仅有摘要；所提供摘要未报告可学习的状态转移模型、运营预测/rollout或代码；无法核验全文方法与外部验证。",
+        "limitations_zh": "仅提供摘要：未报告学习型或混合状态转移、操作性预测/rollout或动作条件化的状态传播；无法核验全文的方法、代码与实验细节。",
         "metadata": {
           "Capability": [],
+          "Dynamics": [
+            "Temporal"
+          ],
+          "State": [
+            "Clinical workflow"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "摘要显示为照护模式映射与患者报告结局的前后比较及网络分析，缺乏学习或混合转移动力学与操作性预测评估，不满足世界模型纳入标准；属路径与结局描述性研究。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该研究回顾性描述多学科癌症生存者照护模式，结合NCCN问题清单与痛苦温度计评估患者报告需求，并用网络分析刻画各类担忧之间的关联结构；就诊后痛苦评分显著下降。属于临床服务实施评估，而非世界模型研究。",
+        "text_truncated": false,
+        "topics": [
+          "Longitudinal EHR and Clinical Trajectories",
+          "Treatment Planning and Clinical Decision Support"
+        ],
+        "warning": ""
+      }
+    ],
+    [
+      "p-4db00e1e18173433d583",
+      "9cd481272642cf47055d1b92cf481e5e61e7c9930391067c703538d5325d102d",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": true,
+            "quote": "enable predictive modelling, adaptive trial optimization, patient stratification, and precision dosing"
+          },
+          "evaluation": {
+            "met": false,
+            "quote": ""
+          },
+          "medical": {
+            "met": true,
+            "quote": "streamline drug discovery, design clinical trials, and develop personalized therapeutic approaches"
+          },
+          "rollout": {
+            "met": true,
+            "quote": "enable virtual clinical trials, while also potentially lowering patient exposure to unknown risks"
+          },
+          "state": {
+            "met": true,
+            "quote": "in-silico visualization of biological systems and responses for individual patients"
+          }
+        },
+        "decision": "related",
+        "evidence_level": "abstract",
+        "evidence_url": "https://europepmc.org/article/MED/43133121",
+        "limitations_zh": "仅有摘要：无法核验具体模型结构、状态表示与转移动力学实现细节，也无法核验代码或实验评测；该文为综述，所提供摘要未报告自有系统的定量结果。",
+        "metadata": {
+          "Capability": [
+            "Simulate",
+            "Forecast"
+          ],
           "Dynamics": [
             "Temporal"
           ],
@@ -6110,12 +6432,12 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "该文是生存者照护模式与患者报告结局的网络分析，虽涉及患者状态和就诊前后变化，但没有学习/混合状态转移，也没有运营预测或rollout，不构成生物医学世界模型。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该研究回顾性描述多学科癌症生存者照护模式，分析NCCN问题清单和痛苦温度计等患者报告结局，并用网络分析刻画担忧之间的关联；就诊后痛苦评分显著下降。",
+        "reason_zh": "该文为摘要级综述，提出生成式AI与数字孪生结合用于虚拟临床试验与精准给药，涉及个体患者状态与预测建模，属生物医学仿真相关综述；但无自建学习式动力学系统、无候选动作改变推演状态的证据、无已实现评测，按规则摘要级综述不能suggest_include，故列related。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "综述性文章，讨论生成式AI与数字孪生结合用于药物发现与临床试验，涵盖分子设计、虚拟临床试验、预测建模、自适应试验优化、患者分层与精准给药，并讨论伦理、隐私、算法偏倚与监管挑战。",
         "text_truncated": false,
         "topics": [
-          "Longitudinal EHR and Clinical Trajectories",
+          "Computational Biology and Cellular Dynamics",
           "Treatment Planning and Clinical Decision Support"
         ],
         "warning": ""
@@ -6128,7 +6450,7 @@
         "criteria": {
           "dynamics": {
             "met": true,
-            "quote": "combine patient-specific anatomy with electrophysiological properties"
+            "quote": "combine patient-specific anatomy with electrophysiological properties to simulate activation"
           },
           "evaluation": {
             "met": false,
@@ -6144,34 +6466,197 @@
           },
           "state": {
             "met": true,
-            "quote": "patient-specific anatomy with electrophysiological properties to simulate activation"
+            "quote": "Segmentation converts imaging data into patient-specific three-dimensional models"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43106141/",
-        "limitations_zh": "仅提供摘要，无法核验全文方法、代码、实验细节或临床获益；所提供摘要未报告作者实施的定量评估，验证方法与靶点定义异质。",
+        "limitations_zh": "仅有摘要，无法核验全文方法、代码和实验；所提供摘要未报告学习/混合转移动力学或本综述自身的实现评估；机制模型中候选消融策略的因果效应未明确。",
         "metadata": {
           "Capability": [
             "Simulate"
           ],
           "Dynamics": [
-            "Action-conditioned",
             "Mechanistic",
             "Temporal"
           ],
           "State": [
-            "Physiology"
+            "Anatomy"
           ]
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "摘要明确为综述，聚焦室速消融的影像到数字孪生流程，属相关综述；因仅摘要且未报告作者实现评估，不满足suggest_include所需的已实现评估证据。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该综述梳理从多模态影像到心脏数字孪生的室速消融工作流，讨论分割、影像-EAM配准与电生理建模的不确定性如何影响从结构基质定位到功能靶点预测，并总结机制合理性、与侵入性电生理结果的一致性及早期手术可行性，指出验证方法与靶点定义仍不统一。",
+        "reason_zh": "文章为VT消融影像到数字孪生的综述，涉及患者解剖状态、机制性电生理模拟及候选策略测试；但所提供摘要未报告学习/混合转移、实现评估或代码，且综述不能建议纳入，故归为相关。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该综述梳理从多模态影像到心脏数字孪生的VT消融流程，聚焦分割、影像-EAM配准与电生理建模的不确定性，并总结机制可信度和早期可行性证据。",
         "text_truncated": false,
         "topics": [
           "Medical Imaging and Radiology",
+          "Computational Biology and Cellular Dynamics",
+          "Treatment Planning and Clinical Decision Support"
+        ],
+        "warning": ""
+      }
+    ],
+    [
+      "p-573b8f3127e53b29c770",
+      "d8d5c9e683013f9e42356afe656eb0bbe97e06cccea31e234ccd4c275b98f3e6",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": true,
+            "quote": "EchoWM combines the known capacity, buffer, and energy mechanics of the cell with a neural network"
+          },
+          "evaluation": {
+            "met": true,
+            "quote": "Simulation results show that with limited real interactions, EchoWM achieves the highest mean energy saving"
+          },
+          "medical": {
+            "met": false,
+            "quote": ""
+          },
+          "rollout": {
+            "met": true,
+            "quote": "then a receding-horizon planner evaluates candidate sleep schedules"
+          },
+          "state": {
+            "met": true,
+            "quote": "the three dynamic values of all clients are carried in a cell-level report"
+          }
+        },
+        "decision": "exclude",
+        "evidence_level": "full_text",
+        "evidence_url": "https://arxiv.org/html/2611.40939v1",
+        "limitations_zh": "所提供全文为无线通信与视频流仿真，未涉及生物医学任务、患者/细胞/分子状态或临床验证；报告延迟与规则基线权衡仅是网络仿真结果，不能外推为临床收益。所提供全文未报告代码链接。",
+        "metadata": {
+          "Capability": [
+            "Forecast",
+            "Plan",
+            "Simulate"
+          ],
+          "Dynamics": [
+            "Action-conditioned",
+            "Temporal"
+          ],
+          "State": [
+            "Population"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "论文研究基站载波休眠与自适应视频码率反馈，系统状态是客户端缓冲/请求码率，评估为网络仿真；缺少医学任务及生物医学状态，故不满足生物医学世界模型纳入标准。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "EchoWM面向蜂窝基站载波休眠控制，将已知容量、缓冲与能耗机制同学习到的视频客户端码率自适应模型结合，并用滚动时域规划器评估候选休眠序列，在客户端报告延迟或丢失时重建状态。仿真显示有限交互下节能优于DQN等；该工作属于无线网络控制，非生物医学世界模型。",
+        "text_truncated": false,
+        "topics": [],
+        "warning": ""
+      }
+    ],
+    [
+      "p-578e0a2fbabbc1da07b6",
+      "0fa45c3f527f787ed7d91ba8a2a1ca58c71ea7dc3bb57db1ca38cf2bcfe83d11",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": true,
+            "quote": "learns coordinate refinements to capture how tissue reacts to instrument motion"
+          },
+          "evaluation": {
+            "met": true,
+            "quote": "Experiments demonstrate state-of-the-art video quality and instrument–tissue interaction fidelity on the evaluated benchmarks"
+          },
+          "medical": {
+            "met": true,
+            "quote": "Surgical world models predict future surgical observations from visual history and instrument actions"
+          },
+          "rollout": {
+            "met": true,
+            "quote": "continuous autoregressive multi-chunk rollout over 320 future frames, corresponding to 21.33 s"
+          },
+          "state": {
+            "met": true,
+            "quote": "combines future instrument geometry with historical tissue observations"
+          }
+        },
+        "decision": "suggest_include",
+        "evidence_level": "full_text",
+        "evidence_url": "https://arxiv.org/html/2611.39936v1",
+        "limitations_zh": "评估限于体模与离体手术数据，未报告人体临床验证；依赖DA3、SAM等上游模型，烟雾、遮挡和镜面反射可能带来深度、分割或跟踪误差；闭环物理机器人部署仍待验证。",
+        "metadata": {
+          "Capability": [
+            "Forecast",
+            "Simulate"
+          ],
+          "Dynamics": [
+            "Action-conditioned",
+            "Temporal",
+            "Spatial/view"
+          ],
+          "State": [
+            "Anatomy"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "全文表明该工作面向手术视频，以器械动作为条件预测未来器械与组织点图并生成视频，包含28/80帧预测及21.33秒自回归rollout，并在体模和离体数据上定量评估，满足医学任务、状态建模、学习式动作条件动力学、运行式预测与实现评估等条件。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "提出SurgReact手术世界模型，先由器械动作预测未来器械点图，再以器械几何和组织历史为条件预测组织反应点图，并以其引导视频生成；在体模与离体数据上评估短期和长期预测，并显示生成数据可提升下游动作预测。",
+        "text_truncated": false,
+        "topics": [
+          "Surgical Simulation and Embodied Healthcare"
+        ],
+        "warning": ""
+      }
+    ],
+    [
+      "p-58ebfc6ecab87a570478",
+      "e648847d4acedecc5c707b6e8f2a18b595444eea97614e7a66d5bfcaa94027b7",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": true,
+            "quote": "Agent-based models (ABM), discrete-event simulation (DES) and digital twins (DT)"
+          },
+          "evaluation": {
+            "met": true,
+            "quote": "only a small number included external or invasive-reference validation"
+          },
+          "medical": {
+            "met": true,
+            "quote": "Heart failure (HF) requires coordinated care across home, ambulatory, emergency, inpatient"
+          },
+          "rollout": {
+            "met": false,
+            "quote": ""
+          },
+          "state": {
+            "met": true,
+            "quote": "proposed to support service design and individualized decisions"
+          }
+        },
+        "decision": "related",
+        "evidence_level": "abstract",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42849140/",
+        "limitations_zh": "仅有摘要，无法核验纳入研究的模型结构、状态定义与代码可得性。所提供摘要未报告前瞻性部署结果，故不能据此断言全文缺少方法或实验细节。",
+        "metadata": {
+          "Capability": [
+            "Simulate"
+          ],
+          "Dynamics": [
+            "Mechanistic"
+          ],
+          "State": [
+            "Patient"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "该文为仅含摘要的综述，其本身未构建可执行的生物医学世界模型，也未实现状态转移与评估，故不宜建议纳入。但其主题直接关乎心衰照护中的仿真与数字孪生，涉及服务设计与个体化决策，按规则应归为相关文献。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "一篇叙述性综述，梳理心衰照护中智能体建模、离散事件仿真与数字孪生的计算证据，纳入九项心衰相关研究。结论认为这类仿真目前主要用于假设生成与服务设计，数字孪生仍属研究阶段，缺乏外部验证与常规临床应用。",
+        "text_truncated": false,
+        "topics": [
           "Treatment Planning and Clinical Decision Support"
         ],
         "warning": ""
@@ -6228,6 +6713,59 @@
         "topics": [
           "Computational Biology and Cellular Dynamics"
         ],
+        "warning": ""
+      }
+    ],
+    [
+      "p-5abd724accab1f6304b3",
+      "b6b98444b7cf13eb57caacc7577989b9fd391bb68555d532e849ba893ae22116",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": true,
+            "quote": "coupled climate-driven renewable generation, time-varying electricity demand, utility grid interruptions, battery storage dynamics"
+          },
+          "evaluation": {
+            "met": true,
+            "quote": "Total unmet energy was 382,283.44 kWh, corresponding to an Energy Not Served of 11.38 percent"
+          },
+          "medical": {
+            "met": true,
+            "quote": "what those failures mean for health services that depend on continuous power"
+          },
+          "rollout": {
+            "met": true,
+            "quote": "The digital twin identified 244 hours of elevated healthcare outage risk"
+          },
+          "state": {
+            "met": true,
+            "quote": "mean battery state of charge remained at 9.63 percent"
+          }
+        },
+        "decision": "related",
+        "evidence_level": "abstract",
+        "evidence_url": "https://europepmc.org/article/PPR/PPR1381236",
+        "limitations_zh": "仅摘要；所提供摘要未报告代码、学习型转移、临床验证或实际健康收益，且核心为能源系统仿真，生物医学世界模型证据有限。",
+        "metadata": {
+          "Capability": [
+            "Simulate",
+            "Forecast"
+          ],
+          "Dynamics": [
+            "Mechanistic",
+            "Temporal"
+          ],
+          "State": [
+            "Clinical workflow"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "摘要显示其为机制型能源数字孪生，包含医疗冷链负荷与医疗停电风险，但非生物医学状态或临床任务，且无可核验的学习或混合转移；故列为相关。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该研究用R构建逐小时数字孪生，耦合可再生能源、电网中断、电池与医疗冷链负荷，评估孟加拉沿海医疗相关供电可靠性和停电风险。",
+        "text_truncated": false,
+        "topics": [],
         "warning": ""
       }
     ],
@@ -6294,30 +6832,30 @@
       {
         "criteria": {
           "dynamics": {
-            "met": false,
-            "quote": ""
+            "met": true,
+            "quote": "predicted whether moving objects would collide hundreds of milliseconds before contact"
           },
           "evaluation": {
             "met": true,
-            "quote": "predicted whether moving objects would collide hundreds of milliseconds before contact, generalizing between different physical scenarios"
+            "quote": "hundreds of milliseconds before contact, generalizing between different physical scenarios"
           },
           "medical": {
             "met": false,
             "quote": ""
           },
           "rollout": {
-            "met": true,
-            "quote": "also predicted whether moving objects would collide hundreds of milliseconds before contact"
+            "met": false,
+            "quote": ""
           },
           "state": {
             "met": true,
-            "quote": "These populations also encoded which hand action the participant intended to perform."
+            "quote": "We recorded from the superior parietal lobule (SPL) of two tetraplegic participants"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42990437/",
-        "limitations_zh": "仅有摘要；所提供摘要未报告计算模型实现、代码链接、临床获益或学习/混合状态转移细节，无法核验操作级评估协议与可复现性。",
+        "limitations_zh": "仅有摘要：所提供摘要未报告医学任务、显式可学习状态转移或操作性推演评估；无法核验代码与完整实验，也未涉及临床结局或临床应用。",
         "metadata": {
           "Capability": [
             "Forecast"
@@ -6331,9 +6869,9 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "该文提供神经科学证据，概念上与世界模型相关，但摘要未显示医疗任务、可学习/混合状态转移或计算化rollout，不满足suggest_include条件。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "研究在两名四肢瘫患者后顶叶皮层（SPL）植入微电极阵列，发现同一神经元群体参与直觉物理判断、提前预测运动物体碰撞，并编码手部动作意图，支持SPL作为统一物理世界模型的神经基质。",
+        "reason_zh": "提供了生理层面的状态编码与前瞻预测证据，但缺少医学任务、学习或混合转移模型及操作性推演评估，不满足纳入标准；其主题与生理动力学世界模型研究相关，故列为相关而非排除。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "研究在两名四肢瘫痪受试者的顶内上小叶植入微电极阵列记录神经元活动，发现对直觉物理判断与自然物理事件有选择性的神经元群，能在碰撞前数百毫秒预测物体是否相撞并跨场景泛化，还编码受试者意图的手部动作，提示该区是物理世界模型的神经基础。",
         "text_truncated": false,
         "topics": [
           "Computational Biology and Cellular Dynamics"
@@ -6463,7 +7001,7 @@
           },
           "medical": {
             "met": true,
-            "quote": "AI in the (peri)operative care of trauma patients"
+            "quote": "applications of AI in the (peri)operative care of trauma patients"
           },
           "rollout": {
             "met": false,
@@ -6471,29 +7009,30 @@
           },
           "state": {
             "met": true,
-            "quote": "digital twins can be expected to also link perioperative data"
+            "quote": "Intraoperatively, navigation and robotics are already well-established"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42862343/",
-        "limitations_zh": "仅有摘要：未报告具体模型架构、训练数据、算法细节，也未报告可核验的实现级实验、推演评估或代码链接。所提供摘要未报告操作级预测与评估结果，无法核验其动力学建模方式；亦无前瞻性临床验证信息。",
+        "limitations_zh": "所提供摘要仅为概述，未报告具体模型实现、代码、定量实验或临床收益，无法核验全文方法与评估细节。",
         "metadata": {
           "Capability": [
+            "Plan",
             "Simulate"
           ],
           "Dynamics": [
             "Temporal"
           ],
           "State": [
-            "Clinical workflow"
+            "Procedure/Robot"
           ]
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "该文为数字手术室与围术期AI应用的综述性概览，涉及手术导航、机器人、数字孪生与工作流优化等医疗场景，但未提出具备学习或混合状态转移的世界模型，也无实现层面的预测与推演评测。按规则综述归为related，且摘要证据不足以suggest_include。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "综述概述人工智能在创伤患者围手术期护理中的应用：术前AI规划工具有望提升效率，术中导航与机器人已较成熟并提高精度，未来环境AI与数字孪生可整合围术期数据、优化流程并辅助决策；同时指出数据异质性、标准化缺失与成本等障碍，并强调人类须保留对（半）自主系统的控制责任。",
+        "reason_zh": "文章为摘要级综述，讨论手术人工智能、机器人导航和数字孪生等与医疗世界模型相关方向，但未提供学习或混合转移动力学、操作式预测或已实施评估，故不能建议纳入。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该文概述人工智能在创伤患者围手术期护理中的应用，包括术前规划、术中导航与机器人、环境人工智能与数字孪生、手术记录及工作流优化，并讨论数据异质性、标准化、成本与伦理控制等障碍。",
         "text_truncated": false,
         "topics": [
           "Surgical Simulation and Embodied Healthcare",
@@ -6978,7 +7517,7 @@
         "decision": "exclude",
         "evidence_level": "abstract",
         "evidence_url": "https://arxiv.org/abs/2611.26035",
-        "limitations_zh": "仅有摘要级证据，无法核验全文方法细节、代码或复现实验；该工作面向路侧交通LiDAR感知，未涉及任何医学任务、患者状态或生理/分子动力学，无法用于本综述的纳入判断以外的推断。",
+        "limitations_zh": "仅有摘要，无法核验方法细节、代码与完整实验结果；且研究对象为路侧激光雷达交通目标检测，不涉及任何生物医学任务、生理或临床状态，超出本综述范围。",
         "metadata": {
           "Capability": [],
           "Dynamics": [],
@@ -6986,9 +7525,9 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "任务为路侧LiDAR目标检测的仿真到现实域迁移，属自动驾驶/智慧交通感知，无医学任务、无患者或生理状态、无学习或混合状态转移与临床时序推演；按范围规则应排除，且不适用任何生物医学主题标签。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该文报告城市数字孪生仿真到现实的路侧LiDAR检测流程：用纯合成数据训练CenterPoint检测器，通过对齐坐标、点密度与标注框约定、补足行人骑行者与街道杂波、按真实尺寸重建孪生目标等修正，在LUMPI赛道获第一、V2X-Real第五，并逐组件报告验证与测试增益。",
+        "reason_zh": "文章面向自动驾驶/V2X 场景的路侧 LiDAR 目标检测与仿真到现实迁移，属于交通感知工程，未包含医学任务、患者或生理状态、学习/混合状态转移等任何生物医学要素，因此不满足纳入标准，也不属于相关机理仿真器。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该文介绍 UrbanTwin Sim2Real LiDAR 挑战赛（LUMPI 赛道第一）的流程：仅用数字孪生合成数据训练 CenterPoint 检测器，通过坐标、点密度与框约定对齐，补足行人/骑行者与街道杂物负样本，并用无标签重采样与后处理缩小仿真-现实差距。",
         "text_truncated": false,
         "topics": [],
         "warning": "Full-text access failed (HTTPError); abstract retained."
@@ -7046,6 +7585,61 @@
         "text_truncated": false,
         "topics": [
           "Computational Biology and Cellular Dynamics"
+        ],
+        "warning": ""
+      }
+    ],
+    [
+      "p-6a05f5750f23833d4009",
+      "fef7efcf2e4113abe9d61b70cfe1dcd8317e449a6b50bf50cebf5dbadc7db2f7",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": true,
+            "quote": "sparse transition terms and a neural residual"
+          },
+          "evaluation": {
+            "met": true,
+            "quote": "controlled simulations, retrospective forecasting using MIMIC-IV, and external evaluation using eICU"
+          },
+          "medical": {
+            "met": true,
+            "quote": "representing physiological dynamics from irregularly sampled patient observations"
+          },
+          "rollout": {
+            "met": true,
+            "quote": "yielded a 12-hour standardized mean absolute error of 0.540"
+          },
+          "state": {
+            "met": true,
+            "quote": "hybrid state-space model incorporating sparse transition terms and a neural residual"
+          }
+        },
+        "decision": "hold",
+        "evidence_level": "abstract",
+        "evidence_url": "https://europepmc.org/article/PPR/PPR1380941",
+        "limitations_zh": "仅有摘要，无法核验完整方法、代码与实验细节；结果无置信区间且为描述性比较，外部性能存在站点差异，缺少全文证据故暂缓。",
+        "metadata": {
+          "Capability": [
+            "Forecast",
+            "Simulate"
+          ],
+          "Dynamics": [
+            "Mechanistic",
+            "Temporal"
+          ],
+          "State": [
+            "Physiology"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "所提供摘要显示其面向不规则采样患者观察的生理动力学，采用混合状态空间模型并开展12小时预测、模拟与外部评估；但仅凭摘要无法核验全部纳入标准与实现细节，故暂缓而非排除。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "AutoPhys 将含稀疏转移项与神经残差的混合状态空间临床世界模型与自动研究代理结合，在受控模拟、MIMIC-IV 回顾预测及 eICU 外部评估中检验候选动力学修改，并报告预测误差、区间覆盖与生理合理性等指标。",
+        "text_truncated": false,
+        "topics": [
+          "Longitudinal EHR and Clinical Trajectories"
         ],
         "warning": ""
       }
@@ -7109,16 +7703,16 @@
       {
         "criteria": {
           "dynamics": {
-            "met": false,
-            "quote": ""
+            "met": true,
+            "quote": "model-based control, and digital twin (DT) frameworks can be integrated into sensing-modeling-control architectures"
           },
           "evaluation": {
             "met": false,
             "quote": ""
           },
           "medical": {
-            "met": true,
-            "quote": "Continuous biomanufacturing is gaining significant attention in biopharmaceutical production"
+            "met": false,
+            "quote": ""
           },
           "rollout": {
             "met": false,
@@ -7126,23 +7720,22 @@
           },
           "state": {
             "met": true,
-            "quote": "emphasizing their roles in maintaining stable operation and product quality"
+            "quote": "across unit operations from upstream cell culture to downstream purification"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42472568/",
-        "limitations_zh": "仅摘要；无法核验全文方法、实验、代码及生产验证；摘要未报告具体状态转移动力学、操作级rollout或已实施评估。",
+        "limitations_zh": "所提供摘要未报告具体系统实现、状态转移建模细节、前瞻预测或滚动推演实验，也未给出定量评估结果；无法核验代码与数据可得性。该文献属摘要级综述，缺乏可核验的医学任务与实施评估证据。",
         "metadata": {
           "Capability": [
             "Control",
-            "Forecast",
             "Simulate"
           ],
           "Dynamics": [
-            "Action-conditioned",
             "Mechanistic",
-            "Temporal"
+            "Temporal",
+            "Action-conditioned"
           ],
           "State": [
             "Cell"
@@ -7150,9 +7743,9 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "该文为连续生物制药过程控制综述，涉及细胞培养至纯化、MPC/RL与数字孪生，属于相关背景；但非具体医学任务，且摘要未报告学习/混合转移动力学与实施评估，故不suggest_include，按综述列为related。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "综述连续生物制药制造的过程控制，梳理从反馈控制到MPC、强化学习及PAT/数字孪生集成的策略，强调预测、自适应与风险感知控制，但未提出具体世界模型或实施评估。",
+        "reason_zh": "该文为连续生物制药过程控制综述，涉及细胞培养与纯化等生物医学相关过程，并提及基于模型与数据驱动的控制及数字孪生建模，但摘要未显示明确医学任务、具体学习型状态转移实现与运营级预测评估，且综述摘要不足以支持纳入，故判为相关。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该综述系统梳理连续生物制药生产中的过程控制策略，覆盖自上游细胞培养至下游纯化的各单元操作，讨论模型预测控制与强化学习等先进方法，以及如何将过程分析技术、基于模型的控制与数字孪生整合为感知—建模—控制架构，以支持预测性、自适应且风险感知的持续受控状态。",
         "text_truncated": false,
         "topics": [
           "Computational Biology and Cellular Dynamics"
@@ -7491,6 +8084,62 @@
       }
     ],
     [
+      "p-78c4c92cb405ffa38ea9",
+      "bfd81c90642d0f8b9b135372c0dc1e80848010bf295f1ae57ac5f6f2e2a7da82",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": true,
+            "quote": "nonlinear predictive modeling, and in silico simulations, AI enhances formulation efficiency"
+          },
+          "evaluation": {
+            "met": false,
+            "quote": ""
+          },
+          "medical": {
+            "met": true,
+            "quote": "AI in advancing nanomedicine, emphasizing formulation design, nanoparticle engineering, process optimization"
+          },
+          "rollout": {
+            "met": true,
+            "quote": "digital twin-assisted virtual clinical trials, and predictive modeling of nano-bio interactions"
+          },
+          "state": {
+            "met": true,
+            "quote": "nanoparticle systems governed by multiple physicochemical and biological variables"
+          }
+        },
+        "decision": "related",
+        "evidence_level": "abstract",
+        "evidence_url": "https://europepmc.org/article/MED/43135947",
+        "limitations_zh": "所提供仅为摘要，未报告具体模型架构、数据集、代码或已执行的评估实验；数字孪生与虚拟临床试验等能力无法核验，不能据此推断全文缺失这些内容。",
+        "metadata": {
+          "Capability": [
+            "Forecast",
+            "Simulate"
+          ],
+          "Dynamics": [
+            "Mechanistic",
+            "Temporal"
+          ],
+          "State": [
+            "Molecule"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "摘要为AI纳米医学综述，涉及药代/药效预测与数字孪生虚拟试验等预测仿真应用，但无具体的世界模型系统、学习或混合转移机制与已实现评估证据；按综述规则归为related。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该综述概述AI在纳米医学中的应用，涵盖制剂设计、纳米颗粒工程、工艺优化、药代与药效预测、纳米生物相互作用建模以及数字孪生虚拟临床试验，主张ML/DL/生成式AI可加速纳米药物开发与个性化治疗。",
+        "text_truncated": false,
+        "topics": [
+          "Computational Biology and Cellular Dynamics",
+          "Treatment Planning and Clinical Decision Support"
+        ],
+        "warning": ""
+      }
+    ],
+    [
       "p-7a76802f9f6ba53b8147",
       "dabeeeadcc3b862c43010a1878b0a008884d5b4067ebaf3d8ea7b7c1ff68cdbc",
       {
@@ -7540,6 +8189,61 @@
         "text_truncated": false,
         "topics": [
           "Computational Biology and Cellular Dynamics"
+        ],
+        "warning": ""
+      }
+    ],
+    [
+      "p-7b92afd43ba88cab9d8a",
+      "d1f46783348313ac541b657152e9b67ebcabb9a70664598934752bba4d4f2def",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": true,
+            "quote": "a semi-mechanistic myelosuppression model, gradient-boosted discrete-time hazards and a hybrid"
+          },
+          "evaluation": {
+            "met": true,
+            "quote": "the AUROC for recovery within 48 hours was 0.942"
+          },
+          "medical": {
+            "met": true,
+            "quote": "Adult neutropenic episodes (neutrophils below 500/µL)"
+          },
+          "rollout": {
+            "met": true,
+            "quote": "the hybrid twin missed the recovery day by 2.90 days"
+          },
+          "state": {
+            "met": true,
+            "quote": "a patient-level digital twin of neutrophil recovery"
+          }
+        },
+        "decision": "hold",
+        "evidence_level": "abstract",
+        "evidence_url": "https://europepmc.org/article/PPR/PPR1383529",
+        "limitations_zh": "仅提供摘要，无法核验全文的方法细节、代码可用性与实验设置；摘要未报告前瞻性临床验证，也无法确认临床获益。",
+        "metadata": {
+          "Capability": [
+            "Forecast"
+          ],
+          "Dynamics": [
+            "Temporal",
+            "Mechanistic"
+          ],
+          "State": [
+            "Patient"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "摘要显示具备医学任务、患者状态、学习与机制混合动态、时间外推预测及量化评估，方向高度相关；但纳入需全文证据，当前仅有摘要，故暂缓并建议获取全文复核。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该回顾性多数据库队列研究构建患者级中性粒细胞恢复数字孪生，比较半机制骨髓抑制模型、梯度提升离散时间风险模型及其混合方案，并用分裂共形区间量化不确定性，用于预测中性粒细胞减少性发热患者的恢复时间与短期恢复概率。",
+        "text_truncated": false,
+        "topics": [
+          "Longitudinal EHR and Clinical Trajectories",
+          "Treatment Planning and Clinical Decision Support"
         ],
         "warning": ""
       }
@@ -7715,6 +8419,63 @@
       }
     ],
     [
+      "p-7f63b73713b4dd8a959a",
+      "adfeaa1b5bdda8568b3764cc89e62d25a6339c3a767025dba66a42928b387feb",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": true,
+            "quote": "PhysCARD learns both operators and integrates them through physics-grounded operator splitting"
+          },
+          "evaluation": {
+            "met": true,
+            "quote": "evaluating state accuracy, EP fidelity, physical consistency, and generalization to an unseen mesh resolution."
+          },
+          "medical": {
+            "met": true,
+            "quote": "Cardiac digital twins require efficient, patient-specific electrophysiology (EP) simulations"
+          },
+          "rollout": {
+            "met": true,
+            "quote": "Applied autoregressively, it predicts the action potential at every node from activation through repolarization."
+          },
+          "state": {
+            "met": true,
+            "quote": "the whole-mesh state as 𝐱 t = [ 𝐮 t , 𝐯 t ] ∈ ℝ N × 2"
+          }
+        },
+        "decision": "suggest_include",
+        "evidence_level": "full_text",
+        "evidence_url": "https://arxiv.org/html/2611.39819v1",
+        "limitations_zh": "仅在Aliev-Panfilov简化细胞模型、单中心37例心梗患者MRI衍生网格及openCARP仿真参考上评估，未与实测心内电活动验证；代码称接收后公开。",
+        "metadata": {
+          "Capability": [
+            "Forecast",
+            "Simulate"
+          ],
+          "Dynamics": [
+            "Mechanistic",
+            "Temporal",
+            "Spatial/view"
+          ],
+          "State": [
+            "Physiology"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "论文提出面向心脏数字孪生的学习型反应-扩散替代模型，具备生理状态、学习/混合状态转移、自回归长时程仿真，并实施了与openCARP的定量评估，符合纳入标准。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "PhysCARD提出物理约束的反应-扩散图网络，将心肌细胞动力学与空间传导分解学习，在患者MRI衍生双心室网格上自回归预测跨膜电位，实现长时程电生理仿真，并与openCARP参考对比验证精度、物理一致性和跨分辨率泛化。",
+        "text_truncated": false,
+        "topics": [
+          "Computational Biology and Cellular Dynamics",
+          "Medical Imaging and Radiology"
+        ],
+        "warning": ""
+      }
+    ],
+    [
       "p-803c8e6f839da27d527c",
       "4c7477c4408160edad73cb968678e9bad99a05f1e5b08502a8cb4c7c7ecde40a",
       {
@@ -7724,8 +8485,8 @@
             "quote": ""
           },
           "evaluation": {
-            "met": true,
-            "quote": "The first randomized trial of image integration (InEurHeart) demonstrated that computed tomography-guided ablation shortened procedures"
+            "met": false,
+            "quote": ""
           },
           "medical": {
             "met": true,
@@ -7743,19 +8504,23 @@
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42989946/",
-        "limitations_zh": "所提供摘要为综述，未报告模型架构、学习或混合状态转移、前瞻性 rollout 及代码；数字孪生引导消融仅一句提及，具体方法与验证无法核验。",
+        "limitations_zh": "仅提供摘要，无法核验全文方法、代码或实验细节；所提供摘要未报告可操作世界模型、学习/混合状态转移或前瞻性rollout评估。",
         "metadata": {
-          "Capability": [],
-          "Dynamics": [],
+          "Capability": [
+            "Plan"
+          ],
+          "Dynamics": [
+            "Mechanistic"
+          ],
           "State": [
-            "Medical image"
+            "Anatomy"
           ]
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "属影像引导室速消融的综述，具备明确医学任务与影像/解剖状态，但无学习或混合状态转移，也无操作性预测/rollout；数字孪生仅提及，摘要证据不足以纳入。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该综述梳理多模态影像（CMR、CT、ICE）用于室速消融基质表征的最新进展，涵盖影像定义瘢痕的组织学验证、影像整合随机试验及数字孪生引导消融的首次临床使用，但未提出可学习的状态转移或时序预测模型。",
+        "reason_zh": "文章为影像整合用于VT消融的综述，涉及解剖底物和临床规划，但无世界模型、动作条件转移或rollout评估证据；综述按规则归为related而非suggest_include。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该综述总结多模态影像（CMR、CT、ICE）在室性心动过速消融前界定瘢痕底物的应用，涵盖影像与组织学验证、随机试验证据及数字孪生导航的早期临床使用。",
         "text_truncated": false,
         "topics": [
           "Medical Imaging and Radiology",
@@ -7947,7 +8712,7 @@
           },
           "evaluation": {
             "met": true,
-            "quote": "detected pregnancy from immune cell states alone (cross-validated AUROC 0.87)"
+            "quote": "The model detected pregnancy from immune cell states alone (cross-validated AUROC 0.87)"
           },
           "medical": {
             "met": true,
@@ -7959,68 +8724,72 @@
           },
           "state": {
             "met": true,
-            "quote": "built a Harmony-integrated atlas of 14 immune cell types"
+            "quote": "donor-level response maps (composition, differential expression, pathway modules)"
           }
         },
         "decision": "hold",
         "evidence_level": "abstract",
         "evidence_url": "https://europepmc.org/article/PPR/PPR1372859",
-        "limitations_zh": "仅摘要级证据；所提供摘要未报告学习到的状态转移动力学、时序推演或完整实验细节，无法核验其是否满足世界模型的可推演动态要求。",
+        "limitations_zh": "仅提供摘要，无法核验全文方法、代码与实验细节；摘要未报告可传播状态的动力学转移模型或操作式前瞻预测，in-silico 恢复实验不等同于候选动作驱动状态演化。",
         "metadata": {
           "Capability": [
             "Simulate"
           ],
-          "Dynamics": [],
+          "Dynamics": [
+            "Temporal"
+          ],
           "State": [
-            "Cell"
+            "Patient"
           ]
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "该摘要报告了妊娠免疫数字孪生、细胞状态图谱及交叉验证评估，但所提供摘要未报告学习到的状态转移动力学或操作性的时序预测与推演；静态图谱和分类读出不足以纳入，故暂缓。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "研究利用公共单细胞数据构建妊娠免疫数字孪生，建立免疫细胞状态图谱并预测妊娠状态，还开展计算机模拟恢复实验及跨队列干扰素特征验证。",
+        "reason_zh": "摘要显示明确医学任务、以患者/供者为单位的状态刻画与已实施评估，并构建免疫数字孪生；但所提供摘要未报告学习或混合的动力学转移模型及操作式前瞻 rollout，仅有静态图谱、分类器与计算机模拟恢复实验，且无法核验全文，故建议暂缓而非纳入。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该研究用公共单细胞数据构建妊娠免疫数字孪生，识别妊娠相关免疫程序（细胞毒、干扰素与抗原呈递下调及调节性T细胞扩增），检验干扰素签名在流感与疫苗接种队列中的迁移，并用计算机模拟恢复实验提出需多程序协同恢复。摘要报告了交叉验证与独立队列验证结果。",
         "text_truncated": false,
         "topics": [
-          "Computational Biology and Cellular Dynamics"
+          "Computational Biology and Cellular Dynamics",
+          "Treatment Planning and Clinical Decision Support"
         ],
         "warning": ""
       }
     ],
     [
       "p-86b4e5f8c34ebbb9c267",
-      "a4b2c5431533865713224eb50769ac4bb114dc3b20e1881d7fec668ea70fa7dc",
+      "09284ae51c29cb630e46947c179a5a6a03a3646dacf13b8fd960db8e401d28ce",
       {
         "criteria": {
           "dynamics": {
             "met": true,
-            "quote": "synthetic twin was constructed as a sparse, weighted mixture of control patients"
+            "quote": "simulate counterfactual trajectories, we apply the same mixture weights to the control patients’ observed outcomes"
           },
           "evaluation": {
             "met": true,
-            "quote": "Simulation fidelity was assessed through placebo testing, and treatment effect heterogeneity was examined by baseline PF ratio"
+            "quote": "quantify fidelity as the mean absolute error (MAE) between simulated and observed values"
           },
           "medical": {
             "met": true,
-            "quote": "simulate multiple short-term physiological effects of prone positioning, an intervention with well-documented effects on oxygenation"
+            "quote": "estimate the physiological effects of prone positioning across five outcomes"
           },
           "rollout": {
             "met": true,
-            "quote": "simulate multiple short-term physiological effects of prone positioning"
+            "quote": "reconstruct the observed PF ratio trajectories of control patients from a held-out test set"
           },
           "state": {
             "met": true,
-            "quote": "recurrent neural network-based encoder to learn patient-specific latent representations"
+            "quote": "latent representations generated by this encoder represent a contextualised summary of an individual patient"
           }
         },
-        "decision": "hold",
-        "evidence_level": "abstract",
-        "evidence_url": "https://europepmc.org/article/MED/43102777",
-        "limitations_zh": "仅提供摘要，所提供摘要未报告完整模型结构、推演步长设置、代码或外部验证；无法核验实现细节与泛化性。按规则，纳入需全文证据，故当前不足以支持纳入。",
+        "decision": "suggest_include",
+        "evidence_level": "full_text",
+        "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13815079/fullTextXML",
+        "limitations_zh": "全文显示为单中心回顾性队列、仅 6 小时窗口，心输出量为模型估计，缺乏外部或前瞻验证；效应解释可能混入通气管理变化。",
         "metadata": {
           "Capability": [
+            "Simulate",
             "Counterfactual",
-            "Simulate"
+            "Forecast"
           ],
           "Dynamics": [
             "Action-conditioned",
@@ -8032,12 +8801,66 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "摘要已显示ICU俯卧位通气任务、患者特异性生理状态、基于学习的合成孪生反事实构造及安慰剂检验等评估线索，具备医学世界模型要素；但证据级别仅为摘要，纳入需全文证据，故暂缓而非排除。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该研究基于AmsterdamUMCdb构建ICU机械通气患者的数字孪生，用循环神经网络编码干预前状态，并以对照组稀疏加权混合构造合成孪生，模拟俯卧位通气对氧合、机械功、通气比、动态顺应性和心输出量的短期反事实效应，另用安慰剂检验考察仿真保真度。",
+        "reason_zh": "全文报告了 ICU 机械通气患者的俯卧位任务、患者生理状态表征、LSTM 学习式轨迹模拟与 6 小时滚动预测，并用安慰剂 MAE 及 ATT 评估，符合纳入标准。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该文将 SyncTwin 数字孪生框架适配至 ICU，利用 LSTM 编码纵向 EHR 构建患者特异合成对照，模拟俯卧位后 6 小时五项生理指标轨迹，并估计个体与平均处理效应。",
         "text_truncated": false,
         "topics": [
           "Longitudinal EHR and Clinical Trajectories",
+          "Treatment Planning and Clinical Decision Support"
+        ],
+        "warning": ""
+      }
+    ],
+    [
+      "p-87244d88fee7d0137400",
+      "4feb3d69f55a37b7675c029f88d775bbfe4d2c24556720629765dace9fe6b154",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": true,
+            "quote": "Finite element analysis (FEA) and computational fluid dynamics (CFD) simulations were performed"
+          },
+          "evaluation": {
+            "met": true,
+            "quote": "FEA was subsequently performed under two separate loading conditions"
+          },
+          "medical": {
+            "met": true,
+            "quote": "personalized biomimetic porous implants based on the digital twin design concept"
+          },
+          "rollout": {
+            "met": false,
+            "quote": ""
+          },
+          "state": {
+            "met": true,
+            "quote": "reconstruct a three-dimensional model of the mandible"
+          }
+        },
+        "decision": "related",
+        "evidence_level": "abstract",
+        "evidence_url": "https://europepmc.org/article/MED/43127876",
+        "limitations_zh": "仅为摘要级证据；所提供摘要未报告学习型或混合型状态转移动力学，也未报告操作性预测、纵向推演或动作条件化滚动评估；代码与临床获益无法核验。",
+        "metadata": {
+          "Capability": [
+            "Simulate"
+          ],
+          "Dynamics": [
+            "Mechanistic"
+          ],
+          "State": [
+            "Anatomy"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "该工作属于生物医学力学仿真与植入体设计制造，包含医学任务、解剖状态及机理型FEA/CFD评估，但缺少学习/混合转移动力学和操作性预测/滚动推演，因此不是完整的世界模型，仅列为相关。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该研究提出一种基于数字孪生理念的多维协同仿真方法，用于设计并制造个性化仿生多孔牙种植体；通过有限元、计算流体力学仿真及SLM制造验证其几何匹配、力学性能和表面结构。",
+        "text_truncated": false,
+        "topics": [
+          "Medical Imaging and Radiology",
           "Treatment Planning and Clinical Decision Support"
         ],
         "warning": ""
@@ -8107,25 +8930,25 @@
           },
           "evaluation": {
             "met": true,
-            "quote": "Fixed as a hypothesis and tested once in 86 further patients from six cohorts, this association replicated"
+            "quote": "tested once in 86 further patients from six cohorts, this association replicated"
           },
           "medical": {
             "met": true,
-            "quote": "which genes control T-cell and macrophage programs, and how the two compartments relate to each other in patients"
+            "quote": "In 90 patients from seven cohorts with tumour sampled before and during checkpoint blockade"
           },
           "rollout": {
             "met": false,
-            "quote": ""
+            "quote": "The baseline state of one compartment did not improve the forecast of the other"
           },
           "state": {
             "met": true,
-            "quote": "The baseline state of one compartment did not improve the forecast of the other"
+            "quote": "T-cell and macrophage programs shifted together, most strongly T-cell exhaustion markers"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://europepmc.org/article/PPR/PPR1372075",
-        "limitations_zh": "仅有摘要，未提供方法细节、代码链接与完整实验；所提供摘要未报告可运行的跨状态转移模型或成功的前瞻性预测，作者自述数字孪生判据未满足，无法核验全文中的实现与验证情况。",
+        "limitations_zh": "仅提供摘要，无法核验全文方法、代码与实验细节；所提供摘要未报告可操作的时序状态转移模型或成功的滚动预测，且预测检验未达标。",
         "metadata": {
           "Capability": [
             "Forecast"
@@ -8139,9 +8962,9 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "该工作属生物医学计算分析：由扰动筛查得到调控图谱，并检验患者队列治疗前后两类细胞程序之间的统计关联，设有预设判据并做了独立队列复制。但未见学习型或混合型状态转移模型、操作性推演与成功的前瞻性预测，预测判据自述未达成，因此仅为相关文献而非世界模型纳入对象。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "ImmunoTwin框架：利用公共CRISPRi Perturb-seq数据构建原代人CD4阳性T细胞与巨噬细胞的扰动调控图谱，并在七个队列90例及复制的六个队列86例接受检查点阻断的患者中检验T细胞耗竭标志与巨噬细胞M1程序的关联；作者预设的“患者层面数字孪生”预测判据未达成。",
+        "reason_zh": "该工作以扰动筛选和患者样本关联为主，具备细胞状态与统计评估，但缺乏可学习的时序状态转移和成功的操作化预测或滚动推演；摘要中数字孪生预测标准未满足，故不宜建议纳入，列为相关。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该研究整合公共扰动筛选数据，构建人T细胞与巨噬细胞活化调控图谱，并在肿瘤患者队列中复现T细胞耗竭标志与巨噬细胞炎性活化程序的跨区室关联；但以一个区室基线状态预测另一区室未成功，未达到作者设定的患者数字孪生标准。",
         "text_truncated": false,
         "topics": [
           "Computational Biology and Cellular Dynamics"
@@ -8750,7 +9573,7 @@
           },
           "medical": {
             "met": true,
-            "quote": "translating biological, digital, and environmental data into more personalized, preventive, and sustainable healthcare solutions"
+            "quote": "more personalized, preventive, and sustainable healthcare solutions"
           },
           "rollout": {
             "met": false,
@@ -8764,7 +9587,7 @@
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42492578/",
-        "limitations_zh": "所提供仅为摘要，无法核验模型方法、代码或实验结果；所述情景为前瞻愿景，非可操作预测或已实现的评估。",
+        "limitations_zh": "仅提供摘要，属愿景与情景分析；所提供摘要未报告具体系统状态、学习或混合转移模型、运行式预测或已实施评估，方法与代码无法核验。",
         "metadata": {
           "Capability": [
             "Forecast",
@@ -8774,14 +9597,14 @@
             "Temporal"
           ],
           "State": [
-            "Patient"
+            "Clinical workflow"
           ]
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "摘要显示其为实验室医学前瞻综述/情景分析，属生物医学相关综述；有疾病预测与干预等医学任务背景，但未报告具体系统状态、学习/混合转移动力学、可操作 rollout 或已实现评估，故不能 suggest_include。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该文为IFCC实验室医学2050前瞻综述，提出十项趋势与四个探索性情景，讨论AI、多组学、数字孪生及健康智能网络，但未提出具体可学习的生物医学世界模型或实现评估。",
+        "reason_zh": "摘要显示其为实验室医学未来趋势的综述与情景推演，提及数字孪生与疾病预测等概念，但没有可核验的具体模型、状态转移、运行式预测或实验评估；按规则综述应归为related，摘要级证据不足以suggest_include。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该文为IFCC新兴技术部门的展望性综述，提出到2050年实验室医学将由检测设施演变为健康智能网络，涵盖多组学、人工智能诊断、数字孪生、分布式医疗与人群预防等十大趋势，并用四个探索性情景描绘可能路径。",
         "text_truncated": false,
         "topics": [
           "Computational Biology and Cellular Dynamics",
@@ -8857,11 +9680,11 @@
           },
           "evaluation": {
             "met": true,
-            "quote": "Structural reproducibility and individual projection were assessed in an unseen set of 235 participants"
+            "quote": "individual projection was accurate (R² 0.85-0.98)"
           },
           "medical": {
             "met": true,
-            "quote": "supports individualized decisions - and a practical clinical decision-support tool for precision diabetes care"
+            "quote": "a practical clinical decision-support tool for precision diabetes care"
           },
           "rollout": {
             "met": false,
@@ -8869,15 +9692,17 @@
           },
           "state": {
             "met": true,
-            "quote": "a phenotypic mapping and virtual representation of a person living with T1D (PwT1D)"
+            "quote": "virtual representation of a person living with T1D"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://europepmc.org/article/MED/42951245",
-        "limitations_zh": "仅为摘要；方法属静态表型映射与个体投影，未报告状态转移、时间推演或动作条件化预测；R²衡量投影重构精度而非预测性能；所提供摘要未报告全文实验细节与代码链接，无法核验。",
+        "limitations_zh": "仅见摘要；方法为横断面表型降维与静态风险评分，未报告可学习的状态转移、动作条件或时序rollout，也未见代码链接或临床效用验证；个体投影评估不等同于世界模型预测评估。",
         "metadata": {
-          "Capability": [],
+          "Capability": [
+            "Forecast"
+          ],
           "Dynamics": [],
           "State": [
             "Patient"
@@ -8885,12 +9710,12 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "文本覆盖医学任务与患者状态表征，但核心为降维表型图谱和风险评分，属静态表征与风险打分；未见学习或混合式状态转移、操作化滚动预测，也无可改变传播状态的候选动作证据，故不足以suggest_include，按规则列为相关。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该研究基于SFDT1队列2187名成人1型糖尿病患者，用25项社会人口学、临床、生化与CGM变量经DDRTree降维构建七种可解释表型图谱，并在235名未见样本中验证结构与个体投影（R²0.85–0.98），另提供多语言应用与Steno风险评分。",
+        "reason_zh": "具医疗任务与患者状态表示，但仅静态表型映射和风险评分，缺乏学习/混合转移及操作级预测/rollout；按标准不足以suggest_include，列为related。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该研究基于SFDT1队列的25项临床、生化与CGM变量，用DDRTree构建1型糖尿病七类表型图谱，并在独立样本中验证个体投影，结合Steno风险评分与多语言应用，定位为精准糖尿病决策支持的数字孪生基础。",
         "text_truncated": false,
         "topics": [
-          "Longitudinal EHR and Clinical Trajectories"
+          "Treatment Planning and Clinical Decision Support"
         ],
         "warning": ""
       }
@@ -8947,6 +9772,113 @@
       }
     ],
     [
+      "p-a1db20ac87fe2d852500",
+      "2f0a033a8ab16cfc0592e959de0bdbfa67548e45c74cc30d9d805b7857ee818a",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": true,
+            "quote": "Facial action-unit interactions were integrated with preceding PANSS profiles, numerical patient identifiers and elapsed time"
+          },
+          "evaluation": {
+            "met": true,
+            "quote": "with generalization evaluated using leave-one-patient-out cross-validation. Across 378 held-out transitions"
+          },
+          "medical": {
+            "met": true,
+            "quote": "Monitoring changes in psychopathology over time requires approaches that capture symptom fluctuations between clinical assessments."
+          },
+          "rollout": {
+            "met": true,
+            "quote": "Visit-to-visit change prediction was limited, while overall trajectory direction agreed in 20 of 25 patients."
+          },
+          "state": {
+            "met": true,
+            "quote": "monthly Positive and Negative Syndrome Scale (PANSS) assessments in 26 patients with psychotic disorders"
+          }
+        },
+        "decision": "hold",
+        "evidence_level": "abstract",
+        "evidence_url": "https://europepmc.org/article/PPR/PPR1383657",
+        "limitations_zh": "仅有摘要，无法核验完整方法、代码与外部验证；样本量小，预测误差未优于持续性基线，访视间变化预测有限，轨迹峰值时序存在偏差，临床效用未报告。",
+        "metadata": {
+          "Capability": [
+            "Forecast"
+          ],
+          "Dynamics": [
+            "Temporal"
+          ],
+          "State": [
+            "Patient"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "摘要显示该工作具备患者状态、时间动态、轨迹预测与已实施交叉验证等要素，但证据仅为摘要，无法核验全文方法、实现细节与评估的完整性，按规则暂缓而非排除。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该研究构建纵向数字孪生模型，将每周面部动作单元动态与每月阳性与阴性症状量表评估相结合，在二十六例精神病性障碍患者中预测症状严重度与访视间轨迹，并用留一患者交叉验证评估三百七十八个留出转移。",
+        "text_truncated": false,
+        "topics": [
+          "Longitudinal EHR and Clinical Trajectories"
+        ],
+        "warning": ""
+      }
+    ],
+    [
+      "p-a2582bcfa55d070aae50",
+      "0fd6425af877282d070f352c003bedb5a48bfb3a2776065885a035c1ec229a8f",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": true,
+            "quote": "We performed Monte Carlo simulations at varying tube start angles"
+          },
+          "evaluation": {
+            "met": true,
+            "quote": "At the dose-optimized angle, E shows a minimum, about 10 % lower than for the standard start angle"
+          },
+          "medical": {
+            "met": true,
+            "quote": "For patients undergoing HR-pQCT scans the radiation dose, and the related patient risk, could be reduced"
+          },
+          "rollout": {
+            "met": false,
+            "quote": ""
+          },
+          "state": {
+            "met": true,
+            "quote": "using a digital twin of the scanner and voxelized phantoms"
+          }
+        },
+        "decision": "related",
+        "evidence_level": "abstract",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42691744/",
+        "limitations_zh": "仅提供摘要；未报告学习或混合状态转移动力学、时序推演或代码；无法核验全文实验细节与临床获益。",
+        "metadata": {
+          "Capability": [
+            "Simulate"
+          ],
+          "Dynamics": [
+            "Mechanistic",
+            "Spatial/view"
+          ],
+          "State": [
+            "Anatomy"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "摘要显示其针对HR-pQCT骨扫描进行蒙特卡洛剂量模拟，具备解剖状态、机制性空间模拟及定量评估，但未体现学习或混合转移，也未体现操作式预测或rollout，故按机制性模拟器归为related。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该研究用蒙特卡洛剂量学模拟比较HR-pQCT扫描中不同X射线管起始角度对器官剂量与有效剂量的影响，发现优化角度可降低约6.6%–10%剂量，且重建形态学无显著差异；属于机制性空间剂量模拟，而非学习型世界模型。",
+        "text_truncated": false,
+        "topics": [
+          "Medical Imaging and Radiology"
+        ],
+        "warning": ""
+      }
+    ],
+    [
       "p-a4fbaeac98f7c02bd914",
       "3af20bf51508cd8da6566659f50568f7457a8a75ecc59b152456186da2bd3f64",
       {
@@ -8960,26 +9892,28 @@
             "quote": ""
           },
           "medical": {
-            "met": false,
-            "quote": ""
+            "met": true,
+            "quote": "historical and ongoing studies focused on traumatic brain injury (TBI)"
           },
           "rollout": {
             "met": false,
             "quote": ""
           },
           "state": {
-            "met": false,
-            "quote": ""
+            "met": true,
+            "quote": "These multifaceted datasets span clinical, physiological, behavioral, and environmental domains"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42608552/",
-        "limitations_zh": "所提供摘要未报告显式状态转移模型、动作条件动力学、预测滚动实验或定量预测评估；亦未报告代码或数据获取链接，平台实现细节无法核验。",
+        "limitations_zh": "仅提供摘要；所提供摘要未报告世界模型的学习/混合状态转移、操作级预测滚动或已实现的模型评估，无法核验代码与完整方法。",
         "metadata": {
-          "Capability": [],
+          "Capability": [
+            "Simulate"
+          ],
           "Dynamics": [
-            "Event sequence"
+            "Temporal"
           ],
           "State": [
             "Patient"
@@ -8987,12 +9921,66 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "该文属生物医学数据基础设施与观点类工作，涉及生理、行为与环境多域纵向数据整合并提及数字孪生建模，与世界模型的数据层相关；但所提供摘要未报告具体医学任务、系统状态建模、学习或混合转移函数、操作式预测滚动及已实现的预测评估，故不满足纳入条件，也不是纯机制仿真器。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该文提出PHENOM云平台框架，采用混合湖仓架构、自动化数据抽取转换加载流程、元数据模板与标准生物医学术语，将多来源、多时间尺度的创伤性脑损伤研究数据归入四类“数据箱”，以实现跨研究的可互操作整合与查询，并声称可支撑人工智能分析与数字孪生建模。",
+        "reason_zh": "摘要显示其为神经健康数据基础设施/视角文章，虽涉及纵向多模态数据与数字孪生，但未报告可执行的世界模型动态、预测滚动或模型评估，故按综述/视角归为related。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该Perspective提出面向TBI等多源神经健康数据的云端lakehouse框架PHENOM，以四类数据“bin”组织临床、生理、行为与环境数据，支持FAIR整合、查询及数字孪生建模。",
         "text_truncated": false,
         "topics": [
           "Longitudinal EHR and Clinical Trajectories"
+        ],
+        "warning": ""
+      }
+    ],
+    [
+      "p-a67b09252d270e99b2ea",
+      "38f96313a36b5c16f462f8dc238b112d7c4ab13837984ff3e9cad5768d3b7e40",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": true,
+            "quote": "introducing the first parsimonious sky bridge process for capturing the dynamics of all functional encoding parameters."
+          },
+          "evaluation": {
+            "met": true,
+            "quote": "The reconstruction is very good for MAP, PC1-PC3 and visually indistinguishable from the real data for MAP, PC1-PC12."
+          },
+          "medical": {
+            "met": true,
+            "quote": "Arterial blood pressure (ABP) is measured continuously and is a primary monitoring and clinical decision tool during cardiac surgery."
+          },
+          "rollout": {
+            "met": false,
+            "quote": ""
+          },
+          "state": {
+            "met": true,
+            "quote": "Patient-level ABP data is typically collected at high resolution (e.g., 120 120 Hz)"
+          }
+        },
+        "decision": "hold",
+        "evidence_level": "full_text",
+        "evidence_url": "https://arxiv.org/html/2612.04875v1",
+        "limitations_zh": "所提供全文显示数据受限、代码仅承诺发表后提供；未报告正式麻醉医师盲法读者研究，也未报告操作性预测/rollout或动作条件的生成实验；“视觉不可区分”主要为图示主张，无法核验。",
+        "metadata": {
+          "Capability": [
+            "Simulate"
+          ],
+          "Dynamics": [
+            "Temporal"
+          ],
+          "State": [
+            "Physiology"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "论文实现了基于学习到的时序动态生成合成ABP的数字孪生，并在真实手术数据上完成重建与关联分析；但未见操作性预测/rollout或候选动作改变传播状态的实验，核心“不可区分”也缺正式读者研究，故暂缓而非纳入。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "提出用于心脏手术动脉血压的数字孪生框架：先按心搏/秒对群体做FPCA编码，再用sky-bridge AR(1)过程刻画长程与短程动态，生成高分辨率合成ABP，并在756例CABG数据中考察参数与患者特征及结局的关联。",
+        "text_truncated": false,
+        "topics": [
+          "Longitudinal EHR and Clinical Trajectories",
+          "Surgical Simulation and Embodied Healthcare"
         ],
         "warning": ""
       }
@@ -9012,7 +10000,7 @@
           },
           "medical": {
             "met": true,
-            "quote": "generate time-varying biventricular meshes from cine CMR DICOM images"
+            "quote": "geometric representations of the heart is essential for personalised approaches to cardiac assessment"
           },
           "rollout": {
             "met": false,
@@ -9020,18 +10008,18 @@
           },
           "state": {
             "met": true,
-            "quote": "Structured biventricular meshes customised to imaging data"
+            "quote": "time-varying biventricular meshes from cine CMR DICOM images"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42579973/",
-        "limitations_zh": "仅有摘要证据；所提供摘要未报告学习式状态转移、操作预测或 rollout，也未说明候选动作如何改变传播状态，无法核验全文实验与代码细节。",
+        "limitations_zh": "仅提供摘要；未报告学习或混合的状态转移动力学，也未展示操作级预测或 rollout；所提供摘要无法核验代码实现细节与临床获益。",
         "metadata": {
           "Capability": [],
           "Dynamics": [
-            "Temporal",
-            "Spatial/view"
+            "Spatial/view",
+            "Temporal"
           ],
           "State": [
             "Anatomy"
@@ -9039,12 +10027,70 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "该工作为心脏影像网格生成与验证工具，涉及解剖状态及时序几何，但并非学习式世界模型，缺乏预测 rollout 与动作条件证据，故判为相关。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "提出开源端到端流程 biv-me，从 cine CMR DICOM 影像自动生成随时间变化的双心室网格，并在五个公开数据集的 1313 例影像上开展外部验证，报告心室指标一致性与较高重复性。",
+        "reason_zh": "该工作聚焦心脏影像网格重建与多队列验证，具备医学任务、解剖状态和已实现的评估，但摘要未体现世界模型所需的学习或混合转移动力学及操作级预测与 rollout，故列为相关而非纳入。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "biv-me 是开源端到端流程，可从 cine CMR DICOM 自动生成随时间变化的双心室网格，并在五个公开数据集共 1313 例检查上与临床参考软件外部验证，报告心室指标高度一致、扫描-重扫可重复性高，99% 网格成功生成且中位误差小于 1.5 毫米。",
         "text_truncated": false,
         "topics": [
           "Medical Imaging and Radiology"
+        ],
+        "warning": ""
+      }
+    ],
+    [
+      "p-ad84bc2e3362eaa9d6af",
+      "6c16e78fe1b3c40b52e6ac15fd6f5f95c714e9b566dbfedf4dbbaeb694259ba6",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": true,
+            "quote": "autoregressive models based on a competing-events representation that assigns a latent time variable to each event type"
+          },
+          "evaluation": {
+            "met": true,
+            "quote": "CEMs achieve the highest AUROC on 3 of 4 MIMIC-IV tasks"
+          },
+          "medical": {
+            "met": true,
+            "quote": "We evaluate CEMs on a cancer tumor volume simulator and on prediction tasks using the MIMIC-IV dataset."
+          },
+          "rollout": {
+            "met": true,
+            "quote": "a CEM can simulate trajectories under any intervention that can be carried out in practice"
+          },
+          "state": {
+            "met": true,
+            "quote": "modeling medical records and observing the data of a patient suffering from heart failure"
+          }
+        },
+        "decision": "suggest_include",
+        "evidence_level": "full_text",
+        "evidence_url": "https://arxiv.org/html/2612.04199v1",
+        "limitations_zh": "真实世界因果效应仅在肿瘤模拟器上验证，MIMIC-IV仅用于风险预测任务；可识别性依赖无未观测混杂等假设，临床部署获益与外部有效性尚未验证。",
+        "metadata": {
+          "Capability": [
+            "Forecast",
+            "Simulate",
+            "Counterfactual"
+          ],
+          "Dynamics": [
+            "Action-conditioned",
+            "Event sequence",
+            "Temporal"
+          ],
+          "State": [
+            "Patient"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "论文以患者事件轨迹为状态，学习事件时间分布，并支持在对治疗时机或内容施加干预后生成整条轨迹以估计效应，且在肿瘤模拟器与MIMIC-IV任务上完成实现与评估，满足纳入要求。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "论文提出竞争事件世界模型：为每类临床事件学习独立的潜在发生时间分布，以最早时间决定下一事件，从而可通过对时间机制的干预采样完整轨迹。在肿瘤体积模拟器上评估序贯治疗因果效应，并在MIMIC-IV风险预测任务上取得较优表现。",
+        "text_truncated": true,
+        "topics": [
+          "Longitudinal EHR and Clinical Trajectories",
+          "Treatment Planning and Clinical Decision Support"
         ],
         "warning": ""
       }
@@ -9115,11 +10161,11 @@
           },
           "evaluation": {
             "met": true,
-            "quote": "Caco2-se correlated with low-dose bioavailability, while Caco2-sp better reflected high-dose absorption"
+            "quote": "Two Caco-2 screening assays (Caco2-sp and Caco2-se) were established and applied to 38 macrocyclic peptides."
           },
           "medical": {
             "met": true,
-            "quote": "Intestinal absorption of macrocyclic peptides is often limited by P-glycoprotein (P-gp)-mediated efflux"
+            "quote": "Intestinal absorption of macrocyclic peptides is often limited by P-glycoprotein (P-gp)-mediated efflux."
           },
           "rollout": {
             "met": false,
@@ -9127,13 +10173,13 @@
           },
           "state": {
             "met": true,
-            "quote": "Membrane transport data for LUNA18 were further analyzed with a dynamic model to estimate permeability parameters"
+            "quote": "Membrane transport data for LUNA18 were further analyzed with a dynamic model"
           }
         },
-        "decision": "hold",
+        "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://europepmc.org/article/MED/43073632",
-        "limitations_zh": "所提供摘要未报告完整模型结构、参数辨识与验证细节，也未给出代码或数据可得性；摘要仅提及数字孪生，未展示逐步状态推演或候选干预改变状态传播的证据；学习型转移动力学证据不足，无法核验。",
+        "limitations_zh": "仅提供摘要；所提供摘要未报告学习或混合动力学转移、明确的操作化rollout与代码链接，无法核验全文的方法与实验细节，也不能据此断言全文缺少相关实现。",
         "metadata": {
           "Capability": [
             "Forecast",
@@ -9149,12 +10195,65 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "属于药代/分子转运的医学任务，具有明确的分子与跨膜转运状态，并采用稳态与动态机理模型进行渗透性参数估计，且已用38个化合物与小鼠药代数据实施评估；但所提供摘要未报告学习或混合型转移动力学，也未展示可操作的时序 rollout（数字孪生仅一句提及），故证据不足，暂缓而非排除。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该研究建立稳态转运模型以定义P-gp饱和阈值Ca80，并用动态模型拟合LUNA18膜转运数据估计渗透性参数；建立两种Caco-2筛选法并用于38个大环肽，结合数字孪生与小鼠药代数据评估体内相关性，提出剂量感知的口服吸收预测框架。",
+        "reason_zh": "摘要显示该工作属于机制性药代与细胞转运模拟，以及体外筛选框架，具备医学任务、分子状态、机制动态和已实施的体外评估；但未见学习或混合转移与操作化rollout，因此按机制性模拟器归为related。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该研究针对大环肽口服吸收受P-gp外排限制的问题，建立稳态与动态转运模型，并提出Caco2-sp与Caco2-se两种体外筛选方法，用于38个大环肽的评估；同时结合数字孪生与小鼠药代动力学结果考察体内相关性。",
         "text_truncated": false,
         "topics": [
           "Computational Biology and Cellular Dynamics"
+        ],
+        "warning": ""
+      }
+    ],
+    [
+      "p-b00b87b94a4411b82a24",
+      "a40ff4d85088bb184bcec506a0f112a88b32fb559e64ba0c717482698183b80c",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": false,
+            "quote": ""
+          },
+          "evaluation": {
+            "met": false,
+            "quote": ""
+          },
+          "medical": {
+            "met": true,
+            "quote": "Wastewater-based surveillance (WBS) has become an important public-health tool for tracking community-level circulation"
+          },
+          "rollout": {
+            "met": false,
+            "quote": ""
+          },
+          "state": {
+            "met": true,
+            "quote": "community-level circulation of emerging and re-emerging pathogens"
+          }
+        },
+        "decision": "related",
+        "evidence_level": "abstract",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42704107/",
+        "limitations_zh": "仅有摘要，属综述而非实现方法；所提供摘要未报告具体模型架构、代码或可核验的定量评估结果，仅笼统提及证据强度不一，无法核验全文方法细节。",
+        "metadata": {
+          "Capability": [
+            "Forecast"
+          ],
+          "Dynamics": [
+            "Temporal"
+          ],
+          "State": [
+            "Population"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "摘要显示该文是关于污水监测中机器学习应用的叙述性综述，涉及病原体人群传播与预测任务，属相关的综述类文献；但无自建系统、转移模型或实现评估，且仅有摘要，故不能suggest_include。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该文为叙述性综述，考察机器学习在污水流行病学监测中的应用，按统计模型、传统机器学习、深度学习和机制/混合四层分类，覆盖预测预报、异常检测、数据归一化、高维解释与决策支持五类任务，并讨论数据质量、验证与治理等障碍。",
+        "text_truncated": false,
+        "topics": [
+          "Longitudinal EHR and Clinical Trajectories"
         ],
         "warning": ""
       }
@@ -9387,19 +10486,19 @@
         "criteria": {
           "dynamics": {
             "met": true,
-            "quote": "co-delivery of both vectors to the same cell, editor reconstitution, editing, and rescue"
+            "quote": "propagates it through the whole therapeutic chain"
           },
           "evaluation": {
             "met": true,
-            "quote": "Stress tests, sensitivity analysis, and value-of-information analysis identify delivery, reconstitution, and editing as principal levers"
+            "quote": "Stress tests, sensitivity analysis, and value-of-information analysis identify delivery, reconstitution, and editing"
           },
           "medical": {
             "met": true,
-            "quote": "synthetic cohort of 10,000 virtual patients with LRRK2-associated Parkinson disease"
+            "quote": "In a synthetic cohort of 10,000 virtual patients with LRRK2-associated Parkinson disease"
           },
           "rollout": {
             "met": true,
-            "quote": "and propagates it through the whole therapeutic chain"
+            "quote": "Perfect co-transduction raises mean coverage by 74%"
           },
           "state": {
             "met": true,
@@ -9409,16 +10508,14 @@
         "decision": "hold",
         "evidence_level": "abstract",
         "evidence_url": "https://europepmc.org/article/PPR/PPR1369492",
-        "limitations_zh": "证据仅来自摘要：无法核验模型结构、参数来源、代码与完整实验设置；结果为合成输出，作者明确不暗示临床疗效，所提供摘要未报告真实同细胞测量或临床验证，合成先验的替换条件仍待匹配测量。",
+        "limitations_zh": "仅提供摘要：所提供摘要未报告完整建模方程、参数来源、代码或真实数据实验，全部结果为合成输出，作者自述不意味临床疗效，关键先验仍需同一细胞配对测量替换，无法核验。",
         "metadata": {
           "Capability": [
-            "Simulate",
-            "Forecast"
+            "Forecast",
+            "Simulate"
           ],
           "Dynamics": [
-            "Mechanistic",
-            "Event sequence",
-            "Temporal"
+            "Mechanistic"
           ],
           "State": [
             "Cell"
@@ -9426,9 +10523,9 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "摘要显示其具备医学任务、显式细胞级状态、沿治疗链条的机制性传播、虚拟患者队列层面的操作性预测，以及已实施的压力测试与敏感性分析；但纳入需要全文证据，所提供摘要不足以核验方法、实验与评估细节，故暂缓纳入而非排除。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "提出 DUAL-AAV PRIME-DT：一个证据约束的双 AAV prime editing 数字孪生，将同一细胞的 AAV-A/AAV-B 共转导作为显式细胞级状态，并沿共递送、编辑器重建、编辑与救治链条传播。在 10,000 名 LRRK2 相关帕金森病虚拟患者合成队列中评估治疗覆盖率，并以压力测试、敏感性分析和信息价值分析定位关键瓶颈。",
+        "reason_zh": "摘要具备医学任务、细胞级状态、治疗链传播、覆盖率推演与已实施评估等要素，但仅有摘要级证据，无法核验全文方法与实验，按规则不足以建议纳入，故暂置为待定而非排除。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "提出双 AAV 引导编辑数字孪生框架 PRIME-DT，把两种载体的共转导显式建模为细胞级状态，并沿递送、编辑器重建、编辑与挽救的完整治疗链传播，在一万例 LRRK2 相关帕金森虚拟患者中估计治疗覆盖率，并做压力测试与敏感性分析。",
         "text_truncated": false,
         "topics": [
           "Computational Biology and Cellular Dynamics",
@@ -9459,30 +10556,26 @@
             "quote": ""
           },
           "state": {
-            "met": false,
-            "quote": ""
+            "met": true,
+            "quote": "dialect-appropriate communication for Shanghai's 10.48 million residents from other provinces"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://europepmc.org/article/MED/42967410",
-        "limitations_zh": "所提供摘要未报告系统状态定义、可学习或混合转移动态、操作性预测rollout，也未报告已实现的模型评估；数字孪生仅为可测试的概念提议，代码与实验无法核验。",
+        "limitations_zh": "仅提供摘要；所提供摘要未报告数字孪生实现、学习/混合状态转移、操作性预测、代码或模型评估，无法核验其世界模型能力；关联非因果。",
         "metadata": {
-          "Capability": [
-            "Simulate"
-          ],
-          "Dynamics": [
-            "Temporal"
-          ],
+          "Capability": [],
+          "Dynamics": [],
           "State": [
             "Population"
           ]
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "摘要涉及医生健康传播、生成式AI内容生产与数字孪生治理，与生物医学世界模型主题相邻；但仅是比较案例研究加概念模型，缺少可学习状态转移、预测rollout与已实现评估，故不满足suggest_include，按相关文献处理。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该文比较中国、韩国、新加坡、美国与英国医生数字健康素养及生成式AI在公共健康传播中的采用，并据新加坡MedVid项目为上海提出“可信医生数字孪生”传播模型。研究属比较案例与概念性提议，并非生物医学世界模型。",
+        "reason_zh": "摘要显示为跨国比较案例研究并提出数字孪生构想，涉及公共卫生传播与人群，但未报告可学习/混合转移、操作性rollout或已实现的模型评估；按边界归为相关而非纳入。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该文比较五国医生数字健康素养与生成式AI用于公共卫生传播，并以新加坡MedVid为参照提出面向上海的可测试“可信医生数字孪生”模型；属于政策/传播案例研究，未报告世界模型的状态转移或仿真评估。",
         "text_truncated": false,
         "topics": [],
         "warning": ""
@@ -9495,7 +10588,7 @@
         "criteria": {
           "dynamics": {
             "met": true,
-            "quote": "substance exposure, disease stage, environmental cues, stress, and treatment shape model states"
+            "quote": "substance exposure, disease stage, environmental cues, stress, and treatment shape model states, inputs, and updating strategies"
           },
           "evaluation": {
             "met": false,
@@ -9503,7 +10596,7 @@
           },
           "medical": {
             "met": true,
-            "quote": "A conceptual example of longitudinal craving prediction illustrates model interfaces and is accompanied by updating strategies"
+            "quote": "Addiction is a chronic and relapsing psychiatric disorder"
           },
           "rollout": {
             "met": false,
@@ -9517,15 +10610,16 @@
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://europepmc.org/article/MED/43078382",
-        "limitations_zh": "仅提供摘要；该文为叙述性综述与概念框架，所提供摘要未报告已实现模型、操作性预测/rollout、实证评估或代码，无法核验全文方法、实验与临床获益。",
+        "limitations_zh": "仅基于所提供摘要；该文为叙述性综述与概念框架，所提供摘要未报告已实现的预测或干预评估、代码或临床验证；无法核验全文方法学与实验细节。",
         "metadata": {
           "Capability": [
             "Forecast",
-            "Simulate"
+            "Simulate",
+            "Counterfactual"
           ],
           "Dynamics": [
-            "Mechanistic",
-            "Temporal"
+            "Temporal",
+            "Mechanistic"
           ],
           "State": [
             "Patient"
@@ -9533,13 +10627,13 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "摘要显示这是一篇关于成瘾DTB框架的叙述性综述，包含患者状态、混合建模与纵向预测设想；但摘要级综述不能suggest_include，且所提供摘要未报告已实现系统、操作性rollout或实证评估，故列为related。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该文综述成瘾的多尺度数字孪生脑（DTB）概念框架，整合分子、细胞、神经环路、全脑网络与认知行为信息，讨论患者特异性表征、纵向多模态观测、混合机理/数据驱动建模及候选干预的计算机比较，并提出分阶段验证标准。",
+        "reason_zh": "该文属于成瘾数字孪生脑的叙述性综述，提出患者特异状态与纵向多模态更新等概念，与生物医学世界模型相关；但所提供摘要仅为概念框架，未报告已实现的滚动预测或评估，故不建议纳入。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该文提出面向物质使用障碍的多尺度数字孪生脑概念框架，整合分子、细胞、神经环路、全脑网络与认知行为信息，讨论混合机制与数据驱动建模、纵向状态跟踪及候选干预的计算机比较，并提出分阶段验证标准与转化挑战。",
         "text_truncated": false,
         "topics": [
-          "Longitudinal EHR and Clinical Trajectories",
           "Computational Biology and Cellular Dynamics",
+          "Longitudinal EHR and Clinical Trajectories",
           "Treatment Planning and Clinical Decision Support"
         ],
         "warning": ""
@@ -9600,6 +10694,51 @@
       }
     ],
     [
+      "p-bc5a3a005c2755c74250",
+      "d4c9fc5fa1655e27177db7a42bb6c207921a4ed87111692046d99f5531e8d847",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": false,
+            "quote": ""
+          },
+          "evaluation": {
+            "met": false,
+            "quote": ""
+          },
+          "medical": {
+            "met": false,
+            "quote": ""
+          },
+          "rollout": {
+            "met": false,
+            "quote": ""
+          },
+          "state": {
+            "met": false,
+            "quote": ""
+          }
+        },
+        "decision": "exclude",
+        "evidence_level": "abstract",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42772460/",
+        "limitations_zh": "仅提供摘要，未报告具体模型架构、训练数据、代码或定量实验评估；且研究对象为植物-土壤-微生物组，属农业与生态范畴，所提供摘要未报告任何医学任务或临床/生理学结局。",
+        "metadata": {
+          "Capability": [],
+          "Dynamics": [],
+          "State": []
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "主题为气候韧性农业与粮食安全中的根际微生物组预测性设计，属植物与土壤生态工程；所提供摘要未报告医学任务、患者/细胞/分子层面的生理状态建模或面向医疗决策的状态转移学习与评估，超出生物医学世界模型范围。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该文提出“根际工程2.0（RE 2.0）”框架，整合系统生物学、多组学、生态网络分析、合成生物学、人工智能与数字孪生，旨在田间部署前预测并设计根际微生物组的组成与功能，并综述SynComs、根系分泌物工程、CRISPR微生物组编辑等策略及转化挑战。",
+        "text_truncated": false,
+        "topics": [],
+        "warning": ""
+      }
+    ],
+    [
       "p-bebc1cffbe75b672ea0e",
       "19fc981524654114705c6868cc513b1fab21180bdc01fb4c818bb28366e56b0b",
       {
@@ -9614,33 +10753,35 @@
           },
           "medical": {
             "met": true,
-            "quote": "coordinate multimodal single-cell omics resource generation and maintain end-to-end provenance"
+            "quote": "coordinated management of scarce human brain tissue resources"
           },
           "rollout": {
             "met": false,
             "quote": ""
           },
           "state": {
-            "met": false,
-            "quote": ""
+            "met": true,
+            "quote": "donor registration, anatomical annotation, tissue allocation, sequencing workflows"
           }
         },
-        "decision": "hold",
+        "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://europepmc.org/article/MED/43020053",
-        "limitations_zh": "仅有摘要；所提供摘要未报告可学习的状态转移、操作式预测/推演或模型评估，无法核验预测性数字孪生；不能据此断言全文无相关方法或代码。",
+        "limitations_zh": "仅有摘要；未提供模型架构、学习或混合状态转移、前瞻预测/rollout或预测性能评估的细节，也无法核验代码与完整实验。所提供摘要未报告这些内容。",
         "metadata": {
           "Capability": [],
-          "Dynamics": [],
+          "Dynamics": [
+            "Event sequence"
+          ],
           "State": [
-            "Cell"
+            "Clinical workflow"
           ]
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "摘要所述为样本与元数据管理/溯源平台，核心是登记、分配、质控和归档；未见世界模型所需的转移建模、预测性推演或候选动作改变状态的证据，仅凭摘要暂缓。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "NIMP是BICAN联盟级网页平台，统一管理人脑组织登记、解剖注释、组织分配、测序流程、质控与归档，维护组织到字节的全链路溯源，并报告3年运行规模。",
+        "reason_zh": "摘要显示NIMP是面向BICAN的组织与数据溯源管理平台，已实际部署并管理大规模供体、脑组织块和测序文库；但所提供摘要未报告可学习的或混合的状态转移、前瞻性rollout/预测，也未报告模型性能评估，因此不满足suggest_include。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "提出NIMP，一个面向BRAIN Initiative细胞图谱联盟的网页平台，整合供体登记、解剖标注、组织分配、测序与质控流程，维护组织到字节的全流程溯源，并报告3年运行中管理762名供体、8449个脑组织块和21781个测序文库。",
         "text_truncated": false,
         "topics": [
           "Computational Biology and Cellular Dynamics"
@@ -9769,7 +10910,7 @@
           },
           "medical": {
             "met": true,
-            "quote": "the control arm of a placebo-controlled trial, the MOBYDICK trial"
+            "quote": "assessed maternal docosahexaenoic acid supplementation for bronchopulmonary dysplasia-free survival in breastfed infants"
           },
           "rollout": {
             "met": false,
@@ -9777,27 +10918,29 @@
           },
           "state": {
             "met": true,
-            "quote": "The baseline characteristics between 2 groups were similar except for a higher outborn rate"
+            "quote": "We identified 1 and 2 DTC matches for each control arm patient"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42988320/",
-        "limitations_zh": "仅有摘要：所提供摘要未报告学习型或混合型状态转移、候选干预对状态的传播影响，也未见轨迹预测式评估；所报告评估限于静态匹配可比性，代码与完整实验细节无法核验（并非断言全文缺失）。",
+        "limitations_zh": "仅摘要可用；所提供摘要仅报告匹配结果与组间可比性指标，未报告状态转移、动作条件推演、滚动预测或代码信息，无法核验全文的方法与实现细节。",
         "metadata": {
           "Capability": [
             "Simulate"
           ],
-          "Dynamics": [],
+          "Dynamics": [
+            "Temporal"
+          ],
           "State": [
             "Patient"
           ]
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "摘要显示其为基于数据库横断匹配的数字孪生对照构建，具备明确的医学任务、患者/人群状态表示与已实施的相似性评估，但缺少学习或混合转移模型以及随时间推演的操作性评估，静态匹配按标准不足以suggest_include；因其与生物医学数字孪生建模范式相邻，故列为相关。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该研究利用加拿大新生儿网络数据库，为一项已完成安慰剂对照试验的255名对照婴儿各匹配1至2名数字孪生对照，并用标准化差、逐元素平均绝对差和Gower距离评估可行性与可比性。其工作属于在人群层面做横断面匹配与结局相似性比较，未涉及状态转移建模或时间推演。",
+        "reason_zh": "摘要显示该方法通过数据库匹配为已完成试验的对照患者构建数字孪生并比较基线与结局，属于静态匹配和外部对照仿真，缺少学习或混合的状态转移与滚动预测证据，故列为相关而非纳入。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该研究利用加拿大新生儿网络数据库，为一项新生儿随机对照试验的对照臂患者匹配一至两个数字孪生对照，并用标准化差、逐项平均绝对差和高尔距离评估其可行性与可比性，属于静态数据库匹配的外部对照构建。",
         "text_truncated": false,
         "topics": [
           "Longitudinal EHR and Clinical Trajectories"
@@ -9868,36 +11011,38 @@
         "criteria": {
           "dynamics": {
             "met": true,
-            "quote": "predict V1 spiking in freely moving mice from retinocentric video together with locomotion, pupil, and eye and head movements"
+            "quote": "jointly predicts V1 spike counts from the visual stimulus and concurrent behavioral state"
           },
           "evaluation": {
             "met": true,
-            "quote": "it matched the representational geometry of an independent head-fixed dataset of natural movies"
+            "quote": "the model predicted single-neuron responses at a mean cross-correlation (cc) of 0.31 between predicted and recorded spike counts"
           },
           "medical": {
             "met": true,
-            "quote": "predict V1 spiking in freely moving mice from retinocentric video"
+            "quote": "predicting V1 spiking from retinocentric video together with the animal’s eye and head movements, locomotion, and pupil diameter"
           },
           "rollout": {
             "met": true,
-            "quote": "we trained a multimodal digital twin to predict V1 spiking in freely moving mice"
+            "quote": "the full trial video (75 frames) was processed using a sliding window of T = 5 frames"
           },
           "state": {
             "met": true,
-            "quote": "the response properties of mouse primary visual cortex (V1)"
+            "quote": "predict the spiking of each V1 neuron from a freely moving mouse’s own world-view video"
           }
         },
-        "decision": "hold",
-        "evidence_level": "abstract",
-        "evidence_url": "https://europepmc.org/article/PPR/PPR1368645",
-        "limitations_zh": "仅提供摘要，无法核验代码、数据规模、多步预测或闭环rollout误差；“钳制各变量”属输入扰动探查，非候选干预动作。摘要未报告人类或临床数据，属临床前视觉生理学。",
+        "decision": "suggest_include",
+        "evidence_level": "full_text",
+        "evidence_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13802665/fullTextXML",
+        "limitations_zh": "行为变量均为体外钳制预测，尚未在活体闭环实验验证；仅3只小鼠单一数据集；属临床前神经生理建模，无临床或转化验证。",
         "metadata": {
           "Capability": [
+            "Simulate",
             "Forecast",
-            "Simulate"
+            "Counterfactual"
           ],
           "Dynamics": [
-            "Temporal"
+            "Temporal",
+            "Action-conditioned"
           ],
           "State": [
             "Physiology"
@@ -9905,14 +11050,14 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "摘要显示存在学习型多模态模型：以视频加行为变量为输入、V1放电为状态目标，并有独立数据集的表征几何匹配评估，属临床前生理学动态建模。但仅有摘要级证据，缺少全文的方法、代码与多步预测或闭环评估细节，按规则暂缓而非纳入，需全文核实后再定。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该工作训练自由活动小鼠V1的多模态数字孪生，用视网膜中心视频及运动、瞳孔、眼动、头动信号预测神经元放电；冻结模型后在硅内受控探查，跨刺激类别与新个体泛化，并复现方位、空间频率、对比度调谐及行为相关的增益与敏感性差异。",
+        "reason_zh": "该工作构建以视觉与行为为输入的V1神经群体预测模型，具备明确生理状态、学习式时序转移、多步滑窗推理与定量对照真实记录的评估；冻结后钳制行为变量并传播预测，属反事实/仿真能力，符合临床前生理学范围的生物医学世界模型。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "在自由活动小鼠V1上训练多模态数字孪生，以视网膜中心视频和眼动、头动、运动速度、瞳孔为输入预测神经元尖峰；冻结模型后用参数化光栅在体外探测，复现经典调谐与行为增益，并泛化至Allen头固定自然电影数据。",
         "text_truncated": false,
         "topics": [
           "Computational Biology and Cellular Dynamics"
         ],
-        "warning": "Full-text access failed (ValueError); abstract retained."
+        "warning": ""
       }
     ],
     [
@@ -10046,24 +11191,26 @@
             "quote": ""
           },
           "state": {
-            "met": false,
-            "quote": ""
+            "met": true,
+            "quote": "workflow integration challenges, and distrust in algorithmic reasoning"
           }
         },
-        "decision": "exclude",
+        "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://arxiv.org/abs/2611.02554",
-        "limitations_zh": "仅提供摘要，无法核验全文方法、代码或实验。所提供摘要未报告世界模型、系统状态转移、运行动态预测或候选动作传播评估。",
+        "limitations_zh": "仅摘要；无法核验全文方法、代码或实验；所提供摘要未报告学习/混合动力学、操作级预测或滚动评估。",
         "metadata": {
           "Capability": [],
           "Dynamics": [],
-          "State": []
+          "State": [
+            "Clinical workflow"
+          ]
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "研究主题是AI诊断决策支持的实施障碍与利益相关者概念映射，而非可学习或混合动力学的世界模型；摘要中的数字孪生只是未来背景，未展示系统状态、转移、rollout或实现评估。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该摘要报告一项实施科学概念映射研究，汇集利益相关者关于AI诊断决策支持落地障碍的96条陈述并归纳为11类；数字孪生仅作为未来应用背景提及，未提出或评估世界模型。",
+        "reason_zh": "摘要为AI诊断决策支持实施障碍的概念映射研究，未报告系统状态转移、操作级预测或滚动评估；数字孪生仅作未来背景讨论，故列为相关文献而非可纳入的世界模型研究。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该研究采用结构化概念映射与知识转化框架，汇总96条利益相关者陈述并归纳11类AI诊断决策支持实施障碍，涉及基础设施、伦理法律、工作流整合与算法信任，并将数字孪生列为未来相关背景。",
         "text_truncated": false,
         "topics": [
           "Treatment Planning and Clinical Decision Support"
@@ -10129,15 +11276,15 @@
         "criteria": {
           "dynamics": {
             "met": true,
-            "quote": "AI, and mechanistic modeling to enable digital twins"
+            "quote": "mechanistic modeling to enable digital twins for predictive and sustainable microbial biotechnologies"
           },
           "evaluation": {
             "met": false,
             "quote": ""
           },
           "medical": {
-            "met": true,
-            "quote": "applications for growth and toxicity screening are compared"
+            "met": false,
+            "quote": ""
           },
           "rollout": {
             "met": false,
@@ -10145,17 +11292,16 @@
           },
           "state": {
             "met": true,
-            "quote": "microcolonies-based, droplet-based, biofilm-oriented, and single-cell systems, together with flow control"
+            "quote": "phenotypic measurements of growth, inhibition, and stress responses"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://europepmc.org/article/MED/43034037",
-        "limitations_zh": "仅提供摘要；所提供摘要未报告具体世界模型、学习或混合转移动力学及操作级预测rollout；虽报告平台性能指标，但未报告模型实现评估；数字孪生属展望。",
+        "limitations_zh": "仅提供摘要；未报告具体模型、代码、实验实现或临床验证，数字孪生属展望，不能据摘要断言全文无方法或代码。",
         "metadata": {
           "Capability": [
-            "Simulate",
-            "Forecast"
+            "Simulate"
           ],
           "Dynamics": [
             "Mechanistic",
@@ -10167,9 +11313,9 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "该文为微流控表型分析与数字孪生建模综述，涉及细胞状态、机制建模和毒性筛选，但缺少可操作预测/rollout与模型实现评估，且摘要级综述不能suggest_include，故列为相关。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "综述微流控平台用于微生物生长、抑制和应激等表型测量，比较芯片架构、检测方法与三项性能指标，并展望与集成传感、AI和机制建模耦合的数字孪生，以支持预测性微生物生物技术。",
+        "reason_zh": "属微生物表型分析与数字孪生展望的综述，涉及机制建模但非已实现的医学世界模型；摘要无操作级预测/rollout或模型评估，按综述归为related。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "综述微流控平台用于微生物表型分析，比较芯片架构、检测方法及性能指标，并讨论与传感、AI和机制建模结合以构建数字孪生的前景。",
         "text_truncated": false,
         "topics": [
           "Computational Biology and Cellular Dynamics"
@@ -10184,11 +11330,11 @@
         "criteria": {
           "dynamics": {
             "met": true,
-            "quote": "a dynamic representation framework that we also applied to real patients"
+            "quote": "Continuing real patient trajectories, an LLM predicted 89.9% 12-month survival"
           },
           "evaluation": {
             "met": true,
-            "quote": "and 79.2% with similar patients as examples, against 72.2% observed"
+            "quote": "follow biomarker and treatment logic in 29 of 36 model-scenario assessments"
           },
           "medical": {
             "met": true,
@@ -10200,16 +11346,17 @@
           },
           "state": {
             "met": true,
-            "quote": "Continuing real patient trajectories, an LLM predicted 89.9% 12-month survival"
+            "quote": "we developed the Clinical State Space, a dynamic representation framework"
           }
         },
         "decision": "hold",
         "evidence_level": "abstract",
         "evidence_url": "https://arxiv.org/abs/2611.18994",
-        "limitations_zh": "仅提供摘要，无法核验全文方法、代码与实验细节；生存预测仅为单一场景对比，数字孪生与临床效用未经验证，所提供摘要未报告外部验证。",
+        "limitations_zh": "所提供摘要未报告完整方法、代码与外部验证；模型在既往治疗或虚弱相关场景表现有限，生存预测高于观察值，数字孪生仅属展望，无法核验全文实验。",
         "metadata": {
           "Capability": [
-            "Forecast"
+            "Forecast",
+            "Simulate"
           ],
           "Dynamics": [
             "Temporal"
@@ -10220,9 +11367,9 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "摘要显示患者状态、时序延续与生存预测评估，具备医学任务与推演要素；但纳入需全文证据，当前仅有摘要，无法核验完整方法与实现，故暂缓而非排除。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该文把大语言模型当作肿瘤学世界模型来考察：仅给定肿瘤类型时生成的患者高度同质，系统改变特征后部分遵循生物标志物与治疗逻辑，并在延续真实患者轨迹时预测12个月生存，提出临床状态空间表示框架。",
+        "reason_zh": "摘要支持肿瘤患者状态表征、LLM延续真实轨迹的时序推演及已实施的场景与生存评估，但仅有摘要级证据，缺少全文方法与代码核验，故暂缓而非纳入。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该研究将大语言模型作为肿瘤学世界模型，提出Clinical State Space动态表征框架，系统改变临床特征检验生物标志物与治疗逻辑，并延续真实患者轨迹预测12个月生存。",
         "text_truncated": false,
         "topics": [
           "Longitudinal EHR and Clinical Trajectories"
@@ -10245,7 +11392,7 @@
           },
           "medical": {
             "met": true,
-            "quote": "cytokine release syndrome predictors provide deployable risk stratification today"
+            "quote": "has transformed outcomes in selected hematologic malignancies, yet its delivery remains constrained"
           },
           "rollout": {
             "met": false,
@@ -10253,17 +11400,16 @@
           },
           "state": {
             "met": true,
-            "quote": "models built on routine clinical and laboratory data including CAR-HEMATOTOX, endothelial activation and stress index"
+            "quote": "models built on routine clinical and laboratory data"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42904142/",
-        "limitations_zh": "仅有摘要，缺少方法、实验与代码细节；所提供摘要未报告作者自行实现的动力学模型或前瞻性验证，所述工具均为对已发表工作的归纳；数字孪生与闭环治疗被明确描述为原型阶段、尚未在CAR-T中验证。",
+        "limitations_zh": "仅有摘要，无法核验全文方法、代码或实验细节；所述数字孪生与闭环治疗仍为原型，未提供可操作的动力学或评估证据。",
         "metadata": {
           "Capability": [
-            "Forecast",
-            "Simulate"
+            "Forecast"
           ],
           "Dynamics": [
             "Temporal"
@@ -10274,13 +11420,68 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "该文属血液肿瘤临床决策支持方向的AI综述，与医学世界模型主题相关；但摘要显示其为文献归纳性综述，未提出可学习或混合的转移模型，也无法核验自主实现的操作性预测与滚动推演评估，按规则仅摘要证据的综述不可suggest_include。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该综述梳理人工智能在CAR-T细胞治疗全流程中的应用，按证据成熟度分为三层：基于常规临床与实验室数据的可部署风险分层模型、深度学习PET分割与数字病理等尚缺多中心外部验证的技术，以及数字孪生、大语言模型与闭环自适应治疗等原型框架，并横向比较不同血液肿瘤的数据特征与建模范式。",
+        "reason_zh": "摘要为综述，讨论CAR-T相关AI工具与数字孪生原型，但未报告本文实现的系统状态转移、操作式预测或评估，故列为相关而非纳入。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该综述按证据成熟度梳理CAR-T治疗中的人工智能应用，涵盖风险分层、影像与病理模型及数字孪生等原型，并比较18种工具；结论认为当前AI主要校准已知风险因素，尚缺乏临床级验证。",
         "text_truncated": false,
         "topics": [
           "Treatment Planning and Clinical Decision Support",
           "Longitudinal EHR and Clinical Trajectories"
+        ],
+        "warning": ""
+      }
+    ],
+    [
+      "p-d5e07ceb9ba4d8961e47",
+      "d49540ca8cd5fd811baa34a201045671bef767ec2a22b4954e5dc04a895af866",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": true,
+            "quote": "neuroengineering-driven methodologies that combine data-driven and mechanistic perspectives"
+          },
+          "evaluation": {
+            "met": false,
+            "quote": ""
+          },
+          "medical": {
+            "met": true,
+            "quote": "EEG and MEG processing for dementia diagnosis and prognosis"
+          },
+          "rollout": {
+            "met": true,
+            "quote": "use of M/EEG recordings for precision diagnostics and personalized prediction of dementia evolution"
+          },
+          "state": {
+            "met": true,
+            "quote": "Digital twin frameworks are emerging as powerful tools to simulate patient-specific brain dynamics"
+          }
+        },
+        "decision": "related",
+        "evidence_level": "abstract",
+        "evidence_url": "https://europepmc.org/article/MED/43125719",
+        "limitations_zh": "仅提供摘要，且为综述；未报告具体实现、代码或实验评估，无法核验数字孪生与预后预测性能。",
+        "metadata": {
+          "Capability": [
+            "Simulate",
+            "Forecast"
+          ],
+          "Dynamics": [
+            "Mechanistic",
+            "Temporal"
+          ],
+          "State": [
+            "Patient"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "所提供文本为综述摘要，讨论M/EEG痴呆诊断与数字孪生模拟，但未报告实现系统或评估；按综述归为related。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "综述梳理EEG/MEG痴呆生物标志物的神经工程方法，涵盖有效连接、非线性分析、深度学习与数字孪生建模，强调数据驱动与机制结合，用于诊断、预后及个体化预测。",
+        "text_truncated": false,
+        "topics": [
+          "Medical Imaging and Radiology"
         ],
         "warning": ""
       }
@@ -10304,17 +11505,17 @@
           },
           "rollout": {
             "met": true,
-            "quote": "Technical/computational feasibility was assessed using one deterministic 42-day reference simulation"
+            "quote": "one deterministic 42-day reference simulation and six additional prespecified 42-day phenotype/failure stress scenarios"
           },
           "state": {
             "met": true,
-            "quote": "integrates continuous glucose monitoring (CGM), heart-rate variability (HRV), activity, sleep, and dietary data within an individualized state-space model"
+            "quote": "continuous glucose monitoring (CGM), heart-rate variability (HRV), activity, sleep, and dietary data"
           }
         },
         "decision": "hold",
         "evidence_level": "abstract",
         "evidence_url": "https://europepmc.org/article/MED/43064522",
-        "limitations_zh": "仅摘要；技术可行性基于合成场景，未报告学习/混合状态转移的明确证据，也未验证生理有效性、临床效果或安全性。",
+        "limitations_zh": "仅提供摘要：未报告状态转移的具体形式（学习或混合）、候选动作是否改变传播状态，也未提供生理有效性、临床效果或安全性证据；仿真基于合成条件，无参与者入组，试验尚未启动。",
         "metadata": {
           "Capability": [
             "Simulate"
@@ -10323,14 +11524,14 @@
             "Temporal"
           ],
           "State": [
-            "Physiology"
+            "Patient"
           ]
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "摘要显示医学任务、个体状态空间与42天仿真评估，但未提供学习/混合状态转移或候选动作改变传播状态的明确证据；仅摘要且为合成技术可行性，故建议hold。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "提出面向糖尿病前期的临床医生监管数字孪生营养决策支持框架，整合CGM、HRV、活动、睡眠和饮食数据，以42天合成场景评估软件集成与约束合规性，并给出未来随机试验方案。",
+        "reason_zh": "摘要可核验医学任务（糖尿病前期营养管理）、个体状态、42天时序仿真与已实现的场景评估，但缺乏学习或混合状态转移以及动作改变传播状态的证据；证据仅为摘要，按规则暂缓而非排除。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "提出由临床医生监管的数字孪生框架，整合CGM、HRV、活动、睡眠与饮食数据，构建个体化状态空间模型，用于糖尿病前期患者的自适应营养决策支持；以42天合成场景评估软件集成可行性，并给出未来随机试验方案。",
         "text_truncated": false,
         "topics": [
           "Treatment Planning and Clinical Decision Support"
@@ -10394,6 +11595,61 @@
       }
     ],
     [
+      "p-dcf402c3dbac2661ad71",
+      "4d9f0541e62e0e7ea52d019f20b44d81989ea3527cafbb3fbb532f5daf115e77",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": false,
+            "quote": ""
+          },
+          "evaluation": {
+            "met": false,
+            "quote": ""
+          },
+          "medical": {
+            "met": true,
+            "quote": "cardiovascular disease (CVD) remains a leading cause of mortality in kidney transplant recipients"
+          },
+          "rollout": {
+            "met": false,
+            "quote": ""
+          },
+          "state": {
+            "met": true,
+            "quote": "left ventricular structure and function"
+          }
+        },
+        "decision": "related",
+        "evidence_level": "abstract",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/41772838/",
+        "limitations_zh": "仅提供摘要，属叙述性综述；未报告具体模型、代码或实现评估，数字孪生与预测分析仅为未来设想，无法核验。",
+        "metadata": {
+          "Capability": [
+            "Forecast"
+          ],
+          "Dynamics": [
+            "Temporal"
+          ],
+          "State": [
+            "Physiology"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "该文为肾移植后心血管结构与功能康复的综述，涉及生理状态与纵向康复轨迹，但未提出或评估可学习的状态转移动态模型；数字孪生预测仅为未来方向，故列为相关而非纳入。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "综述肾移植受者心肺适能与左室结构/功能恢复的证据，提出\"移植心脏康复差距\"，并讨论CMR、CPET及AI数字孪生预测个体化康复轨迹的未来方向。",
+        "text_truncated": false,
+        "topics": [
+          "Medical Imaging and Radiology",
+          "Longitudinal EHR and Clinical Trajectories",
+          "Treatment Planning and Clinical Decision Support"
+        ],
+        "warning": ""
+      }
+    ],
+    [
       "p-dd3a9770c2f07399eebb",
       "495594989aed7533291552882d76a749288c7191368b2f45baff2634bb4cd143",
       {
@@ -10446,6 +11702,60 @@
       }
     ],
     [
+      "p-e265e3ab33ab14640228",
+      "1581577cb7c8a1a40e37bbf19990f164692fddf659dd0bdb2bab1e870cffcb2d",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": false,
+            "quote": ""
+          },
+          "evaluation": {
+            "met": true,
+            "quote": "A sensitivity analysis assessed the effects of active contraction, passive stiffness, boundary conditions"
+          },
+          "medical": {
+            "met": true,
+            "quote": "simulate physiological atrial function and a simplified pathological scenario"
+          },
+          "rollout": {
+            "met": false,
+            "quote": ""
+          },
+          "state": {
+            "met": true,
+            "quote": "Three-dimensional atrial electrophysiology and mechanics were coupled to a closed-loop zero-dimensional circulatory model"
+          }
+        },
+        "decision": "related",
+        "evidence_level": "abstract",
+        "evidence_url": "https://europepmc.org/article/MED/43131639",
+        "limitations_zh": "仅基于所提供摘要；所提供摘要未报告学习或混合状态转移、操作式预测或代码链接，无法核验全文实现与外部验证。",
+        "metadata": {
+          "Capability": [
+            "Simulate"
+          ],
+          "Dynamics": [
+            "Mechanistic",
+            "Temporal"
+          ],
+          "State": [
+            "Physiology"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "摘要显示其为机制性多尺度数字孪生，可模拟生理与房颤情景并进行校准和敏感性分析；但未见学习或混合转移及操作式预测，故按机制仿真器归为相关。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "构建双心房多尺度数字孪生，耦合三维电生理、力学与闭环零维循环，按人群生理范围校准，并模拟房颤病理情景，复现心房储器、管道和助推功能及压力-容积环。",
+        "text_truncated": false,
+        "topics": [
+          "Computational Biology and Cellular Dynamics"
+        ],
+        "warning": ""
+      }
+    ],
+    [
       "p-e56347e184441220e684",
       "dae003ab8ef8800928d4de9451f80f4859205d0edeb49b686f70869e67085db7",
       {
@@ -10456,11 +11766,11 @@
           },
           "evaluation": {
             "met": true,
-            "quote": "Perturbation analysis showed low phenotype transition rates (<10%)"
+            "quote": "Perturbation analysis showed low phenotype transition rates (<10%) and smooth centroid shifts"
           },
           "medical": {
             "met": true,
-            "quote": "A retrospective multicenter dataset comprising 50 patients and 499 lesion-level records"
+            "quote": "499 lesion-level records from ¹⁷⁷Lu-DOTATATE SPECT/CT imaging at three institutions"
           },
           "rollout": {
             "met": false,
@@ -10474,7 +11784,7 @@
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://europepmc.org/article/MED/43085076",
-        "limitations_zh": "仅摘要证据；摘要未报告学习到的状态转移、动作条件或时序预测与推演，扰动模拟仅评估潜空间稳定性，数字孪生属展望，无法核验。",
+        "limitations_zh": "仅提供摘要，无法核验完整方法、代码与实验；所提供摘要未报告学习到的时序转移或操作级预测与推演，扰动模拟不等同临床轨迹预测。",
         "metadata": {
           "Capability": [
             "Simulate"
@@ -10486,9 +11796,9 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "该文提出多中心SPECT/CT放射组学潜表征与病灶聚合，属医学影像表征研究；摘要仅展示聚类和扰动稳定性，未报告学习或混合转移与操作化预测推演，故不满足世界模型纳入标准。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "提出基于ComBat与PCA的¹⁷⁷Lu-DOTATATE SPECT/CT多病灶放射组学潜表征框架，聚合病灶嵌入形成患者级异质性指标，并用扰动模拟评估潜空间稳定性，提出面向数字孪生的探索。",
+        "reason_zh": "属医学影像潜在表征与病灶异质性建模，具备患者状态表征和扰动评估，但未见学习或混合状态转移及操作性预测，故为相关工作而非世界模型。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该研究基于多中心¹⁷⁷Lu-DOTATATE SPECT/CT影像构建协调化潜在表征，聚合病灶嵌入并聚类表型，用扰动模拟评估稳定性，面向数字孪生探索。",
         "text_truncated": false,
         "topics": [
           "Medical Imaging and Radiology"
@@ -10610,6 +11920,60 @@
       }
     ],
     [
+      "p-e72d7fdf7255aa14c4db",
+      "70051d3131242fad0eebd0a77dbcf15a01ed8d9123d7314daac805bc2ba97b33",
+      {
+        "criteria": {
+          "dynamics": {
+            "met": true,
+            "quote": "All variants are trained end-to-end through differentiable wave-optics simulation."
+          },
+          "evaluation": {
+            "met": true,
+            "quote": "We evaluate on three skin lesion segmentation datasets"
+          },
+          "medical": {
+            "met": true,
+            "quote": "particularly focused on medical image segmentation through diffractive optical computing"
+          },
+          "rollout": {
+            "met": false,
+            "quote": ""
+          },
+          "state": {
+            "met": true,
+            "quote": "project it to a single-channel amplitude map, which defines the input complex field"
+          }
+        },
+        "decision": "related",
+        "evidence_level": "full_text",
+        "evidence_url": "https://arxiv.org/html/2612.01070v1",
+        "limitations_zh": "全文为仿真数字孪生，未制造硬件；任务是静态图像分割，没有时间演化、动作条件或滚动预测，因此不满足世界模型的运行式预测/rollout要求。",
+        "metadata": {
+          "Capability": [
+            "Simulate"
+          ],
+          "Dynamics": [
+            "Mechanistic",
+            "Spatial/view"
+          ],
+          "State": [
+            "Medical image"
+          ]
+        },
+        "model": "qoder-cn/dfmodel",
+        "provider": "qoder-cn",
+        "reason_zh": "具备医学图像任务、医学图像状态、端到端可微波光学传播及分割评估，但输出为单帧像素掩码，未展示候选动作改变传播状态或运行式滚动预测，故仅列为相关。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "提出DRONE混合光电神经网络，将皮肤病变图像分割的特征提取下放到衍射光学前端，并由轻量数字解码器输出分割；通过波光学仿真比较DSN、光学注意力与衍射U-Net等变体，并在三个皮肤病变数据集上评估。",
+        "text_truncated": false,
+        "topics": [
+          "Medical Imaging and Radiology"
+        ],
+        "warning": ""
+      }
+    ],
+    [
       "p-e790c8b1f468bd8d42b8",
       "318056177f64f2e1b36092916f261ad88f465b1bf4fde4b494b0bd5983094cf7",
       {
@@ -10672,36 +12036,37 @@
         "criteria": {
           "dynamics": {
             "met": true,
-            "quote": "internally simulated experiences, which are repeatedly used to update the beliefs themselves"
+            "quote": "rumination emerges from recursive learning within a world model"
           },
           "evaluation": {
             "met": true,
             "quote": "Through numerical simulations and mathematical analysis, we found that positive gains"
           },
           "medical": {
-            "met": false,
-            "quote": ""
+            "met": true,
+            "quote": "Although excessive rumination is associated with stress-related mental disorders"
           },
           "rollout": {
             "met": true,
-            "quote": "These beliefs subsequently generate internally simulated experiences, which are repeatedly used"
+            "quote": "These beliefs subsequently generate internally simulated experiences, which are repeatedly used to update the beliefs themselves."
           },
           "state": {
             "met": true,
-            "quote": "establish beliefs about the threat posed by an aggressor"
+            "quote": "beliefs about the threat posed by an aggressor"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://europepmc.org/article/PPR/PPR1375425",
-        "limitations_zh": "仅有摘要；未报告代码、完整实验细节或临床验证，模型实现与外部效度无法核验，且未提供患者数据或临床任务。",
+        "limitations_zh": "仅摘要；模型受小鼠社会挫败范式启发，评估为数值模拟与数学分析；所提供摘要未报告临床验证、代码或真实数据，无法核验全文方法细节。",
         "metadata": {
           "Capability": [
+            "Forecast",
             "Simulate"
           ],
           "Dynamics": [
-            "Mechanistic",
-            "Temporal"
+            "Temporal",
+            "Mechanistic"
           ],
           "State": [
             "Patient"
@@ -10709,9 +12074,9 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "摘要提出机制性世界模型并用数值模拟研究反刍，涉及应激相关精神障碍，但任务是认知机制建模，未见临床预测、干预或患者数据评估，故不作纳入建议。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该文将反刍建模为世界模型中的递归自监督学习：社会挫败先形成威胁信念，内部模拟经验反复更新信念；数值模拟显示正负学习率均可产生易感与韧性等分歧性威胁感知。",
+        "reason_zh": "该文将反刍建模为世界模型中的递归学习并做数值模拟，具有精神应激相关医学背景与状态更新/rollout；但属机制性计算精神病学模拟，摘要未展示明确临床任务或实证验证，故列为相关而非纳入。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "提出反刍源于世界模型内递归自监督学习的计算框架：社会挫败先建立威胁信念，内部模拟经验反复更新信念，学习率正负均可导致威胁感知分化，模拟应激易感与韧性。",
         "text_truncated": false,
         "topics": [],
         "warning": ""
@@ -10769,7 +12134,7 @@
         "criteria": {
           "dynamics": {
             "met": true,
-            "quote": "tissue optics, heat transport, and treatment response would be updated"
+            "quote": "models of tissue optics, heat transport, and treatment response would be updated"
           },
           "evaluation": {
             "met": false,
@@ -10777,7 +12142,7 @@
           },
           "medical": {
             "met": true,
-            "quote": "precise removal of malignant tissue while limiting collateral injury"
+            "quote": "precise removal of malignant tissue while limiting collateral injury to adjacent healthy tissue"
           },
           "rollout": {
             "met": false,
@@ -10785,34 +12150,37 @@
           },
           "state": {
             "met": true,
-            "quote": "models of tissue optics, heat transport, and treatment response would be updated"
+            "quote": "heterogeneity in tissue optical properties, unknown tumor margins, variable vascular perfusion"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://europepmc.org/article/MED/43103188",
-        "limitations_zh": "仅为摘要级综述与概念路线图；所提供摘要未报告已实现的动力学模型、运行式滚动预测、代码或临床验证，闭环自适应控制仍属设想，无法核验。",
+        "limitations_zh": "仅提供摘要，属概念性综述/路线图；未报告已实现的数字孪生系统、前瞻性操作化预测、代码或临床实验评估，临床获益无法核验。",
         "metadata": {
           "Capability": [
-            "Simulate",
-            "Plan"
+            "Forecast",
+            "Plan",
+            "Simulate"
           ],
           "Dynamics": [
+            "Action-conditioned",
             "Mechanistic",
             "Temporal"
           ],
           "State": [
-            "Physiology"
+            "Patient"
           ]
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "该文为摘要级综述，提出皮肤癌消融的数字孪生与自适应能量递送框架，含患者特异组织状态与机制建模设想，但未报告已实现的学习/混合转移动力学、运行式预测评估或临床验证；按综述规则归为相关。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该综述提出数字孪生引导的纳米光子消融概念框架，整合组织光学、热传输与治疗反应模型，并用光学、热和光声数据更新，以支持医生监督下的闭环剂量、边缘评估与决策辅助。",
+        "reason_zh": "摘要提出皮肤癌消融的医学任务及患者特异性组织模型，但仅为综述性概念框架，未提供已实现rollout或实验评估，故不宜suggest_include；作为数字孪生治疗规划相关综述归为related。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "提出数字孪生引导纳米光子消融框架，用于浅表非黑色素瘤皮肤癌：融合组织光学、热传输与治疗反应模型，并以光学、热和光声数据更新，支持自适应能量递送与闭环剂量学；目前为概念路线图，尚未临床验证。",
         "text_truncated": false,
         "topics": [
-          "Treatment Planning and Clinical Decision Support"
+          "Treatment Planning and Clinical Decision Support",
+          "Medical Imaging and Radiology"
         ],
         "warning": ""
       }
@@ -10823,36 +12191,37 @@
       {
         "criteria": {
           "dynamics": {
-            "met": true,
-            "quote": "The autonomous control combines AI-driven ultrasound target segmentation with geometric motion algorithms designed to focus the probe"
+            "met": false,
+            "quote": ""
           },
           "evaluation": {
             "met": true,
-            "quote": "We tested the platform in hepatic tumor localization in a synthetic phantom."
+            "quote": "success rate of 84% with an average execution time of 5.75 s"
           },
           "medical": {
             "met": true,
-            "quote": "We present an integral robotic platform for autonomous ultrasound scanning."
+            "quote": "tested the platform in hepatic tumor localization in a synthetic phantom"
           },
           "rollout": {
             "met": true,
-            "quote": "Autonomous tumor localization showed a success rate of 84% with an average execution time of 5.75 s"
+            "quote": "Autonomous tumor localization showed a success rate of 84% with an average execution time"
           },
           "state": {
             "met": true,
-            "quote": "visualize the procedure through a synchronized 3D Digital Twin and an augmented reality (AR) environment"
+            "quote": "synchronized 3D Digital Twin and an augmented reality (AR) environment"
           }
         },
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/42533186/",
-        "limitations_zh": "所提供摘要未报告学习式或混合式状态转移动力学与显式预测/推演评估；无代码或数据链接；仅在合成体模验证，无法核验临床有效性；状态推进主要依赖几何控制算法。",
+        "limitations_zh": "仅摘要级证据；所提供摘要未报告学习或混合转移动力学、预测性rollout、代码链接及临床验证，评估仅在合成体模完成，无法核验全文方法与实现细节。",
         "metadata": {
           "Capability": [
             "Control"
           ],
           "Dynamics": [
             "Action-conditioned",
+            "Mechanistic",
             "Spatial/view"
           ],
           "State": [
@@ -10861,9 +12230,9 @@
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "具备医学任务（超声扫描与肝肿瘤定位）、机器人/影像状态与真实执行评测，但摘要显示状态推进由几何运动算法驱动而非学习或混合转移，且缺少前瞻预测式 rollout 的世界模型证据，故不满足 suggest_include，按具身医疗/术中导航相关工作处理。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "提出用于自主超声扫描的机器人平台：AI 分割超声目标，结合几何运动算法使探头对准目标，支持手动与自主模式、LLM 语音指令、3D 数字孪生与 AR 界面，并在合成体模上完成肝肿瘤定位，成功率 84%，平均耗时 5.75 秒。",
+        "reason_zh": "该文属于具身机器人超声自主扫描与实时影像分析平台，具医学任务与系统状态，但控制依赖AI分割加几何运动算法，未体现学习或混合世界模型的转移与预测性rollout，故判为相关而非纳入。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "提出集成式机器人超声扫描平台，支持手动与自主模式，结合AI肿瘤分割与几何运动算法引导探头，并通过大语言模型语音、3D数字孪生和增强现实实现交互；在肝肿瘤合成体模中自主定位成功率84%，平均耗时5.75秒。",
         "text_truncated": false,
         "topics": [
           "Medical Imaging and Radiology",
@@ -10901,24 +12270,19 @@
         "decision": "related",
         "evidence_level": "abstract",
         "evidence_url": "https://europepmc.org/article/MED/42951803",
-        "limitations_zh": "仅提供摘要，未报告具体模型、代码或定量实验；所提供摘要未报告学习式状态转移、操作式预测与已实现评估，数字孪生仅为概念性提及，无法核验。",
+        "limitations_zh": "仅有摘要的综述；所提供摘要未报告具体模型、代码或定量实验，无法核验全文方法与评估结果，不能据此断言全文缺失这些内容。",
         "metadata": {
-          "Capability": [
-            "Plan",
-            "Simulate"
-          ],
-          "Dynamics": [
-            "Spatial/view"
-          ],
+          "Capability": [],
+          "Dynamics": [],
           "State": [
             "Anatomy"
           ]
         },
         "model": "qoder-cn/dfmodel",
         "provider": "qoder-cn",
-        "reason_zh": "所提供文本为综述摘要，涉及颅面解剖影像、治疗规划与数字孪生概念；但未给出状态转移、操作式预测或已实现评估的证据，故按相关综述处理，不建议纳入。",
-        "reviewed_on": "2026-11-29",
-        "summary_zh": "该文为综述，介绍人工智能在唇腭裂与颅面护理中的应用，涉及三维影像、机器学习、自动化流程、手术器械自动设计及数字孪生概念，目标是提升评估客观性、治疗规划与结局评价。",
+        "reason_zh": "属于生物医学范畴，但为仅摘要综述，缺少可核验的系统状态、学习或混合状态转移、运行式预测及已实现评估，因此列为相关而非建议纳入。",
+        "reviewed_on": "2026-12-06",
+        "summary_zh": "该摘要综述人工智能在唇腭裂与颅面外科中的应用，涵盖三维影像、机器学习、自动化工作流、手术器械设计及数字孪生概念，旨在提升治疗规划与结局评估的精准度和效率。",
         "text_truncated": false,
         "topics": [
           "Medical Imaging and Radiology",
